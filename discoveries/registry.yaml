@@ -8594,6 +8594,38 @@
   session_refs: |-
     Session of 28 Nov 2026 (Claude Opus 5.5, chat); owner: 'continue down the most interesting logical path through the night'.
 
+- id: N-SECOND-ORDER-TEST-NONDISCRIMINATING
+  kind: dead_end
+  area: methods
+  title: "A complete second-order solvability test at a jet (does the order-(N+1) residual lie in the span of l . D^2F(d, d)?) does not discriminate here: it gives the same 'not in the span' verdict at a jet where the order was later solved"
+  statement: |-
+    MOD p (31981). Test: with J the derivative of (c_2..c_{N+1}) at an N-jet and L its left kernel, compute
+    L^T D^2F(d, d) for random d in ker J (D^2 c_n(d, d) = Psi(Q [eps^n](dS)^2 E), checked against a polynomial fit along
+    a line) and ask whether L^T r lies in their span.
+    At the pocket's 9-jet (order 10) the span is 0 and the residual is outside. At the old 8-jet (order 9), where order 9
+    failed to first order but was later solved by a non-linear search (D-POCKET-ORDER9-PASSED), the verdict is the same.
+    So D^2F(d, d) always lies in im J at these jets and the test carries no information about obstructions.
+  status: RULED_OUT
+  conditions: |-
+    The two jets tested (the old 8-jet and the verified 9-jet of the lambda = 2 pocket); MOD p.
+  evidence: |-
+    leads/movasati_arc/pocket/second_order/ (so2.py, so2check.py, so2_ctrl.py, phi8.c, rankcheck.py, logs); REPORT.md, section 'The complete second-order test'.
+  independent_check: |-
+    None (the control at the old jet is what shows the test is uninformative).
+  not_established: |-
+    Whether a third-order (or curve-based) test would discriminate.
+  known_before: |-
+    D-POCKET-ORDER9-OBSTRUCTION-SIGNAL (first-order failures are not obstructions at a singular point).
+  reproduce: |-
+    From a folder holding phi, phi8 (compiled from second_order/phi8.c), W.bin, tab.bin (about 2 minutes):
+        python3 so2_ctrl.py 31981 12637 2 leads/movasati_arc/arcs/jet8_31981_s_lam2.txt 8
+  do_not_repeat: |-
+    Do not use the second-order span test as evidence for or against an obstruction at these jets; use non-linear searches on exact families.
+  next_step: |-
+    Order 10 stays as in D-POCKET-ORDER10-PARTIAL; extend the exact family (more k_2 and k_3 directions) if pursued.
+  session_refs: |-
+    Session of 28 Nov 2026 (Claude Opus 5.5, chat); owner: 'Go ahead'.
+
 - id: O-TENFOLD-CONE-LEAD
   kind: open
   area: movasati_conjecture

@@ -1,0 +1,26 @@
+[     2s] sizes [1, 26, 375, 2983, 17188, 75320, 275727, 863765, 2418277]
+[     7s] nonzero c_n, n = 1..8: [0, 0, 0, 0, 0, 0, 0, 0]
+[    29s] control: the linear formula reproduces c_8: True
+[    29s] c_9 (T_9 = 0) nonzero: 43
+[    29s] order 2 : extra conditions beyond the 19 fixed by T_n: 0
+[    29s] order 3 : extra conditions beyond the 19 fixed by T_n: 0
+[    29s] order 4 : extra conditions beyond the 19 fixed by T_n: 0
+[    29s] order 5 : extra conditions beyond the 19 fixed by T_n: 7
+[    29s] order 6 : extra conditions beyond the 19 fixed by T_n: 7
+[    29s] order 7 : extra conditions beyond the 19 fixed by T_n: 9
+[    29s] order 8 : extra conditions beyond the 19 fixed by T_n: 9
+[    29s] order 9 : extra conditions beyond the 19 fixed by T_n: 11
+[    30s] rank J 195 ; left kernel dim 165 ; first-order moves dim 1565
+[    30s] control: L^T J = 0: True
+[    30s] R = L^T r nonzero components: 2
+[    33s] Phi8 tables for E_0..E_5 built
+[    33s] rank table built
+[    33s] resumed with 0 samples, rank 0
+[    33s] sample 0 : rank of span{Q(d)} 0
+[    33s] sample 1 : rank of span{Q(d)} 0
+[    33s] sample 2 : rank of span{Q(d)} 0
+[    33s] sample 3 : rank of span{Q(d)} 0
+[    33s] sample 4 : rank of span{Q(d)} 0
+[    33s] sample 5 : rank of span{Q(d)} 0
+[    33s] RESULT span{Q(d)} rank 0 ; with R: 1 -> R NOT in the span (no second-order fix in any direction)
+[    33s] (control run: stop before the line fit)

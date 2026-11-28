@@ -257,3 +257,17 @@ Reading: an order-10 obstruction signal that is constant along the 9-jet piece a
 Not established: whether mu can be changed by the k_2 directions outside the 6 used (A2' has more), by other k_3
 directions, or by moving to other 9-jets; one prime; one 9-jet piece. The decisive next test is the first-order
 dependence of mu on ALL remaining moves that keep V9 (the analogue of what freed order 9).
+
+## The complete second-order test, and why it says nothing (28 Nov; PREREG_second_order.md; owner: "Go ahead")
+
+second_order/so2.py (so2_31981.log), MOD p. At the verified 9-jet, in T-space: J (orders 2..10) has rank 227, left
+kernel of dimension 178, R = L^T r has 4 non-zero entries. For random d in ker J (all 1753 first-order directions),
+D^2F(d, d) = Psi(Q [eps^n](dS)^2 E) was computed by a table-lookup formula (second_order/phi8.c: degree-8 period tables
+with a combinatorial monomial rank, checked against the original phi at degrees 2 and 5, rankcheck.py), and CHECKED
+against a polynomial fit of F along a line (2 [t^2] F(x + t d) = D^2F(d, d), [t] = J d, F(x): all true). Result: D^2F(d, d)
+is far from zero (308 entries, orders 4..10) but lies in im J for every d; span{L^T D^2F(d, d)} = 0; R is "not in the span".
+CONTROL (second_order/so2_ctrl_N8.log): the SAME test at the old 8-jet, where order 9 failed to first order and later
+turned out solvable by the non-linear search, gives exactly the same verdict (rank 0, R not in the span). So the
+test does not discriminate: second derivatives landing in im J is a structural feature of these equations, not
+evidence of an obstruction. The pre-registered "strong evidence" reading is withdrawn before it was ever used.
+What stands for order 10: the 8-variable family result (a constant combination mu; D-POCKET-ORDER10-PARTIAL).

@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (38)
+## Entries on this page (39)
 
 | id | status | title |
 |---|---|---|
@@ -50,6 +50,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [N-POCKET-NOT-LINEAR-CYCLES](#n-pocket-not-linear-cycles) | `RULED_OUT` | The lambda = 2 pocket at the eightfold Movasati point is not explained by linear cycles persisting individually: none of the 229635 linear P^4's of the Fermat eightfold is tangent to its direction |
 | [N-POCKET-LATTICE-FILTER-SMOOTH](#n-pocket-lattice-filter-smooth) | `RULED_OUT` | Lattice filter for the lambda = 2 pocket: no smooth 4-fold of the tested types (linear, complete intersections, Segre, del Pezzo of degree 5, scrolls) has the square discriminant needed to carry [P1] + 2[P2] |
 | [N-POCKET-NO-COMPANION-CLASS](#n-pocket-no-companion-class) | `RULED_OUT` | No companion Hodge class along the lambda = 2 pocket jet: from order 6 on, only [P1] + 2[P2] stays Hodge (MOD p, two primes) |
+| [N-SECOND-ORDER-TEST-NONDISCRIMINATING](#n-second-order-test-nondiscriminating) | `RULED_OUT` | A complete second-order solvability test at a jet (does the order-(N+1) residual lie in the span of l . D^2F(d, d)?) does not discriminate here: it gives the same 'not in the span' verdict at a jet where the order was later solved |
 
 ---
 
@@ -1802,3 +1803,43 @@ From the repository root (about 30 s per prime):
 **Next step.** The non-linear order-9 test (does the order-9 condition map vanish somewhere on V8?).
 
 **Session references (files not public).** Session of 27 Nov 2026 (Claude Opus 5.5, chat); owner: 'can we maybe find an explanation for it'.
+
+---
+
+## N-SECOND-ORDER-TEST-NONDISCRIMINATING
+
+**A complete second-order solvability test at a jet (does the order-(N+1) residual lie in the span of l . D^2F(d, d)?) does not discriminate here: it gives the same 'not in the span' verdict at a jet where the order was later solved**
+
+kind: `dead_end` | area: `methods` | status: **`RULED_OUT`**
+
+**Statement.**
+
+MOD p (31981). Test: with J the derivative of (c_2..c_{N+1}) at an N-jet and L its left kernel, compute
+L^T D^2F(d, d) for random d in ker J (D^2 c_n(d, d) = Psi(Q [eps^n](dS)^2 E), checked against a polynomial fit along
+a line) and ask whether L^T r lies in their span.
+At the pocket's 9-jet (order 10) the span is 0 and the residual is outside. At the old 8-jet (order 9), where order 9
+failed to first order but was later solved by a non-linear search (D-POCKET-ORDER9-PASSED), the verdict is the same.
+So D^2F(d, d) always lies in im J at these jets and the test carries no information about obstructions.
+
+**Conditions.** The two jets tested (the old 8-jet and the verified 9-jet of the lambda = 2 pocket); MOD p.
+
+**Evidence.** leads/movasati_arc/pocket/second_order/ (so2.py, so2check.py, so2_ctrl.py, phi8.c, rankcheck.py, logs); REPORT.md, section 'The complete second-order test'.
+
+**Independent check.** None (the control at the old jet is what shows the test is uninformative).
+
+**Not established.** Whether a third-order (or curve-based) test would discriminate.
+
+**Known before.** D-POCKET-ORDER9-OBSTRUCTION-SIGNAL (first-order failures are not obstructions at a singular point).
+
+**Reproduce.**
+
+```text
+From a folder holding phi, phi8 (compiled from second_order/phi8.c), W.bin, tab.bin (about 2 minutes):
+    python3 so2_ctrl.py 31981 12637 2 leads/movasati_arc/arcs/jet8_31981_s_lam2.txt 8
+```
+
+**Do not repeat.** Do not use the second-order span test as evidence for or against an obstruction at these jets; use non-linear searches on exact families.
+
+**Next step.** Order 10 stays as in D-POCKET-ORDER10-PARTIAL; extend the exact family (more k_2 and k_3 directions) if pursued.
+
+**Session references (files not public).** Session of 28 Nov 2026 (Claude Opus 5.5, chat); owner: 'Go ahead'.

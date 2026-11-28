@@ -4,7 +4,9 @@ All notable changes to this package are recorded here. Format: Keep a Changelog;
 
 ## [Unreleased]
 
-### Discoveries registry (142 -> 186 entries)
+### Discoveries registry (142 -> 187 entries)
+- N-SECOND-ORDER-TEST-NONDISCRIMINATING (dead end): a complete second-order solvability test gives the same verdict at a
+  jet where the order was later solved; not evidence. `leads/movasati_arc/pocket/second_order/`.
 - D-POCKET-ORDER10-PARTIAL (MOD p): the 9-jets near the pocket's 9-jet form a linear space (smooth-branch
   behaviour); order 10: no zero on an 8-variable family, and a combination of the conditions is constant on it (obstruction signal). `leads/movasati_arc/pocket/fast/`.
 - D-POCKET-ORDER9-PASSED (MOD p, one prime): the lambda = 2 pocket passes order 9 (a 9-jet found by a non-linear
