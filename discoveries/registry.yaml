@@ -8245,8 +8245,19 @@
 - id: O-ALIGNED-POCKET-LAMBDA2-ORDER9
   kind: open
   area: movasati_conjecture
-  title: "Open: lambda = 2 on the symmetric aligned direction at the eightfold Movasati point reaches order 9 with 2 linear conditions per order -- a direction worth examining, not a finding"
+  title: "Closed as STUCK: lambda = 2 on the symmetric aligned direction at the eightfold Movasati point passes order 9 (MOD p) and is probably obstructed at order 10"
   statement: |-
+    CLOSED 28 Nov 2026 (owner: 'maybe we should just close this, say probably obstructed'). Summary: jets exist to order 9
+    (D-POCKET-ORDER9-PASSED; common zero at both primes, 9-jet verified and blind-checked at p = 31981; nearby 9-jets
+    form a linear space); at order 10 no solution on an 8-variable exact family, where a combination of the conditions
+    is a non-zero constant (D-POCKET-ORDER10-PARTIAL). PROBABLY OBSTRUCTED AT ORDER 10 -- not proved: other k_2 / k_3
+    directions and other 9-jets were not searched; one prime at order 10. Explanations ruled out along the way:
+    linear cycles, smooth cycles of the tested types, companion classes (N-POCKET-*); what a cycle would have to be:
+    leads/movasati_arc/pocket/WHAT_CYCLE.md.
+    Lessons kept: first-order failure at one jet of a singular point is not an obstruction (D-POCKET-ORDER9-OBSTRUCTION-SIGNAL,
+    corrected); the complete second-order span test does not discriminate (N-SECOND-ORDER-TEST-NONDISCRIMINATING); the
+    method that worked is a non-linear search on an exact family large enough to cover the image.
+    Original statement:
     Setting: D-ALIGNED-POCKET-LAMBDA2, D-ALIGNED-POCKET-ORDER8 (net s, lambda = 2, T_1 = y_0 + net). MOD p at p = 31981 and
     32029, full space of cubics (the blind checkers' reduction extended to order 9):
     (1) jets through order 8 exist; at a jet on V8, ob_9 has 19 non-zero components and its part q_9 outside im J3 has 12.
@@ -8258,7 +8269,7 @@
     Reading (ARG, pre-registered in leads/movasati_arc/pocket/PREREG_step3c.md): (2) is the pattern a smooth component of
     codimension 28 (dimension dim V - 8) through T_1 would produce; dim V - 8 is within the bound dim <= dim V - 7 of
     D-GLOBAL-ARGUMENT. It is equally consistent with an obstruction at a later order.
-  status: OPEN
+  status: STUCK
   conditions: |-
     Finite order (9); MOD p at two primes; one first-order direction; integer powers of eps; only CT_2 compared; the structure facts (linearity, ranks) tested at sample points.
     SCOPE (added 28 Nov 2026): this is on cubic EIGHTFOLDS. There the Hodge conjecture in the middle degree is expected

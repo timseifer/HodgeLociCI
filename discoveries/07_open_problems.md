@@ -30,7 +30,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [O-HODGE-NUMBER-3432](#o-hodge-number-3432) | `OPEN` | Recorded disagreement with a published table: middle Hodge number of the cubic 12-fold, 3432 or 3433 |
 | [O-COMMON-ZEROS-AND-SECOND-ORDER-GAPS](#o-common-zeros-and-second-order-gaps) | `OPEN` | Second order: quadrics with common zeros, condition (S) failing, and cubic eightfolds in the package tests |
 | [O-PACKAGE-FEATURES-NEEDED](#o-package-features-needed) | `OPEN` | What the package lacks for the entries marked 'not reproducible from this repository' |
-| [O-ALIGNED-POCKET-LAMBDA2-ORDER9](#o-aligned-pocket-lambda2-order9) | `OPEN` | Open: lambda = 2 on the symmetric aligned direction at the eightfold Movasati point reaches order 9 with 2 linear conditions per order -- a direction worth examining, not a finding |
+| [O-ALIGNED-POCKET-LAMBDA2-ORDER9](#o-aligned-pocket-lambda2-order9) | `STUCK` | Closed as STUCK: lambda = 2 on the symmetric aligned direction at the eightfold Movasati point passes order 9 (MOD p) and is probably obstructed at order 10 |
 | [O-TENFOLD-CONE-LEAD](#o-tenfold-cone-lead) | `OPEN` | Cubic tenfold with two 5-planes meeting in a P^2: is the component W through Z_0 strictly larger than the cone locus Cone_d? |
 
 ---
@@ -824,13 +824,24 @@ M2 --script "$PWD/tests/validation/02_kloosterman_prop310.m2" (expected last lin
 
 ## O-ALIGNED-POCKET-LAMBDA2-ORDER9
 
-**Open: lambda = 2 on the symmetric aligned direction at the eightfold Movasati point reaches order 9 with 2 linear conditions per order -- a direction worth examining, not a finding**
+**Closed as STUCK: lambda = 2 on the symmetric aligned direction at the eightfold Movasati point passes order 9 (MOD p) and is probably obstructed at order 10**
 
-kind: `open` | area: `movasati_conjecture` | status: **`OPEN`**
+kind: `open` | area: `movasati_conjecture` | status: **`STUCK`**
 
 **Statement.**
 
 ```text
+CLOSED 28 Nov 2026 (owner: 'maybe we should just close this, say probably obstructed'). Summary: jets exist to order 9
+(D-POCKET-ORDER9-PASSED; common zero at both primes, 9-jet verified and blind-checked at p = 31981; nearby 9-jets
+form a linear space); at order 10 no solution on an 8-variable exact family, where a combination of the conditions
+is a non-zero constant (D-POCKET-ORDER10-PARTIAL). PROBABLY OBSTRUCTED AT ORDER 10 -- not proved: other k_2 / k_3
+directions and other 9-jets were not searched; one prime at order 10. Explanations ruled out along the way:
+linear cycles, smooth cycles of the tested types, companion classes (N-POCKET-*); what a cycle would have to be:
+leads/movasati_arc/pocket/WHAT_CYCLE.md.
+Lessons kept: first-order failure at one jet of a singular point is not an obstruction (D-POCKET-ORDER9-OBSTRUCTION-SIGNAL,
+corrected); the complete second-order span test does not discriminate (N-SECOND-ORDER-TEST-NONDISCRIMINATING); the
+method that worked is a non-linear search on an exact family large enough to cover the image.
+Original statement:
 Setting: D-ALIGNED-POCKET-LAMBDA2, D-ALIGNED-POCKET-ORDER8 (net s, lambda = 2, T_1 = y_0 + net). MOD p at p = 31981 and
 32029, full space of cubics (the blind checkers' reduction extended to order 9):
 (1) jets through order 8 exist; at a jet on V8, ob_9 has 19 non-zero components and its part q_9 outside im J3 has 12.

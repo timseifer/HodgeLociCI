@@ -271,3 +271,10 @@ turned out solvable by the non-linear search, gives exactly the same verdict (ra
 test does not discriminate: second derivatives landing in im J is a structural feature of these equations, not
 evidence of an obstruction. The pre-registered "strong evidence" reading is withdrawn before it was ever used.
 What stands for order 10: the 8-variable family result (a constant combination mu; D-POCKET-ORDER10-PARTIAL).
+
+## Closed (28 Nov 2026)
+
+Owner: "maybe we should just close this, say probably obstructed". Status STUCK in the registry: passes order 9 (MOD p),
+PROBABLY OBSTRUCTED AT ORDER 10 (not proved). Reusable from this lead: fast/fastper.py (C-backed periods), main_N.py
+(complete linear test at any order, with c_{N+1} by the linear formula), the exact-family + interpolation + Groebner
+pipeline (run11, run15, run17r, run18), second_order/phi8.c (degree-8 period tables).
