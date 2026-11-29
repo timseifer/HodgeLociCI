@@ -24,3 +24,14 @@ What each outcome means:
 - M3 fails with M2 passing: G_B's symmetry algebra is not sl_3 -- G_B might not be a 3 x 3 determinant at all, which
   would contradict D-DEGENERATION-ALONG-ARC's numbers and weaken (S); record as such.
 Nothing here concerns the Hodge conjecture directly; all classes in this lead are classes of algebraic cycles.
+
+## Progress (29 Nov 2026, early)
+
+- EXACT: the arc extended to 25 terms (arc_true_order25.txt; mx3_extend_arc.m2 19 -> 25, 11.5 min).
+- MOD 31981: the arc to 31 terms (modp/arc_order31_mod31981.txt), in steps (19 -> 22 -> 25 -> 28 -> 31); identical to
+  the exact arc on T_1..T_22 (checked), and the mod-p period export identical to the exact one on 330 x 20 coefficients.
+- Two problems: (1) the exact script fails beyond 25 terms (no terms written for N = 28, 31; likely the "degree of
+  zero" bug fixed in modp/mx3p.m2; a patched exact copy is modp/mx3x_zero_guard.m2, not yet run to completion);
+  (2) mod p, steps from 31 to 34 (and larger steps earlier) wrote no new terms: not diagnosed (the diagnostic runs were
+  killed by an environment interruption). Each step costs 10-20 minutes.
+- Not yet reached: the exact order-30 data that route (c) needs; the pipeline run (M1-M4) has not been started.
