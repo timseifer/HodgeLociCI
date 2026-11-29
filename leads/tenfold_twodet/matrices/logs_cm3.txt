@@ -1,0 +1,12 @@
+   rows reducing to exactly 0: 6 of 216
+eps = 1/400, rr, dps 80: (I_T + J)_4 in R_4 (dim 70): s1 6.19 .. s65..70: 2.29e-7 1.83e-7 1.46e-7 5.58e-10 2.21e-10 2.15e-42
+   max |psi(reduced row)| / |psi| = 6.0e-43
+   rows reducing to exactly 0: 6 of 216
+eps = 1/1600, rr, dps 80: (I_T + J)_4 in R_4 (dim 70): s1 6.18 .. s65..70: 1.88e-8 1.43e-8 1.17e-8 8.64e-12 4.34e-12 1.31e-55
+   max |psi(reduced row)| / |psi| = 3.49e-56
+   rows reducing to exactly 0: 6 of 216
+eps = 1/800, rc, dps 80: (I_T + J)_4 in R_4 (dim 70): s1 6.18 .. s65..70: 7.55e-8 5.72e-8 4.71e-8 4.27e-11 3.48e-11 4.41e-49
+   max |psi(reduced row)| / |psi| = 1.47e-49
+   rows reducing to exactly 0: 6 of 216
+eps = 1/800, rr, dps 120: (I_T + J)_4 in R_4 (dim 70): s1 6.18 .. s65..70: 7.55e-8 5.72e-8 4.71e-8 6.94e-11 3.48e-11 5.49e-49
+   max |psi(reduced row)| / |psi| = 1.47e-49

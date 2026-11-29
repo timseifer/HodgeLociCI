@@ -1,0 +1,16 @@
+needsPackage("HodgeLociCI", FileName => "/home/claude/hodgelocici/M2/HodgeLociCI.m2");
+p = 268435399;
+S = fermatRing(3, 8, p); z = fermatRoot S; K = coefficientRing S;
+P1 = {{0,1,1},{2,3,1},{4,5,1},{6,7,1},{8,9,1}};
+X1 = {{1,2,3},{3,4,3},{0,5,3},{6,7,1},{8,9,3}};
+PP1 = fermatPeriodPolynomial(S, P1); PP2 = fermatPeriodPolynomial(S, X1);
+mons = fermatDeformationMonomials S;
+print(#mons);
+L1 = fermatFirstOrderMatrix(PP1); L2 = fermatFirstOrderMatrix(PP2);
+print(rank L1, rank L2, rank(L1||L2));
+kap = (z-1)*(x_0*x_3*x_6 + x_0*x_4*x_6) + x_1*x_3*x_6 + x_1*x_4*x_6;
+vec = f -> matrix(K, apply(mons, m -> {coefficient(m, f)}));
+print(L1*vec kap == 0, L2*vec kap == 0);
+tmons = {x_0*x_1*x_8, x_0*x_2*x_8, x_0*x_3*x_8, x_0*x_4*x_8, x_1*x_3*x_8, x_2*x_4*x_8};
+tauStar = lam -> (L := fermatFirstOrderMatrix(PP1 + lam*PP2, Monomials => tmons); print(rank L); k := gens ker L; print(numcols k); sum(6, i -> (k_(i,0)/k_(5,0)) * tmons#i));
+t2 = tauStar(2_K); print t2;

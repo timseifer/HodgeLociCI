@@ -1,0 +1,14 @@
+p = 0;
+load "/home/claude/agent_exp/engine.m2";
+L1 = fermatFirstOrderMatrix PP1; L2 = fermatFirstOrderMatrix PP2;
+Lfix = fmLeftKernel(L1 | L2); print("dim fixed functionals", numrows Lfix);
+D = setupLam(2_K);
+D#"Bcols" = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 15, 17, 20, 22, 24, 26, 28, 31, 33, 35, 39, 40, 41, 44};
+time r = analyze(D, D#"tau" + kap, true);
+scan({"order2OnKernel","y2zero","y3zero","rankM","order4solvable","y4zero","rankV"}, k -> print(k, r#k));
+W = Lfix * (r#"dc4" | r#"dc5N");
+an = fmLeftKernel W; print("dim invariant fixed functionals", numrows an);
+Lam = an * Lfix;
+print(Lam * r#"c5");
+LamT3 = matrix(K, {apply(45, i -> if i == 0 or i == 1 then (z-1)/2 else if i == 2 or i == 3 then -1/2 else if i == 4 then z/2 else if i == 9 then 1 else 0)});
+print("T3 Lambda: L1,L2 zero?", zeroQ(LamT3*L1), zeroQ(LamT3*L2), "annihilates W:", zeroQ(LamT3*(r#"dc4"|r#"dc5N")), "value", LamT3 * r#"c5");
