@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (34)
+## Entries on this page (35)
 
 | id | status | title |
 |---|---|---|
@@ -46,6 +46,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-TENFOLD-COBLE-VS-TWO-DET](#d-tenfold-coble-vs-two-det) | `PAPER_ARGUMENT_AI` | Tenfolds: if the Coble family lies in the closure of the two-determinant family, the two-determinant class does not specialise to the Coble class there (tangent codimension 54 > 52) |
 | [D-RUNG-NODE-COUNTS-EXACT](#d-rung-node-counts-exact) | `EXACT` | The K3 / abelian node counts on the sixfold and eightfold rungs, exactly over QQ: 14 / 18 nodes with one relation on quadrics, 28 / 36 with one relation on cubics |
 | [D-QUARTIC-LAMBDA-MINUS1-DELPEZZO-NODES](#d-quartic-lambda-minus1-delpezzo-nodes) | `MOD_P` | Quartic fourfolds, lambda = -1: Kloosterman's del Pezzo cycle gives 16 nodes with one relation on cubics, as the frozen prediction P2 said; the Kummer guess does not hold |
+| [D-SECOND-MATRIX-FOUND-NUMERICAL](#d-second-matrix-found-numerical) | `COMPUTED_ONLY` | Along T2's sixfold arc at eps = 1/800, F_eps = det A + det B to 30 digits: the second matrix B found (numerical; longer exact series by CRT plus a Newton polish) |
 
 ## Related entries on other pages
 
@@ -2897,3 +2898,49 @@ From the repository root (seconds):
 **Next step.** k = 3 at an instance (48 nodes, relation in degree 5).
 
 **Session references (files not public).** Session of 27 Nov 2026 (Claude Opus 5.5, chat), plan item C10 P2, after the owner approved web access.
+
+---
+
+## D-SECOND-MATRIX-FOUND-NUMERICAL
+
+**Along T2's sixfold arc at eps = 1/800, F_eps = det A + det B to 30 digits: the second matrix B found (numerical; longer exact series by CRT plus a Newton polish)**
+
+kind: `result` | area: `explicit_cycles` | status: **`COMPUTED_ONLY`**
+
+**Statement.**
+
+```text
+Route (c) of leads/tenfold_twodet/matrices/STALL_NOTE.md, pre-registered in PREREG_route_c.md.
+Data (EXACT by multi-modular reconstruction, held-out checks): the arc to 31 terms and the periods of the 330 quartic
+monomials to order 30 over QQ(zeta_6), from 22 primes at both embeddings (crt/README.md); orders 0..19 agree with the
+earlier exact export on all 6600 values.
+Numerical, eps = 1/800, 250 digits (mx4_pipeline.py with N = 30, then polish.py):
+- Cat(2,2) = 12 + 6 + 18 with the 18 at 1.9e-74; G_B has exactly 8 vector fields (the 9th at (1/800)^13, separated by 1e29);
+  they form sl_3 (root relations to 8e-31).
+- After a Gauss-Newton polish: det A = G_A to 8.8e-67, det B = G_B to 4.5e-50, and |det A + det B - F_eps| / |F_eps| = 4.5e-30
+  although |det A| / |F_eps| = 1e20.
+- B is special: the linear relation among its entries has rank 1 (A's has rank 3); the derivative of M -> det M has rank 53
+  at B and 56 at A.
+```
+
+**Conditions.** One value eps = 1/800; series truncated at order 30; floating point at 250 digits; the polish was added after the pre-registration (detrep3 alone gave det B = G_B to 8.4e-13).
+
+**Evidence.** leads/tenfold_twodet/matrices/results/route_c/ (log, JSON, polished matrices), polish.py, crt/, arc_true_order31.txt, periods_deg4_order30.txt, PREREG_route_c.md (Outcome).
+
+**Independent check.** Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 of the polished matrices: PENDING.
+
+**Not established.** The matrices as series in eps or at other eps; exactness; the flat limit of T and its class at the cubic of D (the actual replacement for the paper chain of D-W-MINUS1-IS-TWO-DET-CLOSURE); what B's special type means geometrically.
+
+**Known before.** D-ARC-SPLITTING-NUMERICAL (A found, B failed for precision), N-MATRIX-RECOVERY-FIRST-ATTEMPTS, N-SECOND-MATRIX-THIRD-ROUTE, STALL_NOTE.md; D-SIXFOLD-ARC-ORDER19 (the arc, by T2).
+
+**Reproduce.**
+
+```text
+From the repository root (about 5 minutes, then about 5 minutes per polish):
+    python3 leads/tenfold_twodet/matrices/mx4_pipeline.py 1/800 leads/tenfold_twodet/matrices/periods_deg4_order30.txt leads/tenfold_twodet/matrices/arc_true_order31.txt 30 OUT.json 250
+    python3 leads/tenfold_twodet/matrices/polish.py OUT.json B 250 3
+```
+
+**Next step.** Repeat at several eps (e.g. 1/400, 1/1600) and fit the matrices as series in eps (gauge-fixed); then the flat limit of T. Also: what does the rank-1 relation of B mean (a P^5 in {det B = 0})?
+
+**Session references (files not public).** Session of 28-29 Nov 2026 (Claude Opus 5.5, chat; tools by subagents: arcext.py, per330.py); owner: 'Let's go for it', 'spin up other agents'.

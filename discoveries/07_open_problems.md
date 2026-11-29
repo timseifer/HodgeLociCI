@@ -43,6 +43,8 @@ kind: `open` | area: `explicit_cycles` | status: **`STUCK`**
 
 **Statement.**
 
+UPDATE 29 Nov 2026: the second matrix B was found numerically at eps = 1/800 (F_eps = det A + det B to 30 digits;
+D-SECOND-MATRIX-FOUND-NUMERICAL). The series in eps and the limit of T remain open.
 Along the arc of D-DEGENERATION-ALONG-ARC only the two cubics G_A, G_B and the two nets of quadrics are known, not
 the matrices A(eps), B(eps) with G_A = det A(eps), G_B = det B(eps). Not known either: the flat limit of the
 degree-9 threefold T at a cubic of D, its class there (so the paper chain behind D-W-MINUS1-IS-TWO-DET-CLOSURE is

@@ -3778,6 +3778,8 @@
   area: explicit_cycles
   title: "Recover the matrices A(eps), B(eps) along the arc into D, the flat limit of T, and D as a family"
   statement: |-
+    UPDATE 29 Nov 2026: the second matrix B was found numerically at eps = 1/800 (F_eps = det A + det B to 30 digits;
+    D-SECOND-MATRIX-FOUND-NUMERICAL). The series in eps and the limit of T remain open.
     Along the arc of D-DEGENERATION-ALONG-ARC only the two cubics G_A, G_B and the two nets of quadrics are known, not
     the matrices A(eps), B(eps) with G_A = det A(eps), G_B = det B(eps). Not known either: the flat limit of the
     degree-9 threefold T at a cubic of D, its class there (so the paper chain behind D-W-MINUS1-IS-TWO-DET-CLOSURE is
@@ -8673,6 +8675,42 @@
     Read Laterveer 1998 and Vial 1203.2650 section 7.2.2; resolve the sixfold remark.
   session_refs: |-
     Session of 28-29 Nov 2026 (Claude Opus 5.5, chat; a literature subagent); owner: 'spin up other agents'.
+
+- id: D-SECOND-MATRIX-FOUND-NUMERICAL
+  kind: result
+  area: explicit_cycles
+  title: "Along T2's sixfold arc at eps = 1/800, F_eps = det A + det B to 30 digits: the second matrix B found (numerical; longer exact series by CRT plus a Newton polish)"
+  statement: |-
+    Route (c) of leads/tenfold_twodet/matrices/STALL_NOTE.md, pre-registered in PREREG_route_c.md.
+    Data (EXACT by multi-modular reconstruction, held-out checks): the arc to 31 terms and the periods of the 330 quartic
+    monomials to order 30 over QQ(zeta_6), from 22 primes at both embeddings (crt/README.md); orders 0..19 agree with the
+    earlier exact export on all 6600 values.
+    Numerical, eps = 1/800, 250 digits (mx4_pipeline.py with N = 30, then polish.py):
+    - Cat(2,2) = 12 + 6 + 18 with the 18 at 1.9e-74; G_B has exactly 8 vector fields (the 9th at (1/800)^13, separated by 1e29);
+      they form sl_3 (root relations to 8e-31).
+    - After a Gauss-Newton polish: det A = G_A to 8.8e-67, det B = G_B to 4.5e-50, and |det A + det B - F_eps| / |F_eps| = 4.5e-30
+      although |det A| / |F_eps| = 1e20.
+    - B is special: the linear relation among its entries has rank 1 (A's has rank 3); the derivative of M -> det M has rank 53
+      at B and 56 at A.
+  status: COMPUTED_ONLY
+  conditions: |-
+    One value eps = 1/800; series truncated at order 30; floating point at 250 digits; the polish was added after the pre-registration (detrep3 alone gave det B = G_B to 8.4e-13).
+  evidence: |-
+    leads/tenfold_twodet/matrices/results/route_c/ (log, JSON, polished matrices), polish.py, crt/, arc_true_order31.txt, periods_deg4_order30.txt, PREREG_route_c.md (Outcome).
+  independent_check: |-
+    Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 of the polished matrices: PENDING.
+  not_established: |-
+    The matrices as series in eps or at other eps; exactness; the flat limit of T and its class at the cubic of D (the actual replacement for the paper chain of D-W-MINUS1-IS-TWO-DET-CLOSURE); what B's special type means geometrically.
+  known_before: |-
+    D-ARC-SPLITTING-NUMERICAL (A found, B failed for precision), N-MATRIX-RECOVERY-FIRST-ATTEMPTS, N-SECOND-MATRIX-THIRD-ROUTE, STALL_NOTE.md; D-SIXFOLD-ARC-ORDER19 (the arc, by T2).
+  reproduce: |-
+    From the repository root (about 5 minutes, then about 5 minutes per polish):
+        python3 leads/tenfold_twodet/matrices/mx4_pipeline.py 1/800 leads/tenfold_twodet/matrices/periods_deg4_order30.txt leads/tenfold_twodet/matrices/arc_true_order31.txt 30 OUT.json 250
+        python3 leads/tenfold_twodet/matrices/polish.py OUT.json B 250 3
+  next_step: |-
+    Repeat at several eps (e.g. 1/400, 1/1600) and fit the matrices as series in eps (gauge-fixed); then the flat limit of T. Also: what does the rank-1 relation of B mean (a P^5 in {det B = 0})?
+  session_refs: |-
+    Session of 28-29 Nov 2026 (Claude Opus 5.5, chat; tools by subagents: arcext.py, per330.py); owner: 'Let's go for it', 'spin up other agents'.
 
 - id: O-TENFOLD-CONE-LEAD
   kind: open

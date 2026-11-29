@@ -35,3 +35,22 @@ Nothing here concerns the Hodge conjecture directly; all classes in this lead ar
   (2) mod p, steps from 31 to 34 (and larger steps earlier) wrote no new terms: not diagnosed (the diagnostic runs were
   killed by an environment interruption). Each step costs 10-20 minutes.
 - Not yet reached: the exact order-30 data that route (c) needs; the pipeline run (M1-M4) has not been started.
+
+## Outcome (29 Nov 2026)
+
+Data: exact arc to 31 terms and quartic periods to order 30 by CRT (crt/README.md). Run: mx4_pipeline.py at eps = 1/800,
+N = 30, 250 digits (results/route_c/mx4_eps800_N30.log, .json), then polish.py (Gauss-Newton on det M = G, minimal-norm
+steps; NOT part of the pre-registration).
+- M1 PASS: Cat(2,2) = 12 + 6 + 18, the 18 at 1.9e-74 (about eps^25.6; predicted about eps^27), gap 1e69.
+- M2 PASS: G_B has exactly 8 vector fields below the noise threshold (2.5e-67 .. 1.2e-78); the 9th at 1.8e-38 = (1/800)^13,
+  exactly the predicted eps^13, separated from the 8 by about 1e29.
+- M3: the 8 fields form sl_3 (root relations to 7.8e-31): PASS for the algebra. The matrix built by detrep3 gave
+  det B = G_B only to 8.4e-13 (eigenvector condition number 3e18): FAIL against the pre-registered 1e-30 as run. After the
+  Gauss-Newton polish (an added step): 6e-33, then 4.5e-50 (quadratic convergence); det A = G_A to 8.8e-67.
+- M4 (after the polish): |det A + det B - F_eps| / |F_eps| = 4.5e-30, with |det A| / |F_eps| = 1.0e20 (cancellation of 20 digits).
+- Not predicted: B's linear relation among its 9 entries has rank 1 (singular values 1, 5e-55, 1.5e-55), A's has rank 3; the
+  Jacobian of M -> det M has numerical rank 53 at B and 56 at A. So B is a special determinantal representation (a rank-1
+  relation means u^T B w = 0 for fixed vectors u, w).
+Reading: at eps = 1/800 the point F_eps of T2's sixfold arc is numerically a sum of two 3 x 3 determinants, to 30 digits.
+This is the numerical half of step 3 of replacing the paper chain (S). NOT done: the matrices as power series in eps (or
+at several eps), the flat limit of T (the degree-9 threefold) and its class at the cubic of D; nothing exact.

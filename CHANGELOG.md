@@ -4,7 +4,9 @@ All notable changes to this package are recorded here. Format: Keep a Changelog;
 
 ## [Unreleased]
 
-### Discoveries registry (142 -> 188 entries)
+### Discoveries registry (142 -> 189 entries)
+- D-SECOND-MATRIX-FOUND-NUMERICAL (numerical): at eps = 1/800 the sixfold arc point is det A + det B to 30 digits; the
+  second matrix B is of a special type. `leads/tenfold_twodet/matrices/results/route_c/`.
 - D-SCOPE-HC-CUBIC8-LIT-CHECK (machine-read): ingredients of the SCOPE argument confirmed, no explicit source; a sixfold
   puzzle flagged. `leads/lit/`.
 - N-SECOND-ORDER-TEST-NONDISCRIMINATING (dead end): a complete second-order solvability test gives the same verdict at a

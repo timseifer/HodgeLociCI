@@ -1,0 +1,41 @@
+eps = 1/800, series cut at order 30 (file: 30), 250 digits
+1. Cat(2,2): singular values 1..12: 5.25e+2 .. 1.14e+2 | 13..18: 1.19e-4 .. 2.18e-5 | 19..36: 1.85e-74 .. 7.6e-329
+   ratios: s13/eps^2 = 7.65e+1, s18/eps^2 = 1.39e+1 ; gap s18/s19 = 1.18e+69
+   partial derivatives of F_eps: distance from the kernel, relative: 2.92e-70
+2. cubics with partials in the kernel: singular values 114 .. 120: 1.11e-7 9.97e-8 1.62e-10 5.18e-11 1.42e-70 1.66e-77 8.28e-252   [177 s]
+   |R F|/|F| = 3.2e-70 ; |R y5^3| = 0.0 ; nullity read off (first gap of 1e4 above the level of F): 3   (3 expected: y5^3, G_A, G_B)
+   F_eps: distance from the 3-dimensional null space, relative: 3.11e-63
+   H: |R H|/|H| = 2.06e-71
+3. reduced pair: |mu| of the 8 smallest: 7.26e-251 .. 6.56e-250 (zero expected: the fields y_i d/dy5) ; 9th: 1.56e+1   [222 s]
+   finite eigenvalues: residuals sorted: 1st 3.44e-75, 8th 8.58e-73, 16th 1.78e-70 | 17th 3.04e-40, 18th 1.39e-31
+   the 16 smallest residuals split into groups of 8 and 8 ; separation of the two centres 1.0028e-20 ; residuals 15th .. 19th: 5.6e-72 1.8e-70 3.0e-40 1.4e-31 1.8e-30 ; largest jump after the 16th: 16 genuine eigenvalues, 8 and 8 at the two centres
+   group 1: 8 eigenvalues ; t = (-0.06416160153517012352238 - 1.376488316161176692486e-7j), u = (-0.02566735137238525942421 + 2.690761769111441133229e-7j) ; spread of the 8 best 4.52e-66 ; full residuals of the fields: 3.0e-65 2.9e-65 3.0e-65 2.2e-65 2.1e-65 3.3e-65 3.7e-65 4.2e-65
+   group 2: 8 eigenvalues ; t = (-0.06416160153517012353241 - 1.376488316161176692336e-7j), u = (-0.02566735137238525942421 + 2.690761769111441133229e-7j) ; spread of the 8 best 3.63e-68 ; full residuals of the fields: 1.8e-67 1.8e-67 1.8e-67 1.4e-67 1.8e-67 1.2e-67 1.7e-67 4.4e-67
+   |t_B - t_A| / |t_A| = 1.5629e-19 ; |u_B - u_A| / |u_A| = 1.74e-64   (u_A = u_B is the check that F, G_A, G_B are on a line; it is not imposed above)
+   |G_A| = 2.82708e+20, |G_B| = 2.82708e+20 ; |G_A| eps^6 = 1.07845e+3, |G_B| eps^6 = 1.07845e+3 ; |G_A + G_B| eps^6 / |G_A| eps^6 = 1.0e-20
+4. G_A: vector fields killing it: singular values 50 .. 64 relative to the first: 3.3e-21 3.3e-21 3.3e-21 3.2e-21 2.4e-21 2.4e-21 5.2e-28 4.3e-67 2.5e-67 1.1e-67 1.2e-70 2.9e-76 1.4e-76 6.1e-77 3.5e-77 ; below the noise threshold 4.5e-65: 8   [250 s]
+4. G_B: vector fields killing it: singular values 50 .. 64 relative to the first: 2.9e-21 9.8e-25 6.0e-25 1.2e-29 9.6e-30 2.3e-32 1.8e-38 2.5e-67 2.4e-67 1.8e-67 1.3e-67 3.5e-68 2.0e-68 2.1e-78 1.2e-78 ; below the noise threshold 3.6e-67: 8   [275 s]
+5. G_A: regular element: |two smallest eigenvalues|/scale = 8.4e-48, 5.09e-47 ; root relations (errors) 8.4e-48, 4.19e-48, 4.2e-48
+   G_A: condition number of the eigenvector matrix: 3.56e+7
+   weight structure: largest forbidden coefficient, relative: 8.16e-45 ; diagonal part = rho l1 l2 l3 with error 7.19e-44 ; |A B rho - 1| = 1.49e-40
+   det(matrix) - G_A: relative 5.11e-46
+   G_A: the 9th smallest singular value 5.2e-28 is isolated (next 2.4e-21): trying the 9 fields as well
+5'. G_A (9 near-fields): condition number of the eigenvector matrix: 3.25e+7
+5'. G_A (9 near-fields): 8 distinct eigenvalues (smallest gap 8.19e-4) ; monomials in the eigenforms, by size relative to the largest: 457:1.0 466:8.8e-7 137:2.0e-9 025:1.6e-9 036:1.8e-12 126:1.5e-12 456:4.1e-14 467:4.1e-14 477:5.2e-15
+   the six monomials are those of the determinant ; the 7th is 4.13e-14 of the largest ; invariant c(aah) c(bef) c(cdg) / (c(aeg) c(bdh) c(acf)) + 1 = 2.51e-20
+   det(matrix) - G_A (9 near-fields): relative 1.08e-16
+   G_A: kept: relation of rank 3 (sl_3) ; |det(matrix) - G_A| / |G_A| = 5.11e-46 (comparison: relation of rank 2, approximately: 1.08e-16)
+5. G_B: regular element: |two smallest eigenvalues|/scale = 6.68e-31, 4.88e-30 ; root relations (errors) 7.83e-31, 2.52e-30, 2.14e-30
+   G_B: condition number of the eigenvector matrix: 2.95e+18
+   weight structure: largest forbidden coefficient, relative: 5.79e-22 ; diagonal part = rho l1 l2 l3 with error 4.65e-25 ; |A B rho - 1| = 7.37e-21
+   det(matrix) - G_B: relative 8.4e-13
+   G_B: the 9th smallest singular value 1.8e-38 is isolated (next 2.3e-32): trying the 9 fields as well
+5'. G_B (9 near-fields): condition number of the eigenvector matrix: 3.3e+18
+5'. G_B (9 near-fields): 8 distinct eigenvalues (smallest gap 2.19e-1) ; monomials in the eigenforms, by size relative to the largest: 045:1.0 146:9.4e-1 014:8.9e-2 012:7.3e-2 147:7.2e-2 114:6.0e-2 112:5.5e-2 127:4.9e-2 047:4.9e-2
+   NOT the pattern of a determinant with a relation of rank 2: the six monomials are 045 146 014 012 147 114
+   G_B: kept: relation of rank 3 (sl_3) ; |det(matrix) - G_B| / |G_B| = 8.4e-13
+6. [as built] A: |det A - G_A| / |G_A| = 5.11e-46 ; its nine 2 x 2 minors: largest relative distance from the kernel of Cat(2,2) 2.88e-47, they span 9 dimensions (normalised singular values 2.88 .. 7.46e-8) ; the entries span 8 forms ; relation matrix C_A: singular values 1, 2.8e-3, 1.93e-3 (not gauge invariant; the rank is)
+6. [as built] B: |det B - G_B| / |G_B| = 8.4e-13 ; its nine 2 x 2 minors: largest relative distance from the kernel of Cat(2,2) 7.58e-28, they span 9 dimensions (normalised singular values 3.0 .. 6.12e-19) ; the entries span 8 forms ; relation matrix C_B: singular values 1, 4.95e-55, 1.5e-55 (not gauge invariant; the rank is)
+   [as built] |det A + det B - F_eps| / |F_eps| = 8.39e+7
+   written /home/claude/work/mx4c/mx4_eps800_N30.json
+   total time 277 s

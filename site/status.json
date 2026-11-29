@@ -169,6 +169,10 @@
   ],
   "recent": [
     {
+      "when": "2026-11-29",
+      "what": "Two-determinant lead: the second matrix found. At one parameter value the sixfold arc's cubic equals det A + det B to 30 digits (numerical; longer exact series rebuilt from 22 primes). Not yet the series or the limit that would replace the paper chain. No statement about the Hodge conjecture."
+    },
+    {
       "when": "2026-11-28",
       "what": "Coefficient-2 direction closed: it passes order 9 (mod p) and is probably obstructed at order 10 (a constant obstruction on every family searched; not proved). Not a new component as far as the evidence goes. No statement about the Hodge conjecture."
     },
