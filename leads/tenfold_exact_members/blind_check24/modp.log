@@ -1,0 +1,10 @@
+sample coeffs of f: {6457/1344, 4371133/35280, 6207679/70560, -216463/21168, 327437/5040}
+lcm of denominators of f: 1600300800 ; divisible by 32003: false
+mod p: GB done cpu 1.81714
+mod p: Jacobian (sat by generic last var) dim 0 degree 56 cpu 195.839
+mod p: saturated HF d=0..6: {1, 9, 28, 47, 55, 56, 56}
+mod p: t_1, t_2 (in new coords) lie in Js: true
+mod p: affine length 56
+mod p: char poly of random linear form squarefree (reduced): true cpu 196.885
+DONE modp
+EXIT 0

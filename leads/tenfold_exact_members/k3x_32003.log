@@ -1,0 +1,8 @@
+(K2) Sigma = {dPf = 0, Phi_0 = Phi_1 = 0}: projective dim 0 ; degree 56 (predicted 0, 56) ; cpu .345324
+(K5) Sigma n {Phi_2 = 0}: projective dim -1 (-1 = empty) ; cpu .635303
+(K4u) HF of R/(dPf, Phi_0, Phi_1), not saturated, d = 0..5: {1, 9, 34, 66, 55, 56} (predicted ..., 55 at d = 4) ; cpu .642847
+(M1) p = 32003: Jacobian ideal of F, projective dim -1 (-1 = X smooth) ; cpu 6.91307
+(M2) Jacobian scheme of F|_{w_2=0} in P^10: projective dim 0, length 56 (predicted 0, 56) ; cpu 7.8084
+(M3) projection of Sigma to a line: degree 56, squarefree true
+(M4) HF of Sigma, saturated, d = 0..6: {1, 9, 28, 47, 55, 56, 56} ; cpu 10.7918
+DONE 32003 seed 1

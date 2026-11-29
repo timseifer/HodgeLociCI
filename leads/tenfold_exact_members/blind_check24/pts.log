@@ -1,0 +1,5 @@
+sample coeffs of f: {6457/1344, 4371133/35280, 6207679/70560, -216463/21168, 327437/5040}
+lcm of denominators of f: 1600300800 ; divisible by 32003: false
+QQ: point scheme S n {Psi=0}: dim 0 degree 56
+QQ: HF d=0..6: {1, 9, 28, 47, 55, 56, 56} cpu 132.043
+EXIT 124

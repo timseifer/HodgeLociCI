@@ -1,0 +1,5 @@
+(E1) T5: dimension 5, degree 9 ; in X: true ; cpu .170065
+(E2) nodes: dimension 0, degree 72 ; on T5: true
+(E5) Hilbert function of S/(l_1,l_2,Q_1,Q_2,I_2(A),I_2(B)), d = 0..7: {1, 10, 35, 52, 35, 10, 1, 0} (predicted 1,10,35,52,35,10,1,0) ; cpu 24.307
+(E5) dim A_6 = 1 ; rank of the pairing A_3 x A_3 -> A_6 on the 52 standard cubics: 52 (predicted 1 and 52 = 52: Gorenstein, socle degree 6) ; cpu 185.294
+DONE QQ seed 1

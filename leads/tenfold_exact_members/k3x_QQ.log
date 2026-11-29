@@ -1,0 +1,4 @@
+(K2) Sigma = {dPf = 0, Phi_0 = Phi_1 = 0}: projective dim 0 ; degree 56 (predicted 0, 56) ; cpu 17.722
+(K5) Sigma n {Phi_2 = 0}: projective dim -1 (-1 = empty) ; cpu 23.5611
+(K4u) HF of R/(dPf, Phi_0, Phi_1), not saturated, d = 0..5: {1, 9, 34, 66, 55, 56} (predicted ..., 55 at d = 4) ; cpu 23.5671
+DONE QQ seed 1

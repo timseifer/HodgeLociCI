@@ -1,0 +1,9 @@
+sample coeff: {-987863/151200, -47561371/1587600, 3761/504}
+lcm denominators 3200601600 ; div by 32003: false
+QQ: T5 dim 5 degree 9 ; F in I(T5): true cpu .805091
+QQ: gb done cpu 89.0342
+QQ: node candidates D n {Q1=0} (unsaturated, in P^9): dim 0 degree 72 cpu 89.043
+QQ: HF d=0..6: {1, 10, 36, 62, 71, 72, 72, 72}
+QQ: Jac(G) subset of I(points): true cpu 230.927
+DONE qq
+EXIT 0

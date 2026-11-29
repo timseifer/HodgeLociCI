@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (35)
+## Entries on this page (36)
 
 | id | status | title |
 |---|---|---|
@@ -47,6 +47,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-RUNG-NODE-COUNTS-EXACT](#d-rung-node-counts-exact) | `EXACT` | The K3 / abelian node counts on the sixfold and eightfold rungs, exactly over QQ: 14 / 18 nodes with one relation on quadrics, 28 / 36 with one relation on cubics |
 | [D-QUARTIC-LAMBDA-MINUS1-DELPEZZO-NODES](#d-quartic-lambda-minus1-delpezzo-nodes) | `MOD_P` | Quartic fourfolds, lambda = -1: Kloosterman's del Pezzo cycle gives 16 nodes with one relation on cubics, as the frozen prediction P2 said; the Kummer guess does not hold |
 | [D-SECOND-MATRIX-FOUND-NUMERICAL](#d-second-matrix-found-numerical) | `COMPUTED_ONLY` | Along T2's sixfold arc at eps = 1/800, F_eps = det A + det B to 30 digits: the second matrix B found (numerical; longer exact series by CRT plus a Newton polish) |
+| [D-TENFOLD-EXACT-MEMBERS-K3-AND-TWO-DET](#d-tenfold-exact-members-k3-and-two-det) | `EXACT` | Exact checks at a named member: the K3 side of the tenfold rung gives 56 points with 55 conditions over QQ; the two-determinant member has T5 in X and at most 71 conditions over QQ (exactly 71 mod p) |
 
 ## Related entries on other pages
 
@@ -2919,15 +2920,18 @@ Numerical, eps = 1/800, 250 digits (mx4_pipeline.py with N = 30, then polish.py)
   they form sl_3 (root relations to 8e-31).
 - After a Gauss-Newton polish: det A = G_A to 8.8e-67, det B = G_B to 4.5e-50, and |det A + det B - F_eps| / |F_eps| = 4.5e-30
   although |det A| / |F_eps| = 1e20.
-- B is special: the linear relation among its entries has rank 1 (A's has rank 3); the derivative of M -> det M has rank 53
-  at B and 56 at A.
+- The same at eps = 1/400 and 1/1600: residual 2.8e-25 and 6.8e-35 (|det A|/|F| = 1.6e18 and 6.4e21); det B = G_B to 1.8e-43
+  and 1.1e-56 after the polish (results/route_c/, resid.py).
+- B is special: the linear relation among its entries has rank 1 (A's has rank 3). The derivative of M -> det M has
+  rank 56 at A; at B its singular values drop at 53 (s53 = 1e-75, s54..56 about 2e-102, s57 = 1e-281): rank 53 only for a
+  tolerance between 1e-102 and 1e-75, 56 at the noise floor (blind check 26) -- not established.
 ```
 
-**Conditions.** One value eps = 1/800; series truncated at order 30; floating point at 250 digits; the polish was added after the pre-registration (detrep3 alone gave det B = G_B to 8.4e-13).
+**Conditions.** Three values eps = 1/400, 1/800, 1/1600 (each separately); series truncated at order 30; floating point at 250 digits; the polish was added after the pre-registration (detrep3 alone gave det B = G_B to 8.4e-13).
 
 **Evidence.** leads/tenfold_twodet/matrices/results/route_c/ (log, JSON, polished matrices), polish.py, crt/, arc_true_order31.txt, periods_deg4_order30.txt, PREREG_route_c.md (Outcome).
 
-**Independent check.** Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 of the polished matrices: PENDING.
+**Independent check.** Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 (own code, 280 digits, from the polished matrices): residual 4.47e-30, det A 8.8e-67, det B 4.5e-50, relation ranks 1 and 3 -- CONFIRMED; the Jacobian rank 53 at B NOT confirmed (tolerance-dependent).
 
 **Not established.** The matrices as series in eps or at other eps; exactness; the flat limit of T and its class at the cubic of D (the actual replacement for the paper chain of D-W-MINUS1-IS-TWO-DET-CLOSURE); what B's special type means geometrically.
 
@@ -2944,3 +2948,44 @@ From the repository root (about 5 minutes, then about 5 minutes per polish):
 **Next step.** Repeat at several eps (e.g. 1/400, 1/1600) and fit the matrices as series in eps (gauge-fixed); then the flat limit of T. Also: what does the rank-1 relation of B mean (a P^5 in {det B = 0})?
 
 **Session references (files not public).** Session of 28-29 Nov 2026 (Claude Opus 5.5, chat; tools by subagents: arcext.py, per330.py); owner: 'Let's go for it', 'spin up other agents'.
+
+---
+
+## D-TENFOLD-EXACT-MEMBERS-K3-AND-TWO-DET
+
+**Exact checks at a named member: the K3 side of the tenfold rung gives 56 points with 55 conditions over QQ; the two-determinant member has T5 in X and at most 71 conditions over QQ (exactly 71 mod p)**
+
+kind: `result` | area: `explicit_cycles` | status: **`EXACT`**
+
+**Statement.**
+
+leads/tenfold_exact_members/ (scripts by a subagent; blind check 24 with independent code).
+K3 / Pfaffian side (D-TENFOLD-PFAFFIAN-K3), seed 1: EXACT over QQ: the 56 points S n {Psi = 0} (dimension 0, degree 56,
+Hilbert function 1,9,28,47,55,56,56: 55 conditions on quartics). MOD 32003: the singular scheme of the section is reduced
+of length 56, all on t = 0. The degree-56 singular scheme over QQ follows only by semicontinuity (ARG).
+Two-determinant member l1 Q1 + l2 Q2 + det A + det B, seed 1: EXACT over QQ: T5 lies in X; the 72-point scheme lies in the
+singular scheme; at most 71 conditions on quartics (upper bound from the unsaturated ideal). MOD 32003: exactly 71
+(saturated Hilbert function 1,10,36,62,71,72,72), singular scheme of degree 72.
+This closes, at a named member and at these labels, the half of the tenfold rung 56/72 that D-RUNG-NODE-COUNTS-EXACT lists
+as MOD p on the K3 side.
+
+**Conditions.** One member each (seed 1); the QQ statements are those marked EXACT above; the rest MOD 32003 or ARG.
+
+**Evidence.** leads/tenfold_exact_members/ (k3x_member.m2, tdx_member.m2, logs, README.md, blind_check24/).
+
+**Independent check.** Blind check 24 (separate agent, own code): 56 points / 55 conditions over QQ CONFIRMED; mod-p length 56 and Hilbert function CONFIRMED; T5 in X CONFIRMED (EXACT); at most 71 CONFIRMED (EXACT); exactly 71 MOD p only.
+
+**Not established.** The singular schemes over QQ; exactly 71 over QQ; other members; reducedness of the 72 points (not checked by the blind check).
+
+**Known before.** D-TENFOLD-PFAFFIAN-K3, D-RUNG-NODE-COUNTS-EXACT, D-TENFOLD-TWO-DETERMINANT-FAMILY, D-TENFOLD-COBLE-EXACT-MEMBER.
+
+**Reproduce.**
+
+```text
+From the repository root (seconds to minutes):
+    M2 --script leads/tenfold_exact_members/k3x_member.m2 QQ 1
+```
+
+**Next step.** The QQ singular scheme for the K3 side (a longer run); exactly 71 over QQ for the two-determinant member.
+
+**Session references (files not public).** Session of 29 Nov 2026 (Claude Opus 5.5, chat; subagents); owner: 'spin up other agents'.

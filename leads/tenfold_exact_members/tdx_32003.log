@@ -1,0 +1,5 @@
+(M1) p = 32003: Jacobian ideal of F, projective dim -1 (-1 = X smooth) ; cpu 5.94571
+(M2) Jacobian scheme of F|_{x_11=0} in P^10: projective dim 0, length 72 (predicted 0, 72) ; cpu 6.90285
+(M3) nodes mod p: degree 72 ; projection to a line: degree 72, squarefree true
+(M4) HF of S/IZ (not saturated), d = 0..6: {1, 10, 36, 62, 71, 72, 72} ; saturated: {1, 10, 36, 62, 71, 72, 72} ; cpu 17.2737
+DONE 32003 seed 1

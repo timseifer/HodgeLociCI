@@ -49,7 +49,8 @@ steps; NOT part of the pre-registration).
   Gauss-Newton polish (an added step): 6e-33, then 4.5e-50 (quadratic convergence); det A = G_A to 8.8e-67.
 - M4 (after the polish): |det A + det B - F_eps| / |F_eps| = 4.5e-30, with |det A| / |F_eps| = 1.0e20 (cancellation of 20 digits).
 - Not predicted: B's linear relation among its 9 entries has rank 1 (singular values 1, 5e-55, 1.5e-55), A's has rank 3; the
-  Jacobian of M -> det M has numerical rank 53 at B and 56 at A. So B is a special determinantal representation (a rank-1
+  Jacobian of M -> det M has numerical rank 56 at A; at B a drop after 53 (s53 = 1e-75, s54..56 about 2e-102), so 53 only for a
+  tolerance between 1e-102 and 1e-75 (blind check 26) -- not established. So B is a special determinantal representation (a rank-1
   relation means u^T B w = 0 for fixed vectors u, w).
 Reading: at eps = 1/800 the point F_eps of T2's sixfold arc is numerically a sum of two 3 x 3 determinants, to 30 digits.
 This is the numerical half of step 3 of replacing the paper chain (S). NOT done: the matrices as power series in eps (or
