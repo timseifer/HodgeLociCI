@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (29)
+## Entries on this page (30)
 
 | id | status | title |
 |---|---|---|
@@ -40,6 +40,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [C-TENFOLD-FERMAT-POINT-CLASS](#c-tenfold-fermat-point-class) | `EXACT` | Tenfold lead: at the Fermat tenfold the explicit arc of the Coble family carries the three-plane class, not Movasati's class; the planned check and one earlier remark are withdrawn |
 | [C-TENFOLD-ORDER4-RANK2](#c-tenfold-order4-rank2) | `MOD_P` | Tenfold lead: 'rank 2 and 3 obstructed at order 4, so dim W <= dim Cone_T + 11' holds for generic nets only; special nets of rank 2 and 3 pass order 4 |
 | [D-CITATION-CHECK-MO3-KL1](#d-citation-check-mo3-kl1) | `COMPUTED_ONLY` | Citation check: the cited numbers of Movasati's Leaf schemes (Prop. 5.6, Conj. 5.1, sections 5.2, 5.7, 5.9) and Kloosterman (Thms 1.2, 1.3, Prop. 6.4, Cor. 6.2, 6.5) are consistent with the sources (machine-read) |
+| [D-SCOPE-HC-CUBIC8-LIT-CHECK](#d-scope-hc-cubic8-lit-check) | `COMPUTED_ONLY` | Literature check of the SCOPE paragraph: the ingredients for the Hodge conjecture on cubic eightfolds (middle degree) are confirmed and the argument closes, but no source states it as a theorem (machine-read) |
 | [M-FERMAT-SERIES-KERNEL](#m-fermat-series-kernel) | `COMPUTED_ONLY` | Compiled kernel for the Fermat cubic tenfold period expansion (tooling/fermat_series), identical to the reference engines |
 
 ---
@@ -1254,6 +1255,53 @@ Needs web access; compare the table with the two arXiv HTML pages:
 **Next step.** Tangent-space comparison of the lambda = 2 pocket with V_Z n CS, V_Z n QS (O-ALIGNED-POCKET-LAMBDA2-ORDER9).
 
 **Session references (files not public).** Session of 27 Nov 2026 (Claude Opus 5.5, chat), plan item A2 (last part) and C11.
+
+---
+
+## D-SCOPE-HC-CUBIC8-LIT-CHECK
+
+**Literature check of the SCOPE paragraph: the ingredients for the Hodge conjecture on cubic eightfolds (middle degree) are confirmed and the argument closes, but no source states it as a theorem (machine-read)**
+
+kind: `result` | area: `methods` | status: **`COMPUTED_ONLY`**
+
+**Statement.**
+
+```text
+LIT, machine-read by a separate agent (28-29 Nov 2026); notes in leads/lit/scope_cubic8_HC_check.md. Checks the SCOPE
+paragraph of O-ALIGNED-POCKET-LAMBDA2-ORDER9 (owner's session, #12).
+(1) Chow groups: Otwinowska's theorem (as quoted by Vial, arXiv:0907.3539, section 4.3) gives CH_0 = CH_1 = CH_2 = Q for
+a smooth cubic eightfold (a cubic ninefold is covered by P^3's; its hyperplane sections inherit); Esnault-Levine-Viehweg
+alone gives only CH_0, CH_1; consistent with Shen arXiv:1701.04488, Cor. 0.6 (CH_2 = Z for dimension >= 9).
+(2) Numerology: h^{8,0} = h^{7,1} = h^{6,2} = 0 and h^{5,3} = 45 for the primitive H^8 (Hodge level 2). A Bloch-Srinivas /
+Laterveer decomposition then puts H^8_prim in the Gysin image of H^2 of a resolved fivefold, and Lefschetz (1,1)
+gives algebraicity: the argument closes as far as checked.
+(3) No source found stating the Hodge conjecture for smooth cubic eightfolds explicitly; Laterveer 1998 (J. Math.
+Kyoto Univ. 38) and Vial arXiv:1203.2650 section 7.2.2 were not read (fetch blocked).
+Flag: the same argument appears to apply to cubic sixfolds (CH_0, CH_1 trivial; h^{6,0} = h^{5,1} = 0), yet Movasati
+(arXiv:1902.00831, section 6, Remark 1) writes "assuming the Hodge conjecture" there -- either caution or a subtlety;
+needs a human look.
+```
+
+**Conditions.** Machine-read secondary sources; the two most likely primary sources not read.
+
+**Evidence.** leads/lit/scope_cubic8_HC_check.md (agent notes, with URLs).
+
+**Independent check.** None beyond the agent's own re-derivation of the numerology.
+
+**Not established.** A citable theorem; the sixfold puzzle; anything about tenfolds (where the argument does not apply).
+
+**Known before.** SCOPE paragraph of O-ALIGNED-POCKET-LAMBDA2-ORDER9; rStation paper #5 as cited there.
+
+**Reproduce.**
+
+```text
+Read the sources listed in the notes:
+    less leads/lit/scope_cubic8_HC_check.md
+```
+
+**Next step.** Read Laterveer 1998 and Vial 1203.2650 section 7.2.2; resolve the sixfold remark.
+
+**Session references (files not public).** Session of 28-29 Nov 2026 (Claude Opus 5.5, chat; a literature subagent); owner: 'spin up other agents'.
 
 ---
 

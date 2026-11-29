@@ -8637,6 +8637,43 @@
   session_refs: |-
     Session of 28 Nov 2026 (Claude Opus 5.5, chat); owner: 'Go ahead'.
 
+- id: D-SCOPE-HC-CUBIC8-LIT-CHECK
+  kind: result
+  area: methods
+  title: "Literature check of the SCOPE paragraph: the ingredients for the Hodge conjecture on cubic eightfolds (middle degree) are confirmed and the argument closes, but no source states it as a theorem (machine-read)"
+  statement: |-
+    LIT, machine-read by a separate agent (28-29 Nov 2026); notes in leads/lit/scope_cubic8_HC_check.md. Checks the SCOPE
+    paragraph of O-ALIGNED-POCKET-LAMBDA2-ORDER9 (owner's session, #12).
+    (1) Chow groups: Otwinowska's theorem (as quoted by Vial, arXiv:0907.3539, section 4.3) gives CH_0 = CH_1 = CH_2 = Q for
+    a smooth cubic eightfold (a cubic ninefold is covered by P^3's; its hyperplane sections inherit); Esnault-Levine-Viehweg
+    alone gives only CH_0, CH_1; consistent with Shen arXiv:1701.04488, Cor. 0.6 (CH_2 = Z for dimension >= 9).
+    (2) Numerology: h^{8,0} = h^{7,1} = h^{6,2} = 0 and h^{5,3} = 45 for the primitive H^8 (Hodge level 2). A Bloch-Srinivas /
+    Laterveer decomposition then puts H^8_prim in the Gysin image of H^2 of a resolved fivefold, and Lefschetz (1,1)
+    gives algebraicity: the argument closes as far as checked.
+    (3) No source found stating the Hodge conjecture for smooth cubic eightfolds explicitly; Laterveer 1998 (J. Math.
+    Kyoto Univ. 38) and Vial arXiv:1203.2650 section 7.2.2 were not read (fetch blocked).
+    Flag: the same argument appears to apply to cubic sixfolds (CH_0, CH_1 trivial; h^{6,0} = h^{5,1} = 0), yet Movasati
+    (arXiv:1902.00831, section 6, Remark 1) writes "assuming the Hodge conjecture" there -- either caution or a subtlety;
+    needs a human look.
+  status: COMPUTED_ONLY
+  conditions: |-
+    Machine-read secondary sources; the two most likely primary sources not read.
+  evidence: |-
+    leads/lit/scope_cubic8_HC_check.md (agent notes, with URLs).
+  independent_check: |-
+    None beyond the agent's own re-derivation of the numerology.
+  not_established: |-
+    A citable theorem; the sixfold puzzle; anything about tenfolds (where the argument does not apply).
+  known_before: |-
+    SCOPE paragraph of O-ALIGNED-POCKET-LAMBDA2-ORDER9; rStation paper #5 as cited there.
+  reproduce: |-
+    Read the sources listed in the notes:
+        less leads/lit/scope_cubic8_HC_check.md
+  next_step: |-
+    Read Laterveer 1998 and Vial 1203.2650 section 7.2.2; resolve the sixfold remark.
+  session_refs: |-
+    Session of 28-29 Nov 2026 (Claude Opus 5.5, chat; a literature subagent); owner: 'spin up other agents'.
+
 - id: O-TENFOLD-CONE-LEAD
   kind: open
   area: movasati_conjecture

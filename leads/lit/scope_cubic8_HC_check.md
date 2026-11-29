@@ -1,0 +1,6 @@
+Lit check of SCOPE paragraph (O-ALIGNED-POCKET-LAMBDA2-ORDER9, registry.yaml l.8275 / l.8540). AI-generated, unreviewed; machine-read sources.
+Verdict: PARTLY.
+(1) CH_l: ELV Thm 4.6 (as quoted by Chatzistamatiou arXiv:0801.2494): X in P^n deg d>=3, n >= C(d+l-1,l) => CH_l'(X)_Q=Q, l'<=l-1. Cubic in P^9: l=2 ok (6<=9), l=3 fails (10>9) => CH_0,CH_1 only.
+Otwinowska (as quoted by Vial arXiv:0907.3539 sec 4.3): smooth hyperplane section of a hypersurface covered by l-planes => CH_i(X)_hom=0, i<=l-1. Cubic 9-fold in P^10 is covered by P^3 (3*7=21 >= C(6,3)-1=19; in P^9: 18<19 fails) => cubic 8-fold: CH_0,CH_1,CH_2 = Q. Consistent with Shen arXiv:1701.04488 Cor 0.6 (CH_2=Z integrally for dim>=9).
+(2) Griffiths: H^{8-p,p}_prim = R_{3p-7}: h^{8,0}=h^{7,1}=h^{6,2}=0, h^{5,3}=dim R_2=45. Hodge coniveau 3. Bloch-Srinivas/Laterveer/Paranjape decomposition with CH_0..CH_2 trivial => H^8_prim = Gysin image of H^2(Z~) (dim Z=5); polarization gives Hodge preimage; Lefschetz (1,1). Argument closes (own check). Same argument would give cubic 6-folds (CH_0,CH_1 trivial; h^{6,0}=h^{5,1}=0), but Movasati arXiv:1902.00831 sec 6 Rem 1 writes "Assuming the Hodge conjecture in this case" for sixfolds -> tension, flag.
+(3) No source found stating it for cubic eightfolds. Vial arXiv:1203.2650 (sec 7.2.2) fetch blocked; Laterveer J. Math. Kyoto Univ. 38 (1998) not read.

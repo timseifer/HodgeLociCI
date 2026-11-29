@@ -4,7 +4,9 @@ All notable changes to this package are recorded here. Format: Keep a Changelog;
 
 ## [Unreleased]
 
-### Discoveries registry (142 -> 187 entries)
+### Discoveries registry (142 -> 188 entries)
+- D-SCOPE-HC-CUBIC8-LIT-CHECK (machine-read): ingredients of the SCOPE argument confirmed, no explicit source; a sixfold
+  puzzle flagged. `leads/lit/`.
 - N-SECOND-ORDER-TEST-NONDISCRIMINATING (dead end): a complete second-order solvability test gives the same verdict at a
   jet where the order was later solved; not evidence. `leads/movasati_arc/pocket/second_order/`.
 - D-POCKET-ORDER10-PARTIAL (MOD p): the 9-jets near the pocket's 9-jet form a linear space (smooth-branch
