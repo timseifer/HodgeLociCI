@@ -1,0 +1,23 @@
+-- warning: experimental computation over inexact field begun
+--          results not reliable (one warning given per session)
+eps = 1/1600, precision 850 bits, |psi| = 486
+3a. J_4: 288 generators; s258..s262 = {.998761, .998414, .998364, 7.78108e-256, 0}  s288 = 0  [267.901 s]
+    numerical rank (s > 1e-150): 260 -> dim R_4/J_4 = 70
+    psi on an orthonormal basis of J_4: max |psi(q)|/|psi| = 7.70343e-87
+    check: |UcH * Uc - I| = 1.04563e-254
+    |psi restricted to the complement| / |psi| = 1
+3b. I_T (rows 1,2 of A; rows 1,2 of B): 216 quartics, s174..s177 = {2.1767e-22, 1.88939e-22, 0, 0} numerical rank 175  [116.403 s]
+    psi on an orthonormal basis of I_T,4: max |psi(q)|/|psi| = 2.89446e-39
+    (I_T + J)_4 in R_4/J_4 (70 x 216): s1 = 3.54955, s65..s70 = {1.11414e-8, 8.27096e-9, 7.09173e-9, 8.23955e-12, 3.0878e-12, 7.94855e-56}
+    |phi(w_k)|/|phi| for k = 1..69 max = 6.58077e-46 ; k = 70: 1
+    per k (k=60..70): {1.81442e-49, 6.86201e-50, 8.66666e-50, 4.69575e-49, 7.79067e-49, 1.2157e-48, 2.38545e-48, 3.03168e-48, 1.3852e-48, 6.58077e-46, 1}
+3b. I_T' (rows 1,2 of A; columns 1,2 of B): 216 quartics, s174..s177 = {2.07012e-22, 1.81973e-22, 0, 0} numerical rank 175  [116.218 s]
+    psi on an orthonormal basis of I_T,4: max |psi(q)|/|psi| = 5.60546e-38
+    (I_T + J)_4 in R_4/J_4 (70 x 216): s1 = 3.54955, s65..s70 = {1.11414e-8, 8.27096e-9, 7.09173e-9, 5.08665e-12, 3.0878e-12, 6.24235e-56}
+    |phi(w_k)|/|phi| for k = 1..69 max = 4.18324e-46 ; k = 70: 1
+    per k (k=60..70): {1.81387e-49, 6.8519e-50, 8.66758e-50, 4.6967e-49, 7.7942e-49, 1.21565e-48, 2.38613e-48, 3.03261e-48, 2.70968e-48, 4.18324e-46, 1}
+3b. control (rows of A; rows of a random matrix C): 216 quartics, s174..s177 = {.000044692, .0000374008, 0, 0} numerical rank 175  [114.453 s]
+    psi on an orthonormal basis of I_T,4: max |psi(q)|/|psi| = .128728
+    (I_T + J)_4 in R_4/J_4 (70 x 216): s1 = 2.57485, s65..s70 = {.256565, .239048, .209983, .203413, .171032, .147345}
+    |phi(w_k)|/|phi| for k = 1..69 max = .275539 ; k = 70: .0659207
+    per k (k=60..70): {.200315, .133287, .157692, .0335048, .269447, .275539, .0964438, .104778, .119129, .241461, .0659207}

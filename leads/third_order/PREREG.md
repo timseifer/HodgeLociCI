@@ -32,3 +32,18 @@ in the socle degree, then the e^2 coefficient of Res[P/(phi + e a, psi + e b)] e
 coefficient equals -R_1(P G1) (known). For the quartic sixfold P G1^2 has degree 16 = sigma: a genuine test of the free number.
 Outcomes: equal for random F, a, b, P -> the formula holds in the socle degree at those instances (MOD p); unequal -> the formula
 is wrong in the socle degree (and right above it), record.
+
+## Addendum (30 Nov 2026, next agent): t5 = t4 with evaluation + interpolation (written before running t5)
+
+t4 at (k, d) = (3, 4) timed out (the residue over frac(ZZ/p[e]) is too slow). t5 computes the same quantity differently:
+r(e) = Res[P/(phi + e a, psi + e b)] is a rational function of e over ZZ/p; t5 evaluates it at e = c for N values c in ZZ/p
+(each an ordinary residue over ZZ/p), reconstructs r exactly as num/den of minimal degree from all but 8 points, requires the
+8 held-out points to match, and reads off the Taylor coefficients at e = 0. Same instance construction as t4 (same seed order).
+Outcomes (per instance; two seeds, two primes):
+- reconstruction fails or held-out points disagree -> no conclusion from that instance (raise N); never read as agreement.
+- e^1 and e^2 coefficients equal -R_1(P G1) and (1/2) R_2(P G1^2) - R_1(P G2) for all P tested -> the formula holds in the
+  socle degree 16 at that instance (MOD p).
+- e^1 agrees, e^2 disagrees for some P with P G1^2 having nonzero socle part -> the formula is wrong in the socle degree (the
+  free number is not given by R_2), consistent with it holding only above the socle; record as negative.
+- e^1 disagrees -> a bug (e^1 is Lemma 2.1(3), known); fix before reading e^2.
+Sanity: t5 on (k, d) = (1, 3) and (2, 3) must reproduce t4's agreement there.

@@ -1,0 +1,14 @@
+predictions done
+M1 standard monomials in degree t: x(5)^6*e^2 x(5)^6*e x(5)^6
+M1 done
+M3 done
+RES k=2 d=4 p=32003 seed=1 P#1 denseP e0_M1=1850 R0=1850 e1_M1=13448 pred1=13448 e2_M1=3736 pred2=3736 EQ0=1 EQ1=1 EQ2=1 NZ1=1 NZ2=1 ctrl_nohalf_EQ=0 ctrl_flip_EQ=0 ctrl_w1_EQ=0 M3_EQ1=1 M3_EQ2=1
+RES k=2 d=4 p=32003 seed=1 P#2 denseP e0_M1=-5825 R0=-5825 e1_M1=-98 pred1=-98 e2_M1=-10384 pred2=-10384 EQ0=1 EQ1=1 EQ2=1 NZ1=1 NZ2=1 ctrl_nohalf_EQ=0 ctrl_flip_EQ=0 ctrl_w1_EQ=0 M3_EQ1=1 M3_EQ2=1
+RES k=2 d=4 p=32003 seed=1 P#3 denseP e0_M1=-9292 R0=-9292 e1_M1=-12317 pred1=-12317 e2_M1=10208 pred2=10208 EQ0=1 EQ1=1 EQ2=1 NZ1=1 NZ2=1 ctrl_nohalf_EQ=0 ctrl_flip_EQ=0 ctrl_w1_EQ=0 M3_EQ1=1 M3_EQ2=1
+RES k=2 d=4 p=32003 seed=1 P#4 denseP e0_M1=514 R0=514 e1_M1=5002 pred1=5002 e2_M1=-4658 pred2=-4658 EQ0=1 EQ1=1 EQ2=1 NZ1=1 NZ2=1 ctrl_nohalf_EQ=0 ctrl_flip_EQ=0 ctrl_w1_EQ=0 M3_EQ1=1 M3_EQ2=1
+RES k=2 d=4 p=32003 seed=1 P#5 sparseP e0_M1=0 R0=0 e1_M1=0 pred1=0 e2_M1=0 pred2=0 EQ0=1 EQ1=1 EQ2=1 NZ1=0 NZ2=0 ctrl_nohalf_EQ=1 ctrl_flip_EQ=1 ctrl_w1_EQ=1 M3_EQ1=1 M3_EQ2=1
+RES k=2 d=4 p=32003 seed=1 P#6 sparseP e0_M1=930 R0=930 e1_M1=1620 pred1=1620 e2_M1=-6253 pred2=-6253 EQ0=1 EQ1=1 EQ2=1 NZ1=1 NZ2=1 ctrl_nohalf_EQ=0 ctrl_flip_EQ=0 ctrl_w1_EQ=0 M3_EQ1=1 M3_EQ2=1
+RES k=2 d=4 p=32003 seed=1 P#7 sparseP e0_M1=0 R0=0 e1_M1=0 pred1=0 e2_M1=0 pred2=0 EQ0=1 EQ1=1 EQ2=1 NZ1=0 NZ2=0 ctrl_nohalf_EQ=1 ctrl_flip_EQ=1 ctrl_w1_EQ=1 M3_EQ1=1 M3_EQ2=1
+RES k=2 d=4 p=32003 seed=1 P#8 sparseP e0_M1=0 R0=0 e1_M1=-9988 pred1=-9988 e2_M1=4359 pred2=4359 EQ0=1 EQ1=1 EQ2=1 NZ1=1 NZ2=1 ctrl_nohalf_EQ=0 ctrl_flip_EQ=0 ctrl_w1_EQ=0 M3_EQ1=1 M3_EQ2=1
+DONE
+exit 0 elapsed 2s

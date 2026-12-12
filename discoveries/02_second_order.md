@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (12)
+## Entries on this page (13)
 
 | id | status | title |
 |---|---|---|
@@ -23,6 +23,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-CUBIC-SIXFOLD-DETC](#d-cubic-sixfold-detc) | `PROVED_AI_UNREVIEWED` | Cubic sixfolds, two 3-planes meeting in a point: Hessian = nu * det C * ((lambda-1)/lambda) * A^2 |
 | [D-CUBIC-EIGHTFOLD-INVARIANT](#d-cubic-eightfold-invariant) | `PROVED_AI_UNREVIEWED` | Cubic eightfolds (4-planes meeting in a line) and sixfolds (3-planes meeting in a line): the invariant D |
 | [D-SURFACES-DISJOINT-CURVES](#d-surfaces-disjoint-curves) | `PROVED_AI_UNREVIEWED` | Disjoint complete-intersection curves on surfaces (tau = 0, c = 2): law (r+1)/r, special coefficient -1 |
+| [D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES](#d-residue-ibp-and-transport-identities) | `PROVED_AI_UNREVIEWED` | Two residue identities for R_m(P) = sum_\|a\|=m a! Res[P/(phi^(a+1), psi^(a+1))]: integration by parts R_(m+1)(A.dF) = R_m(div A), and the e^1, e^2 Taylor coefficients of Res[P/(phi + e a, psi + e b)] |
 | [D-TENFOLD-COBLE-ARC-ORDERS](#d-tenfold-coble-arc-orders) | `MOD_P` | Tenfold lead: the explicit arc of the Coble family through a point of F_T satisfies the Hodge condition for [V] exactly at orders 2 and 3 (prescribed terms, no freedom; MOD p) |
 
 ## Related entries on other pages
@@ -843,6 +844,92 @@ and the values obey the factor (lambda + 1)/lambda.
 
 deliverables/hodge_loci_session/papers/paper2.tex; LEDGER.md "OCTIC SURFACES", "REFEREE 6", "REFEREE 7", "REFEREE
 6b", "REFEREE 8", "REFEREE 9".
+
+---
+
+## D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES
+
+**Two residue identities for R_m(P) = sum_|a|=m a! Res[P/(phi^(a+1), psi^(a+1))]: integration by parts R_(m+1)(A.dF) = R_m(div A), and the e^1, e^2 Taylor coefficients of Res[P/(phi + e a, psi + e b)]**
+
+kind: `result` | area: `second_order` | status: **`PROVED_AI_UNREVIEWED`**
+
+**Statement.**
+
+```text
+Let g = (phi_0, psi_0, .., phi_k, psi_k) be a regular sequence of forms in n = 2k+2 variables with only common zero
+0, F = sum_nu phi_nu psi_nu, and R_m(P) = sum over a in N^(k+1), |a| = m, of (prod_nu a_nu!) Res[P / (phi_nu^(a_nu+1),
+psi_nu^(a_nu+1))_nu] (Grothendieck residue, normalised by Res[Jac/g] = dim of the quotient).
+(B1) R_(m+1)(sum_i A_i dF/dx_i) = R_m(sum_i dA_i/dx_i) for every m >= 0 and every vector field A. (m = 0 is Lemma
+     2.1(3) of the unreviewed note 3.)
+(B2) For forms a_nu, b_nu (deg a_nu = deg phi_nu, deg b_nu = deg psi_nu), G1 = sum_nu (phi_nu b_nu + a_nu psi_nu),
+     G2 = sum_nu a_nu b_nu: the Taylor coefficients at e = 0 of r(e) = Res[P / (phi_nu + e a_nu, psi_nu + e b_nu)]
+     are R_0(P), -R_1(P G1) and (1/2) R_2(P G1^2) - R_1(P G2); more generally r(e) = sum over c in N^n of
+     (-e)^|c| Res[P h^c / g^(c+1)] with h = (a_0, b_0, ..) (Lemma E).
+Proofs (over C): Lemma 1 (cancellation, from the transformation law): Res[h g_j / (.., g_j^(c+1), ..)] =
+Res[h / (.., g_j^c, ..)], and 0 if an exponent would drop to 0. Lemma 2 (integration by parts, Stokes on the residue
+cycle {|g_j| = eps}): Res[d_i A / g^b] = sum_j b_j Res[A d_i g_j / g^(b + e_j)]. B1: expand d_i F, cancel one power
+with Lemma 1, reindex b = a + e_nu (b! = a! (a_nu + 1)), and apply Lemma 2. B2: expand 1/prod(g_j + e h_j) on the
+fixed cycle (the normalisation stays 1 by a homotopy of f(Gamma) in (C*)^n), then Lemma 1 bookkeeping.
+Consequence for the period programme (with Griffiths-Dwork and Lemma 2.1): I_m = kappa k!/(k+m)! R_m in every degree
+t + m d strictly above the socle degree (2k+2)(d-2) of the Jacobian ring, by induction (as conjectured in
+leads/third_order/PREREG.md). B2 is an unconditional identity: the t4/t5 transport runs test code, not periods.
+```
+
+**Data.**
+
+MOD p checks (all agree, none fails). Session (leads/third_order/): t1/t2 B1 for k = 1, 2, 3, d = 3, 4, m <= 4;
+t5 (evaluation at 1000 values of e + rational reconstruction mod p, 8 held-out points; r(e) has degree 12 / 36 / 96 /
+108 / 432 for (k, d) = (1,3) / (2,3) / (3,3) / (2,4) / (3,4)): (3,4) at 3 seeds x 2 primes, 36/36 P, 12 dense with all
+predictions nonzero. Blind check 28 (own Singular residue code, 40/40 self-checks): B1 269/269 random tests, all
+nonzero, weights-1 and dropped-term controls never match for m >= 1; B2 192/192 P over (k,d) = (1,3), (1,4), (2,3),
+(2,4), (3,3), (3,4), 96 dense P all with nonzero e^2 prediction and no control matching, three independent methods
+(Groebner basis over ZZ/p[x,e]/(e^3), Lemma E expansion, fraction field) agreeing.
+
+**Conditions.**
+
+Over C; homogeneity is not needed for B1. The passage to ZZ/p is ARG (polynomial identity after clearing universal
+denominators); the MOD p runs confirm it at the instances. LIT: the integral representation of the Grothendieck
+residue, its vanishing on the ideal, the transformation law (Griffiths-Harris, Principles, ch. 5.1).
+
+**Evidence.**
+
+leads/third_order/: PREREG.md (with the addendum for t5), t1-t4 (session of 29 Nov 2026), t5_transport_interp.m2,
+t5_reconstruct.py, t5_batch.sh, t5out/ (30 Nov 2026). Proofs: leads/third_order/blind_check28/REPORT.md sections 1
+and 2 (written by the checker); the coordinating agent derived B1 and the e^1, e^2 parts of B2 independently by the
+same route (cancellation + integration by parts / derivative of generalised fractions) before reading that report.
+
+**Independent check.**
+
+Blind check 28 (leads/third_order/blind_check28/, own Singular residue code, forbidden to read t1-t5 and the package
+residue functions): both claims CONFIRMED (MOD p) and PROVED (AI, unreviewed) over C. Coverage gaps there: B1 for
+(3,4) only m <= 2 at p = 32003. Its verdict on the Gaussian-pairing heuristic: right weights, not a proof.
+
+**Not established.**
+
+Human review of the proofs. The C -> ZZ/p transfer is argued, not written out. The period formula in the socle degree
+(and below it) does not follow from B1/B2 alone: see O-THIRD-ORDER-PERIOD-FORMULA.
+
+**Known before.**
+
+Lemma 2.1 of the unreviewed note 3 (m = 0 of B1; e^1 of B2); D-POINTWISE-FORMULA. Integration by parts for
+Grothendieck residues and the derivative of generalised fractions are standard (LIT).
+
+**Reproduce.**
+
+```text
+From the repository root (Macaulay2 1.22; seconds to a few minutes; (3,4): about 15 min for the values plus 3 min
+reconstruction):
+    M2 --script leads/third_order/t5_transport_interp.m2 32003 1 3 4 6 1000 /tmp/k3d4
+    python3 leads/third_order/t5_reconstruct.py 32003 /tmp/k3d4
+Independent (Singular): leads/third_order/blind_check28/run_b1.sh, run_b2.sh (see REPORT.md there).
+```
+
+**Next step.**
+
+Use B2 as a derivation, not a test: with Lemma 2.1 it fixes I_2 on R_t K^2 + J (K = (phi, psi)); see
+O-THIRD-ORDER-PERIOD-FORMULA for the socle degree.
+
+**Session references (files not public).** Sessions of 29 Nov (t1-t4), 30 Nov (t5, blind check 28) and 12 Dec 2026 (blind check 28 report).
 
 ---
 

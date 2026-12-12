@@ -1,0 +1,8 @@
+skip logs/b1_k1_d3_p32003_s1_m4.log
+skip logs/b1_k1_d3_p32003_s2_m4.log
+skip logs/b1_k1_d3_p31991_s1_m4.log
+skip logs/b1_k1_d3_p31991_s2_m4.log
+skip logs/b1_k1_d4_p32003_s1_m4.log
+skip logs/b1_k1_d4_p32003_s2_m4.log
+skip logs/b1_k1_d4_p31991_s1_m4.log
+skip logs/b1_k1_d4_p31991_s2_m4.log

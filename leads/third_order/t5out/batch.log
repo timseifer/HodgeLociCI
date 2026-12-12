@@ -1,0 +1,5 @@
+SUMMARY leads/third_order/t5out/k3d4_s1_p31991: points 1000 (held out 8); e^0 6/6, e^1 6/6, e^2 6/6 (4 nonzero predictions)
+SUMMARY leads/third_order/t5out/k3d4_s2_p32003: points 1000 (held out 8); e^0 6/6, e^1 6/6, e^2 6/6 (2 nonzero predictions)
+SUMMARY leads/third_order/t5out/k3d4_s2_p31991: points 1000 (held out 8); e^0 6/6, e^1 6/6, e^2 6/6 (2 nonzero predictions)
+SUMMARY leads/third_order/t5out/k3d4_s3_p32003_dense: points 1000 (held out 8); e^0 6/6, e^1 6/6, e^2 6/6 (6 nonzero predictions)
+SUMMARY leads/third_order/t5out/k3d4_s3_p31991_dense: points 1000 (held out 8); e^0 6/6, e^1 6/6, e^2 6/6 (6 nonzero predictions)

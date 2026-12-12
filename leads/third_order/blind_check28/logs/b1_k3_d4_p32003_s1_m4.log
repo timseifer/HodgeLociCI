@@ -1,0 +1,6 @@
+RES k=3 d=4 p=32003 seed=1 m=0 A#1 prodform LHS=19 RHS=19 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=3 d=4 p=32003 seed=1 m=0 A#2 prodform LHS=13458 RHS=13458 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=3 d=4 p=32003 seed=1 m=1 A#1 prodform LHS=3598 RHS=3598 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=3 d=4 p=32003 seed=1 m=1 A#2 prodform LHS=13263 RHS=13263 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=3 d=4 p=32003 seed=1 m=2 A#1 prodform LHS=-1221 RHS=-1221 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=3 d=4 p=32003 seed=1 m=2 A#2 prodform LHS=-12757 RHS=-12757 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0

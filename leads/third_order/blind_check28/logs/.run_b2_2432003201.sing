@@ -1,0 +1,132 @@
+int K=2; int Dd=4; int PR=32003; int SEED=2; int NPD=4; int NPS=4; int DOM2=0; int DOM3=1;
+// B2 core: expects int K, Dd, PR, SEED, NPD, NPS, DOM2, DOM3 defined. AI-written, unreviewed.
+LIB "res28.lib";
+int n = 2*K + 2; int t = (K+1)*(Dd-2); int i; int j; int s; int pd = (Dd-1)^(K+1);
+ring R = PR, (x(0..n-1)), dp;
+system("random", 7000*SEED + 10*K + Dd);
+ideal phi; ideal psi; ideal aa; ideal bb; poly G1 = 0; poly G2 = 0;
+for (i=1; i<=K+1; i++) {
+  phi[i] = var(i); psi[i] = randDense(Dd-1); aa[i] = randDense(1); bb[i] = randDense(Dd-1);
+  G1 = G1 + phi[i]*bb[i] + aa[i]*psi[i]; G2 = G2 + aa[i]*bb[i];
+}
+ideal PL;
+for (s=1; s<=NPD; s++) { PL[s] = randDense(t); }
+for (s=1; s<=NPS; s++) { PL[NPD+s] = randSparse(t, 1 + (s-1) mod 4); }   // sparse: 1..4 monomials
+int NP = NPD + NPS;
+list RD0 = Rdata(phi, psi, 0); list RD1 = Rdata(phi, psi, 1); list RD2 = Rdata(phi, psi, 2);
+list pr0; list pr1; list pr2; list cnh; list cfl; list cw1; poly P;
+for (s=1; s<=NP; s++) {
+  P = PL[s];
+  pr0[s] = string(Rm(RD0, list(P), 0, 0));
+  pr1[s] = string(-Rm(RD1, list(P, G1), 0, 0));
+  number r2 = Rm(RD2, list(P, G1, G1), 0, 0); number r2w = Rm(RD2, list(P, G1, G1), 1, 0);
+  number r1g2 = Rm(RD1, list(P, G2), 0, 0);
+  pr2[s] = string(r2/2 - r1g2); cnh[s] = string(r2 - r1g2); cfl[s] = string(r2/2 + r1g2); cw1[s] = string(r2w/2 - r1g2);
+  kill r2; kill r2w; kill r1g2;
+}
+"predictions done";
+// ---- M1: Groebner basis over ZZ/p[x, e] of (g + e h, e^3), global product order
+ring Re = PR, (x(0..n-1), e), (dp(n), dp(1));
+ideal phi = imap(R, phi); ideal psi = imap(R, psi); ideal aa = imap(R, aa); ideal bb = imap(R, bb); ideal PL = imap(R, PL);
+ideal ge;
+for (i=1; i<=K+1; i++) { ge[2*i-1] = phi[i] + e*aa[i]; ge[2*i] = psi[i] + e*bb[i]; }
+matrix Jm[n][n]; for (i=1; i<=n; i++) { for (j=1; j<=n; j++) { Jm[i,j] = diff(ge[i], var(j)); } }
+poly Je = det(Jm);
+ideal GE = std(ge + ideal(e^3));
+if (vdim(GE) != 3*pd) { ERROR("M1: vdim " + string(vdim(GE)) + " expected " + string(3*pd)); }
+intvec wx = 1:n; wx[n+1] = 0;
+ideal kb = kbase(GE); list sml;
+for (i=1; i<=ncols(kb); i++) { if (deg(kb[i], wx) == t) { sml[size(sml)+1] = kb[i]; } }
+if (size(sml) != 3) { ERROR("M1: expected 3 standard monomials in degree t, got " + string(size(sml))); }
+"M1 standard monomials in degree t:", sml[1], sml[2], sml[3];
+proc cvec(poly f, list sm) {
+  matrix v[3][1]; int a; int b;
+  for (a=1; a<=size(f); a++) {
+    int hit = 0;
+    for (b=1; b<=3; b++) { if (leadmonom(f[a]) == sm[b]) { v[b,1] = leadcoef(f[a]); hit = 1; } }
+    if (!hit) { ERROR("M1: NF has a monomial outside the standard set"); }
+    kill hit;
+  }
+  return(v);
+}
+poly N0 = reduce(Je, GE); poly N1 = reduce(e*N0, GE); poly N2 = reduce(e^2*N0, GE);
+list cols = cvec(N0, sml), cvec(N1, sml), cvec(N2, sml);
+matrix M[3][3]; for (i=1; i<=3; i++) { for (j=1; j<=3; j++) { M[i,j] = cols[j][i,1]; } }
+poly dM = det(M);
+if (dM == 0) { ERROR("M1: Jac_e does not generate"); }
+list m1c0; list m1c1; list m1c2;
+for (s=1; s<=NP; s++) {
+  matrix v[3][1] = cvec(reduce(PL[s], GE), sml);
+  list cc;
+  for (j=1; j<=3; j++) { matrix Mj = M; Mj[1,j] = v[1,1]; Mj[2,j] = v[2,1]; Mj[3,j] = v[3,1]; cc[j] = string(pd*leadcoef(det(Mj))/leadcoef(dM)); kill Mj; }
+  // det(Mj) is a constant (possibly 0)
+  m1c0[s] = cc[1]; m1c1[s] = cc[2]; m1c2[s] = cc[3];
+  kill v; kill cc;
+}
+"M1 done";
+// ---- M3: expansion sum_c (-e)^|c| Res[P h^c / g^(c+1)]  (back in R)
+setring R;
+list m3c1; list m3c2;
+if (DOM3) {
+  ideal gg; ideal hh;
+  for (i=1; i<=K+1; i++) { gg[2*i-1] = phi[i]; gg[2*i] = psi[i]; hh[2*i-1] = aa[i]; hh[2*i] = bb[i]; }
+  list n3c1; list n3c2; for (s=1; s<=NP; s++) { n3c1[s] = number(0); n3c2[s] = number(0); }
+  for (j=1; j<=2; j++) {
+    list CL = comps(n, j);
+    int c;
+    for (c=1; c<=size(CL); c++) {
+      ideal gc; poly hc = 1;
+      for (i=1; i<=n; i++) { gc[i] = gg[i]^(CL[c][i]+1); hc = hc*hh[i]^CL[c][i]; }
+      list Dc = resData(gc);
+      for (s=1; s<=NP; s++) {
+        number v3 = (-1)^j*resProd(Dc, list(PL[s], hc));
+        if (j == 1) { n3c1[s] = n3c1[s] + v3; } else { n3c2[s] = n3c2[s] + v3; }
+        kill v3;
+      }
+      kill gc; kill hc; kill Dc;
+    }
+    kill CL; kill c;
+  }
+  for (s=1; s<=NP; s++) { m3c1[s] = string(n3c1[s]); m3c2[s] = string(n3c2[s]); }
+  "M3 done";
+}
+// ---- M2: residue over the fraction field ZZ/p(e), then Taylor expansion
+list m2c0; list m2c1; list m2c2;
+if (DOM2) {
+  ring Rf = (PR, e), (x(0..n-1)), dp;
+  ideal phi = imap(R, phi); ideal psi = imap(R, psi); ideal aa = imap(R, aa); ideal bb = imap(R, bb); ideal PL = imap(R, PL);
+  ideal gf; for (i=1; i<=K+1; i++) { gf[2*i-1] = phi[i] + e*aa[i]; gf[2*i] = psi[i] + e*bb[i]; }
+  list Df = resData(gf);
+  list nums; list dens;
+  for (s=1; s<=NP; s++) { number rf = resVal(Df, PL[s]); nums[s] = string(numerator(rf)); dens[s] = string(denominator(rf)); kill rf; }
+  ring Rt = PR, (e), ds;
+  proc ecoef(poly f, int jj) { poly g = jet(f, jj); if (jj > 0) { g = g - jet(f, jj-1); } if (g == 0) { return(number(0)); } return(leadcoef(g)); }
+  for (s=1; s<=NP; s++) {
+    execute("poly nu = " + nums[s] + ";"); execute("poly de = " + dens[s] + ";");
+    number d0 = ecoef(de, 0); if (d0 == 0) { ERROR("M2: pole at e = 0"); }
+    number d1 = ecoef(de, 1); number d2 = ecoef(de, 2);
+    number n0 = ecoef(nu, 0); number n1 = ecoef(nu, 1); number n2 = ecoef(nu, 2);
+    number i0 = 1/d0; number i1 = -d1/d0^2; number i2 = d1^2/d0^3 - d2/d0^2;
+    m2c0[s] = string(n0*i0); m2c1[s] = string(n0*i1 + n1*i0); m2c2[s] = string(n0*i2 + n1*i1 + n2*i0);
+    kill nu; kill de; kill d0; kill d1; kill d2; kill n0; kill n1; kill n2; kill i0; kill i1; kill i2;
+  }
+  "M2 done";
+}
+setring R;
+string kind;
+for (s=1; s<=NP; s++) {
+  if (s <= NPD) { kind = "denseP"; } else { kind = "sparseP"; }
+  string L = "RES k=" + string(K) + " d=" + string(Dd) + " p=" + string(PR) + " seed=" + string(SEED) + " P#" + string(s) + " " + kind
+    + " e0_M1=" + m1c0[s] + " R0=" + pr0[s]
+    + " e1_M1=" + m1c1[s] + " pred1=" + pr1[s]
+    + " e2_M1=" + m1c2[s] + " pred2=" + pr2[s]
+    + " EQ0=" + string(m1c0[s] == pr0[s]) + " EQ1=" + string(m1c1[s] == pr1[s]) + " EQ2=" + string(m1c2[s] == pr2[s])
+    + " NZ1=" + string(pr1[s] != "0") + " NZ2=" + string(pr2[s] != "0")
+    + " ctrl_nohalf_EQ=" + string(m1c2[s] == cnh[s]) + " ctrl_flip_EQ=" + string(m1c2[s] == cfl[s]) + " ctrl_w1_EQ=" + string(m1c2[s] == cw1[s]);
+  if (DOM3) { L = L + " M3_EQ1=" + string(m3c1[s] == m1c1[s]) + " M3_EQ2=" + string(m3c2[s] == m1c2[s]); }
+  if (DOM2) { L = L + " M2_EQ0=" + string(m2c0[s] == pr0[s]) + " M2_EQ1=" + string(m2c1[s] == m1c1[s]) + " M2_EQ2=" + string(m2c2[s] == m1c2[s]); }
+  L;
+  kill L;
+}
+"DONE";
+quit;

@@ -1,0 +1,7 @@
+P0: degree bound 432, taylor [4609, 8905, 8697], predicted [4609, 8905, 8697], agree [True, True, True]
+P1: degree bound 432, taylor [16122, 2690, 169], predicted [16122, 2690, 169], agree [True, True, True]
+P2: degree bound 432, taylor [30365, 29265, 27051], predicted [30365, 29265, 27051], agree [True, True, True]
+P3: degree bound 432, taylor [19299, 14772, 10902], predicted [19299, 14772, 10902], agree [True, True, True]
+P4: degree bound 432, taylor [31635, 13343, 29854], predicted [31635, 13343, 29854], agree [True, True, True]
+P5: degree bound 432, taylor [6038, 15824, 25939], predicted [6038, 15824, 25939], agree [True, True, True]
+SUMMARY leads/third_order/t5out/k3d4_s3_p32003_dense: points 1000 (held out 8); e^0 6/6, e^1 6/6, e^2 6/6 (6 nonzero predictions)

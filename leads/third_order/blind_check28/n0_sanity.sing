@@ -1,0 +1,69 @@
+// N0: normalisation / sanity checks of res28.lib. Run: Singular -q n0_sanity.sing
+LIB "res28.lib";
+int p; int ok = 0; int bad = 0; int t; int i; int j;
+list primes = 32003, 31991;
+for (int pi=1; pi<=2; pi++) {
+  p = primes[pi];
+  ring R1 = p, (x), dp;
+  // one variable: Res[x^(a-1)/(c x^a)] = 1/c
+  for (t=1; t<=5; t++) {
+    number c = random(1, 30000);
+    list D1 = resData(ideal(c*x^t));
+    if (resVal(D1, x^(t-1)) == 1/c) { ok++; } else { bad++; "FAIL 1var", t; }
+    kill c; kill D1;
+  }
+  kill R1;
+  ring R = p, (x(0..3)), dp;
+  system("random", 17 + pi);
+  // monomial complete intersection: Res[x^(a-1)/(x^a)] = 1
+  intvec av = 2, 3, 1, 4;
+  ideal gm; poly mm = 1;
+  for (i=1; i<=4; i++) { gm[i] = var(i)^av[i]; mm = mm*var(i)^(av[i]-1); }
+  list Dm = resData(gm);
+  if (resVal(Dm, mm) == 1) { ok++; } else { bad++; "FAIL monomial"; }
+  // transformation law, n = 4: g random degrees (1,2,2,3), f = C g with homogeneous C, deg f = (2,2,3,3)
+  intvec dg = 1, 2, 2, 3; intvec df = 2, 2, 3, 3;
+  for (t=1; t<=6; t++) {
+    ideal g; for (i=1; i<=4; i++) { g[i] = randDense(dg[i]); }
+    matrix C[4][4];
+    for (i=1; i<=4; i++) { for (j=1; j<=4; j++) { if (df[i] >= dg[j]) { C[i,j] = randDense(df[i]-dg[j]); } } }
+    ideal f; for (i=1; i<=4; i++) { f[i] = 0; for (j=1; j<=4; j++) { f[i] = f[i] + C[i,j]*g[j]; } }
+    list Dg = resData(g); list Df = resData(f);
+    poly P = randDense(Dg[2]);
+    number lhs = resVal(Dg, P); number rhs = resVal(Df, P*det(C));
+    if (lhs == rhs && lhs != 0) { ok++; } else { bad++; "FAIL transformation", t, lhs, rhs; }
+    // negative: without det C
+    poly P2 = randDense(Df[2]);
+    kill g; kill C; kill f; kill Dg; kill Df; kill P; kill lhs; kill rhs; kill P2;
+  }
+  // integration by parts: Res[d_i A / g^b] = sum_j b_j Res[A d_i g_j / g^(b+e_j)]
+  for (t=1; t<=6; t++) {
+    ideal g; for (i=1; i<=4; i++) { g[i] = randDense(dg[i]); }
+    intvec b = random(1,3), random(1,3), random(1,2), random(1,2);
+    ideal gb; for (j=1; j<=4; j++) { gb[j] = g[j]^b[j]; }
+    list Db = resData(gb);
+    int iv = random(1, 4);
+    poly A = randDense(Db[2] + 1);
+    number lhs = resVal(Db, diff(A, var(iv)));
+    number rhs = 0;
+    for (j=1; j<=4; j++) {
+      ideal gj = gb; gj[j] = g[j]^(b[j]+1);
+      list Dj = resData(gj);
+      rhs = rhs + b[j]*resVal(Dj, A*diff(g[j], var(iv)));
+      kill gj; kill Dj;
+    }
+    if (lhs == rhs && lhs != 0) { ok++; } else { bad++; "FAIL ibp", t, lhs, rhs; }
+    kill g; kill b; kill gb; kill Db; kill iv; kill A; kill lhs; kill rhs;
+  }
+  // detMod vs det on random 4x4 (and 5x5) polynomial matrices modulo a random ideal
+  for (t=4; t<=5; t++) {
+    ideal gq; for (i=1; i<=4; i++) { gq[i] = randDense(2); }
+    ideal Gq = std(gq);
+    matrix Mq[t][t]; for (i=1; i<=t; i++) { for (j=1; j<=t; j++) { Mq[i,j] = randDense(1); } }
+    if (detMod(Mq, Gq) == reduce(det(Mq), Gq)) { ok++; } else { bad++; "FAIL detMod", t; }
+    kill gq; kill Gq; kill Mq;
+  }
+  kill R;
+}
+"N0 sanity: ok =", ok, " bad =", bad;
+quit;

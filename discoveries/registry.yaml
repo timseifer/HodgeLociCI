@@ -2111,6 +2111,73 @@
     discovery/t2_w_cycle/NOTE_W_minus1.md (S1, section 2); LEDGER_DISCOVERY.md "[T2] 05:07Z", "[CHECK C8] 05:32Z",
     "[T2] 15:42Z", "[COORD] 15:48Z".
 
+- id: D-TWO-DET-GERM-ALONG-ARC
+  kind: result
+  area: movasati_conjecture
+  title: "Along T2's sixfold arc (eps = 1/400, 1/800, 1/1600) the transported class [P1] - [P2] is proportional to the primitive class of the two-determinant threefold T; tangent rank 112, codim (I_T + J)_4 = 1, Hodge map of rank 8 (numerical); germ identification (argument)"
+  statement: |-
+    Setting: T2's arc F_eps into the divisor D (Fermat cubic sixfold, two 3-planes P1, P2 meeting in a point), the
+    transported class [P1] - [P2] as a functional psi_eps on quartics (period series to order 30), and A, B with
+    det A + det B = F_eps (D-SECOND-MATRIX-FOUND-NUMERICAL). T = {rows 1,2 of A proportional} n {rows 1,2 of B
+    proportional}, I_T = the six 2 x 2 minors of those rows. At each of eps = 1/400, 1/800, 1/1600 (NUMERICAL):
+    (1) the span of the 144 cubics cof(A)_ij x_k, cof(B)_ij x_k has rank 112 (each matrix alone 56); s112 = 1.8e-26 /
+        3.5e-29 / 6.8e-32 scales exactly like eps^9, s113 below the arithmetic floor; the 32-dimensional gauge lies in the
+        kernel;
+    (2) codim (I_T + J)_4 = 1 in R_4 (dim R_4 / J_4 = 70): s70 at the accuracy of det B (1e-42 / 3e-49 / 8e-56), s69 about
+        eps^3 (1.6e-10 / 2.5e-11 / 3.1e-12); psi kills the 69 directions to 4e-34 / 4e-40 / 7e-46; same for (rows A,
+        columns B); negative control (rows of a random matrix) O(0.1);
+    (3) the map cubics -> C^8, G -> (psi(G x_i))_i has rank 8: s1..s7 = 198..537, s8 = 3.9e-4 / 9.7e-5 / 2.4e-5 (exactly
+        eps^2), about 1e60 above noise; its kernel equals the 112-dimensional two-determinant tangent span.
+    ARG (from (1)-(3) and h^{4,2} = 8, h^{5,1} = h^{6,0} = 0, EXACT): at such a point the Hodge locus of psi is a smooth
+    germ of codimension 8 with tangent ker of (3) (Carlson-Griffiths, LIT); the two-determinant image is a smooth germ of
+    the same dimension 112 (rank >= 112 by semicontinuity, <= 112 by the gauge, at one point); it lies in the Hodge locus
+    of [T] - 3h^3 whose primitive part is proportional to psi by (2); so the germs coincide. Content: near the arc
+    (eps != 0 small) the component of the Hodge locus of [P1] - [P2] through the arc is the closure of the two-determinant
+    family -- the arc-wise content of D-W-MINUS1-IS-TWO-DET-CLOSURE, by computation instead of the paper chain.
+  data: |-
+    Residual |det A + det B - F_eps| / |F_eps| = 2.8e-25 / 4.5e-30 / 6.8e-35 (scales like eps^16) against |det A| / |F| =
+    1.6e18 / 1.0e20 / 6.4e21. At 1/400 s112 (1.8e-26) is below that residual; at 1/800 8x above, at 1/1600 1000x above:
+    "rank 112, not noise" rests on the eps^9 law, not on a gap at each eps. dim J_4 = 260, dim (I_T)_4 = 175. MOD 32003 at
+    a random two-determinant cubic (checker): Hilbert function of T 8, 30, 76, 155, codim (I_T + J)_4 = 1, deg T = 9.
+  status: COMPUTED_ONLY
+  conditions: |-
+    Three fixed eps; series truncated at order 30; floating point (mpmath 80-250 digits in the original; Macaulay2 CC_850
+    in the check); the matrices are those of D-SECOND-MATRIX-FOUND-NUMERICAL. The germ statement is an argument (ARG) on
+    these numbers plus literature facts, not a theorem.
+  evidence: |-
+    leads/tenfold_twodet/matrices/: PREREG_class_match.md, cm1_class_match.py (consistency only: not independent of the
+    construction), cm2_tangent_rank.py + logs_cm2.txt, cm3_codimIJ4.py + logs_cm3.txt, cm4_hodge_rank.py (session of
+    29 Nov 2026).
+  independent_check: |-
+    Blind check 27 (leads/tenfold_twodet/matrices/blind_check27/, own Macaulay2 code over CC_850, forbidden to read the
+    cm* scripts and logs): (1), (2), (3) and the residual CONFIRMED at all three eps, with the qualifications in data; the
+    ARG PARTLY: sound as an argument, with two corrections worked in here (constant rank comes from semicontinuity plus the
+    gauge at a single point, not from three points; normalising the generator cubics, not the rows of B, removes the
+    spread behind "rank 53 at B").
+  not_established: |-
+    PROVED status. Missing (blind check 27): (a) one common point -- psi is at the truncated F_eps, T at det A + det B
+    (they differ by 4.5e-30; a certified pair (A*, B*) on the true arc would fix this); (b) certified error bounds; (c) the
+    fact that the functional of [T]_prim kills I(T)_4 + J_4 for this (non complete intersection) T must be cited or
+    argued, and flatness of T nearby; T.T = 15 taken from the registry; (d) the step from the germ at one eps to the
+    whole arc and to the component (rank 8 at all small eps != 0, Cattani-Deligne-Kaplan, irreducibility of the
+    two-determinant closure); (e) anything at eps = 0 (s8, s112 -> 0): the flat limit of T stays open. The sign of the
+    proportionality.
+  known_before: |-
+    D-TWO-DET-HODGE-LOCUS and D-W-MINUS1-IS-TWO-DET-CLOSURE (the paper-chain version, PAPER_ARGUMENT_AI);
+    D-TWO-DET-FAMILY-NUMBERS (codimension 8, T of degree 9); rStation paper #5 (u/lelong_ridge, cubic sixfolds and the
+    lambda family; https://rstation.ai/problems/hodge_conjecture/papers/5) for the setting of the two components.
+  reproduce: |-
+    From the repository root (Python 3 with mpmath; minutes per eps), e.g.:
+        python3 leads/tenfold_twodet/matrices/cm2_tangent_rank.py 800 120
+    (cm3_codimIJ4.py, cm4_hodge_rank.py likewise); the independent version (Macaulay2 1.22, no mpmath needed) is in
+    leads/tenfold_twodet/matrices/blind_check27/ (prep.py, then c12.m2, c3.m2, c4.m2; REPORT.md).
+  next_step: |-
+    Certify one point (interval Newton for (A, B) with det A + det B on the arc, certified series tail) to turn (1)-(3)
+    into exact-with-error-bounds statements; then the flat limit of T (O-RECOVER-MATRICES-AND-LIMIT-OF-T).
+  session_refs: |-
+    Session of 29 Nov 2026 (Claude Opus 5.5, handoff leads/HANDOFF_2026-11-29.md section 2a); blind check 27 on 30 Nov
+    2026.
+
 - id: D-GENERAL-CUBIC-OF-D-IS-LIMIT
   kind: result
   area: explicit_cycles
@@ -3888,6 +3955,68 @@
     family of nets.
   session_refs: |-
     LEDGER_DISCOVERY.md "[T1] 19:27Z" (items C, D), "[COORD] 19:33Z"; END_OF_ROUND_REPORT.md (follow-up 3).
+
+- id: D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES
+  kind: result
+  area: second_order
+  title: "Two residue identities for R_m(P) = sum_|a|=m a! Res[P/(phi^(a+1), psi^(a+1))]: integration by parts R_(m+1)(A.dF) = R_m(div A), and the e^1, e^2 Taylor coefficients of Res[P/(phi + e a, psi + e b)]"
+  statement: |-
+    Let g = (phi_0, psi_0, .., phi_k, psi_k) be a regular sequence of forms in n = 2k+2 variables with only common zero
+    0, F = sum_nu phi_nu psi_nu, and R_m(P) = sum over a in N^(k+1), |a| = m, of (prod_nu a_nu!) Res[P / (phi_nu^(a_nu+1),
+    psi_nu^(a_nu+1))_nu] (Grothendieck residue, normalised by Res[Jac/g] = dim of the quotient).
+    (B1) R_(m+1)(sum_i A_i dF/dx_i) = R_m(sum_i dA_i/dx_i) for every m >= 0 and every vector field A. (m = 0 is Lemma
+         2.1(3) of the unreviewed note 3.)
+    (B2) For forms a_nu, b_nu (deg a_nu = deg phi_nu, deg b_nu = deg psi_nu), G1 = sum_nu (phi_nu b_nu + a_nu psi_nu),
+         G2 = sum_nu a_nu b_nu: the Taylor coefficients at e = 0 of r(e) = Res[P / (phi_nu + e a_nu, psi_nu + e b_nu)]
+         are R_0(P), -R_1(P G1) and (1/2) R_2(P G1^2) - R_1(P G2); more generally r(e) = sum over c in N^n of
+         (-e)^|c| Res[P h^c / g^(c+1)] with h = (a_0, b_0, ..) (Lemma E).
+    Proofs (over C): Lemma 1 (cancellation, from the transformation law): Res[h g_j / (.., g_j^(c+1), ..)] =
+    Res[h / (.., g_j^c, ..)], and 0 if an exponent would drop to 0. Lemma 2 (integration by parts, Stokes on the residue
+    cycle {|g_j| = eps}): Res[d_i A / g^b] = sum_j b_j Res[A d_i g_j / g^(b + e_j)]. B1: expand d_i F, cancel one power
+    with Lemma 1, reindex b = a + e_nu (b! = a! (a_nu + 1)), and apply Lemma 2. B2: expand 1/prod(g_j + e h_j) on the
+    fixed cycle (the normalisation stays 1 by a homotopy of f(Gamma) in (C*)^n), then Lemma 1 bookkeeping.
+    Consequence for the period programme (with Griffiths-Dwork and Lemma 2.1): I_m = kappa k!/(k+m)! R_m in every degree
+    t + m d strictly above the socle degree (2k+2)(d-2) of the Jacobian ring, by induction (as conjectured in
+    leads/third_order/PREREG.md). B2 is an unconditional identity: the t4/t5 transport runs test code, not periods.
+  data: |-
+    MOD p checks (all agree, none fails). Session (leads/third_order/): t1/t2 B1 for k = 1, 2, 3, d = 3, 4, m <= 4;
+    t5 (evaluation at 1000 values of e + rational reconstruction mod p, 8 held-out points; r(e) has degree 12 / 36 / 96 /
+    108 / 432 for (k, d) = (1,3) / (2,3) / (3,3) / (2,4) / (3,4)): (3,4) at 3 seeds x 2 primes, 36/36 P, 12 dense with all
+    predictions nonzero. Blind check 28 (own Singular residue code, 40/40 self-checks): B1 269/269 random tests, all
+    nonzero, weights-1 and dropped-term controls never match for m >= 1; B2 192/192 P over (k,d) = (1,3), (1,4), (2,3),
+    (2,4), (3,3), (3,4), 96 dense P all with nonzero e^2 prediction and no control matching, three independent methods
+    (Groebner basis over ZZ/p[x,e]/(e^3), Lemma E expansion, fraction field) agreeing.
+  status: PROVED_AI_UNREVIEWED
+  conditions: |-
+    Over C; homogeneity is not needed for B1. The passage to ZZ/p is ARG (polynomial identity after clearing universal
+    denominators); the MOD p runs confirm it at the instances. LIT: the integral representation of the Grothendieck
+    residue, its vanishing on the ideal, the transformation law (Griffiths-Harris, Principles, ch. 5.1).
+  evidence: |-
+    leads/third_order/: PREREG.md (with the addendum for t5), t1-t4 (session of 29 Nov 2026), t5_transport_interp.m2,
+    t5_reconstruct.py, t5_batch.sh, t5out/ (30 Nov 2026). Proofs: leads/third_order/blind_check28/REPORT.md sections 1
+    and 2 (written by the checker); the coordinating agent derived B1 and the e^1, e^2 parts of B2 independently by the
+    same route (cancellation + integration by parts / derivative of generalised fractions) before reading that report.
+  independent_check: |-
+    Blind check 28 (leads/third_order/blind_check28/, own Singular residue code, forbidden to read t1-t5 and the package
+    residue functions): both claims CONFIRMED (MOD p) and PROVED (AI, unreviewed) over C. Coverage gaps there: B1 for
+    (3,4) only m <= 2 at p = 32003. Its verdict on the Gaussian-pairing heuristic: right weights, not a proof.
+  not_established: |-
+    Human review of the proofs. The C -> ZZ/p transfer is argued, not written out. The period formula in the socle degree
+    (and below it) does not follow from B1/B2 alone: see O-THIRD-ORDER-PERIOD-FORMULA.
+  known_before: |-
+    Lemma 2.1 of the unreviewed note 3 (m = 0 of B1; e^1 of B2); D-POINTWISE-FORMULA. Integration by parts for
+    Grothendieck residues and the derivative of generalised fractions are standard (LIT).
+  reproduce: |-
+    From the repository root (Macaulay2 1.22; seconds to a few minutes; (3,4): about 15 min for the values plus 3 min
+    reconstruction):
+        M2 --script leads/third_order/t5_transport_interp.m2 32003 1 3 4 6 1000 /tmp/k3d4
+        python3 leads/third_order/t5_reconstruct.py 32003 /tmp/k3d4
+    Independent (Singular): leads/third_order/blind_check28/run_b1.sh, run_b2.sh (see REPORT.md there).
+  next_step: |-
+    Use B2 as a derivation, not a test: with Lemma 2.1 it fixes I_2 on R_t K^2 + J (K = (phi, psi)); see
+    O-THIRD-ORDER-PERIOD-FORMULA for the socle degree.
+  session_refs: |-
+    Sessions of 29 Nov (t1-t4), 30 Nov (t5, blind check 28) and 12 Dec 2026 (blind check 28 report).
 
 - id: O-THIRD-ORDER-PERIOD-FORMULA
   kind: open
@@ -8701,7 +8830,7 @@
   evidence: |-
     leads/tenfold_twodet/matrices/results/route_c/ (log, JSON, polished matrices), polish.py, crt/, arc_true_order31.txt, periods_deg4_order30.txt, PREREG_route_c.md (Outcome).
   independent_check: |-
-    Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 (own code, 280 digits, from the polished matrices): residual 4.47e-30, det A 8.8e-67, det B 4.5e-50, relation ranks 1 and 3 -- CONFIRMED; the Jacobian rank 53 at B NOT confirmed (tolerance-dependent).
+    Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 (own code, 280 digits, from the polished matrices): residual 4.47e-30, det A 8.8e-67, det B 4.5e-50, relation ranks 1 and 3 -- CONFIRMED; the Jacobian rank 53 at B NOT confirmed (tolerance-dependent). Blind check 27 (30 Nov 2026, Macaulay2 CC_850): the drop at 53 is a scaling artifact of the raw generators; with the generator cubics normalised the cofactor span of B has rank 56 (A 56, both 112) at the arithmetic floor (see D-TWO-DET-GERM-ALONG-ARC).
   not_established: |-
     The matrices as series in eps or at other eps; exactness; the flat limit of T and its class at the cubic of D (the actual replacement for the paper chain of D-W-MINUS1-IS-TWO-DET-CLOSURE); what B's special type means geometrically.
   known_before: |-

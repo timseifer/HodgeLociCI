@@ -1,0 +1,17 @@
+RES k=2 d=3 p=32003 seed=2 m=0 A#1 dense LHS=-5028 RHS=-5028 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=0 A#2 dense LHS=-10245 RHS=-10245 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=0 A#3 dense LHS=-9812 RHS=-9812 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=1 A#1 dense LHS=-12458 RHS=-12458 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=1 A#2 dense LHS=-8311 RHS=-8311 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=1 A#3 dense LHS=10921 RHS=10921 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=2 A#1 dense LHS=-9209 RHS=-9209 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=2 A#2 dense LHS=2718 RHS=2718 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=2 A#3 dense LHS=14531 RHS=14531 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=3 A#1 prodform LHS=5111 RHS=5111 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=3 A#2 prodform LHS=-4851 RHS=-4851 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=3 A#3 prodform LHS=-7438 RHS=-7438 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=4 A#1 prodform LHS=-8409 RHS=-8409 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=4 A#2 prodform LHS=9983 RHS=9983 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=3 p=32003 seed=2 m=4 A#3 prodform LHS=5288 RHS=5288 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+DONE
+exit 0 elapsed 139s

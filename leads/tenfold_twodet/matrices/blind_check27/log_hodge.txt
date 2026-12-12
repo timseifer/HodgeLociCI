@@ -1,0 +1,14 @@
+Fermat Jacobian ring, degrees 0..8: {1, 8, 28, 56, 70, 56, 28, 8, 1}
+h^{6,0}_prim = dim R_-5 = 0
+h^{5,1}_prim = dim R_-2 = 0
+h^{4,2}_prim = dim R_1 = 8
+h^{3,3}_prim = dim R_4 = 70
+h^{2,4}_prim = dim R_7 = 8
+h^{1,5}_prim = dim R_10 = 0
+h^{0,6}_prim = dim R_13 = 0
+dim S_3 = 120, dim J_3 = 64, dim S_4 = 330, dim J_4 = 260
+dim PGL_8 = 63; moduli dim = 120 - 64 = 56
+MOD 32003 random two-det cubic: dim (ideal of 2x2 minors of A and B)_3 = 112 ; dim J_3 inside: 112
+   I_T: Hilbert function of T/I_T degrees 1..4 = (8, 30, 76, 155) ; codim (I_T + J)_4 = 1 ; codim (I_T+J)_3 = 13
+   dim T = 3, degree 9 ; G in I_T: true
+   Jacobian ring of G degrees 0..8: {1, 8, 28, 56, 70, 56, 28, 8, 1}

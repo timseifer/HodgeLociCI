@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (31)
+## Entries on this page (32)
 
 | id | status | title |
 |---|---|---|
@@ -28,6 +28,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-TANGENT-OF-W-TURNS](#d-tangent-of-w-turns) | `EXACT` | At a Fermat point of the divisor D the tangent hyperplane of W_lambda turns linearly with lambda |
 | [D-FERMAT-RATIONAL-PAIRS-ORDER2](#d-fermat-rational-pairs-order2) | `EXACT` | Rational Fermat pairs: the order-2 form vanishes exactly at lambda_0 = (-1)^(c-1), no other special value |
 | [D-FERMAT-LINEAR-CYCLES-SPAN](#d-fermat-linear-cycles-span) | `EXACT` | Fermat varieties: for which (dimension, degree) the linear cycles span all Hodge classes (night-run counts) |
+| [D-TWO-DET-GERM-ALONG-ARC](#d-two-det-germ-along-arc) | `COMPUTED_ONLY` | Along T2's sixfold arc (eps = 1/400, 1/800, 1/1600) the transported class [P1] - [P2] is proportional to the primitive class of the two-determinant threefold T; tangent rank 112, codim (I_T + J)_4 = 1, Hodge map of rank 8 (numerical); germ identification (argument) |
 | [D-TENFOLD-PRODUCT-POINTS](#d-tenfold-product-points) | `PAPER_ARGUMENT_AI` | Tenfold lead: exact structure at product points C(w,z) + c_1(p) + c_2(q); the cubic model is a determinant; two period identities on the rank-one locus |
 | [D-TENFOLD-FERMAT-THREE-PLANE-FAMILY](#d-tenfold-fermat-three-plane-family) | `PROVED_AI_UNREVIEWED` | A 3-parameter family of cubic tenfolds through the Fermat tenfold (Fermat plus a Heisenberg trilinear term): it lies in the Coble family, and the three-plane class stays Hodge on it (AI proof, unreviewed) |
 | [D-TENFOLD-COBLE-FERMAT-ARCS](#d-tenfold-coble-fermat-arcs) | `MOD_P` | Explicit arcs of the Coble family through the Fermat tenfold, with no symmetry and no free terms: the three-plane class satisfies all period equations to orders 10-12 (MOD p); every change to the Coble relation fails at the predicted order |
@@ -1072,6 +1073,99 @@ Hodge classes of a Fermat variety and the rank of the period matrix of all linea
 periods of linear spaces with fermatPeriodPolynomial but has no function for the full Hodge-class count).
 
 **Session references (files not public).** LEDGER.md "Facts" (first two items), "Open targets (ranked)" (item 3); session folder fermat/.
+
+---
+
+## D-TWO-DET-GERM-ALONG-ARC
+
+**Along T2's sixfold arc (eps = 1/400, 1/800, 1/1600) the transported class [P1] - [P2] is proportional to the primitive class of the two-determinant threefold T; tangent rank 112, codim (I_T + J)_4 = 1, Hodge map of rank 8 (numerical); germ identification (argument)**
+
+kind: `result` | area: `movasati_conjecture` | status: **`COMPUTED_ONLY`**
+
+**Statement.**
+
+```text
+Setting: T2's arc F_eps into the divisor D (Fermat cubic sixfold, two 3-planes P1, P2 meeting in a point), the
+transported class [P1] - [P2] as a functional psi_eps on quartics (period series to order 30), and A, B with
+det A + det B = F_eps (D-SECOND-MATRIX-FOUND-NUMERICAL). T = {rows 1,2 of A proportional} n {rows 1,2 of B
+proportional}, I_T = the six 2 x 2 minors of those rows. At each of eps = 1/400, 1/800, 1/1600 (NUMERICAL):
+(1) the span of the 144 cubics cof(A)_ij x_k, cof(B)_ij x_k has rank 112 (each matrix alone 56); s112 = 1.8e-26 /
+    3.5e-29 / 6.8e-32 scales exactly like eps^9, s113 below the arithmetic floor; the 32-dimensional gauge lies in the
+    kernel;
+(2) codim (I_T + J)_4 = 1 in R_4 (dim R_4 / J_4 = 70): s70 at the accuracy of det B (1e-42 / 3e-49 / 8e-56), s69 about
+    eps^3 (1.6e-10 / 2.5e-11 / 3.1e-12); psi kills the 69 directions to 4e-34 / 4e-40 / 7e-46; same for (rows A,
+    columns B); negative control (rows of a random matrix) O(0.1);
+(3) the map cubics -> C^8, G -> (psi(G x_i))_i has rank 8: s1..s7 = 198..537, s8 = 3.9e-4 / 9.7e-5 / 2.4e-5 (exactly
+    eps^2), about 1e60 above noise; its kernel equals the 112-dimensional two-determinant tangent span.
+ARG (from (1)-(3) and h^{4,2} = 8, h^{5,1} = h^{6,0} = 0, EXACT): at such a point the Hodge locus of psi is a smooth
+germ of codimension 8 with tangent ker of (3) (Carlson-Griffiths, LIT); the two-determinant image is a smooth germ of
+the same dimension 112 (rank >= 112 by semicontinuity, <= 112 by the gauge, at one point); it lies in the Hodge locus
+of [T] - 3h^3 whose primitive part is proportional to psi by (2); so the germs coincide. Content: near the arc
+(eps != 0 small) the component of the Hodge locus of [P1] - [P2] through the arc is the closure of the two-determinant
+family -- the arc-wise content of D-W-MINUS1-IS-TWO-DET-CLOSURE, by computation instead of the paper chain.
+```
+
+**Data.**
+
+Residual |det A + det B - F_eps| / |F_eps| = 2.8e-25 / 4.5e-30 / 6.8e-35 (scales like eps^16) against |det A| / |F| =
+1.6e18 / 1.0e20 / 6.4e21. At 1/400 s112 (1.8e-26) is below that residual; at 1/800 8x above, at 1/1600 1000x above:
+"rank 112, not noise" rests on the eps^9 law, not on a gap at each eps. dim J_4 = 260, dim (I_T)_4 = 175. MOD 32003 at
+a random two-determinant cubic (checker): Hilbert function of T 8, 30, 76, 155, codim (I_T + J)_4 = 1, deg T = 9.
+
+**Conditions.**
+
+Three fixed eps; series truncated at order 30; floating point (mpmath 80-250 digits in the original; Macaulay2 CC_850
+in the check); the matrices are those of D-SECOND-MATRIX-FOUND-NUMERICAL. The germ statement is an argument (ARG) on
+these numbers plus literature facts, not a theorem.
+
+**Evidence.**
+
+leads/tenfold_twodet/matrices/: PREREG_class_match.md, cm1_class_match.py (consistency only: not independent of the
+construction), cm2_tangent_rank.py + logs_cm2.txt, cm3_codimIJ4.py + logs_cm3.txt, cm4_hodge_rank.py (session of
+29 Nov 2026).
+
+**Independent check.**
+
+Blind check 27 (leads/tenfold_twodet/matrices/blind_check27/, own Macaulay2 code over CC_850, forbidden to read the
+cm* scripts and logs): (1), (2), (3) and the residual CONFIRMED at all three eps, with the qualifications in data; the
+ARG PARTLY: sound as an argument, with two corrections worked in here (constant rank comes from semicontinuity plus the
+gauge at a single point, not from three points; normalising the generator cubics, not the rows of B, removes the
+spread behind "rank 53 at B").
+
+**Not established.**
+
+PROVED status. Missing (blind check 27): (a) one common point -- psi is at the truncated F_eps, T at det A + det B
+(they differ by 4.5e-30; a certified pair (A*, B*) on the true arc would fix this); (b) certified error bounds; (c) the
+fact that the functional of [T]_prim kills I(T)_4 + J_4 for this (non complete intersection) T must be cited or
+argued, and flatness of T nearby; T.T = 15 taken from the registry; (d) the step from the germ at one eps to the
+whole arc and to the component (rank 8 at all small eps != 0, Cattani-Deligne-Kaplan, irreducibility of the
+two-determinant closure); (e) anything at eps = 0 (s8, s112 -> 0): the flat limit of T stays open. The sign of the
+proportionality.
+
+**Known before.**
+
+D-TWO-DET-HODGE-LOCUS and D-W-MINUS1-IS-TWO-DET-CLOSURE (the paper-chain version, PAPER_ARGUMENT_AI);
+D-TWO-DET-FAMILY-NUMBERS (codimension 8, T of degree 9); rStation paper #5 (u/lelong_ridge, cubic sixfolds and the
+lambda family; https://rstation.ai/problems/hodge_conjecture/papers/5) for the setting of the two components.
+
+**Reproduce.**
+
+```text
+From the repository root (Python 3 with mpmath; minutes per eps), e.g.:
+    python3 leads/tenfold_twodet/matrices/cm2_tangent_rank.py 800 120
+(cm3_codimIJ4.py, cm4_hodge_rank.py likewise); the independent version (Macaulay2 1.22, no mpmath needed) is in
+leads/tenfold_twodet/matrices/blind_check27/ (prep.py, then c12.m2, c3.m2, c4.m2; REPORT.md).
+```
+
+**Next step.**
+
+Certify one point (interval Newton for (A, B) with det A + det B on the arc, certified series tail) to turn (1)-(3)
+into exact-with-error-bounds statements; then the flat limit of T (O-RECOVER-MATRICES-AND-LIMIT-OF-T).
+
+**Session references (files not public).**
+
+Session of 29 Nov 2026 (Claude Opus 5.5, handoff leads/HANDOFF_2026-11-29.md section 2a); blind check 27 on 30 Nov
+2026.
 
 ---
 

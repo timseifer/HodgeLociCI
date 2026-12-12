@@ -1,0 +1,7 @@
+P0: degree bound 432, taylor [0, 0, 17981], predicted [0, 0, 17981], agree [True, True, True]
+P1: degree bound 432, taylor [0, 0, 0], predicted [0, 0, 0], agree [True, True, True]
+P2: degree bound 432, taylor [0, 0, 21479], predicted [0, 0, 21479], agree [True, True, True]
+P3: degree bound 432, taylor [0, 0, 3129], predicted [0, 0, 3129], agree [True, True, True]
+P4: degree bound 432, taylor [0, 0, 23491], predicted [0, 0, 23491], agree [True, True, True]
+P5: degree bound 432, taylor [0, 0, 0], predicted [0, 0, 0], agree [True, True, True]
+SUMMARY leads/third_order/t5out/k3d4_s1_p32003: points 1000 (held out 8); e^0 6/6, e^1 6/6, e^2 6/6 (4 nonzero predictions)

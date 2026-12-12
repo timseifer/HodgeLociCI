@@ -1,0 +1,14 @@
+RES k=2 d=4 p=32003 seed=1 m=0 A#1 dense LHS=8494 RHS=8494 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=2 d=4 p=32003 seed=1 m=0 A#2 dense LHS=-4340 RHS=-4340 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=2 d=4 p=32003 seed=1 m=0 A#3 dense LHS=-7953 RHS=-7953 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=0
+RES k=2 d=4 p=32003 seed=1 m=1 A#1 sparse LHS=0 RHS=0 EQ=1 NZ=0 ctrl_w1_EQ=1 ctrl_drop_EQ=1
+RES k=2 d=4 p=32003 seed=1 m=1 A#2 sparse LHS=-15344 RHS=-15344 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0
+RES k=2 d=4 p=32003 seed=1 m=1 A#3 sparse LHS=7274 RHS=7274 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=1
+RES k=2 d=4 p=32003 seed=1 m=2 A#1 sparse LHS=13044 RHS=13044 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=1
+RES k=2 d=4 p=32003 seed=1 m=2 A#2 sparse LHS=0 RHS=0 EQ=1 NZ=0 ctrl_w1_EQ=1 ctrl_drop_EQ=1
+RES k=2 d=4 p=32003 seed=1 m=2 A#3 sparse LHS=-8769 RHS=-8769 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=1
+RES k=2 d=4 p=32003 seed=1 m=3 A#1 sparse LHS=-8596 RHS=-8596 EQ=1 NZ=1 ctrl_w1_EQ=1 ctrl_drop_EQ=1
+RES k=2 d=4 p=32003 seed=1 m=3 A#2 sparse LHS=0 RHS=0 EQ=1 NZ=0 ctrl_w1_EQ=1 ctrl_drop_EQ=1
+RES k=2 d=4 p=32003 seed=1 m=3 A#3 sparse LHS=0 RHS=0 EQ=1 NZ=0 ctrl_w1_EQ=1 ctrl_drop_EQ=1
+
+halt 1

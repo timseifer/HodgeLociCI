@@ -1,0 +1,13 @@
+-- warning: experimental computation over inexact field begun
+--          results not reliable (one warning given per session)
+eps = 1/400, |psi| (2-norm on the 330 monomials) = 486.003
+4. singular values of H (psi as given): {537.297, 443.656, 396.82, 396.819, 229.105, 229.104, 198.408, .000389714}
+   divided by |psi|: {1.10554, .912867, .816496, .816494, .471406, .471404, .408244, 8.01875e-7}
+   |H * (unit J_3 generators)| max column = 3.30078e-65
+   J_3: s63..s66 = {.995286, .995197, 0, 0}
+   H restricted to the complement of J_3 (8 x 56): {537.297, 443.656, 396.82, 396.819, 229.105, 229.104, 198.408, .000389714}
+   tangent span: s111..s114 = {2.068e-26, 1.77875e-26, 0, 0}
+   |H * (orthonormal basis of the 112-dim tangent span)| : max column = 7.03173e-23, Frobenius = 1.70588e-22
+   same, per direction (last 8 tangent directions, smallest s): {2.81464e-23, 6.52604e-24, 1.30192e-23, 6.08072e-24, 1.91988e-23, 2.56564e-23, 6.64448e-24, 3.32113e-24}
+   H on the 8-dim orthogonal complement of the tangent: singular values {537.297, 443.656, 396.82, 396.819, 229.105, 229.104, 198.408, .000389714}
+   gauge vectors (144 x 36): singular values 30..36: {.3767, .376433, 2.77821e-8, 2.53615e-8, 1.8567e-8, 1.8634e-206, 0}

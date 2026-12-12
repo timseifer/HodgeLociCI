@@ -1,0 +1,43 @@
+-- claim 3: codim (I_T + J)_4 and psi on I_T.   usage: M2 --script c3.m2 E
+E = value scriptCommandLine#1;
+load "/home/claude/HodgeLociCI/leads/tenfold_twodet/matrices/blind_check27/common.m2";
+<< "eps = 1/" << E << ", precision " << p << " bits, |psi| = " << sci psinorm << endl;
+q2 = first entries B2;
+-- J_4
+Jgen = flatten apply(8, i -> apply(q2, m -> diff(x_i, Fm) * m));
+JM = normcols cv(Jgen, 4);
+t0 = cpuTime();
+(SJ, UJ, VJ) = SVD (JM | map(CC_p^330, CC_p^42, 0));
+SJ = toList SJ;
+<< "3a. J_4: 288 generators; s258..s262 = " << apply({257,258,259,260,261}, i -> sci SJ#i) << "  s288 = " << sci SJ#287 << "  [" << (cpuTime()-t0) << " s]" << endl;
+rkJ = #select(SJ, s -> s > 1e-150);
+<< "    numerical rank (s > 1e-150): " << rkJ << " -> dim R_4/J_4 = " << 330 - rkJ << endl;
+UJb = UJ_{0..259}; Uc = UJ_{260..329};
+psiJ = flatten entries (psiv * UJb);
+<< "    psi on an orthonormal basis of J_4: max |psi(q)|/|psi| = " << sci(max apply(psiJ, z -> abs z) / psinorm) << endl;
+phi = psiv * Uc;  phin = nrmM phi;
+UcH = transpose matrix applyTable(entries Uc, conjugate);
+<< "    check: |UcH * Uc - I| = " << sci nrmM(UcH * Uc - id_(CC_p^70)) << endl;
+<< "    |psi restricted to the complement| / |psi| = " << sci(phin / psinorm) << endl;
+testT = (name, quads) -> (
+    qs := apply(quads, f -> f * (1/nrmP f));
+    gens4 := flatten apply(qs, f -> apply(q2, m -> f * m));
+    IM := normcols cv(gens4, 4);
+    t1 := cpuTime();
+    (ST, UT, VT) := SVD IM; ST = toList ST;
+    rk := #select(ST, s -> s > 1e-150);
+    << "3b. " << name << ": " << #gens4 << " quartics, s174..s177 = " << apply({173,174,175,176}, i -> if i < #ST then sci ST#i else "-") << " numerical rank " << rk << "  [" << (cpuTime()-t1) << " s]" << endl;
+    psiT := flatten entries (psiv * UT_{0..(rk-1)});
+    << "    psi on an orthonormal basis of I_T,4: max |psi(q)|/|psi| = " << sci(max apply(psiT, z -> abs z) / psinorm) << endl;
+    C := UcH * IM;
+    (SC, UC, VC) := SVD C; SC = toList SC;
+    << "    (I_T + J)_4 in R_4/J_4 (70 x " << #gens4 << "): s1 = " << sci SC#0 << ", s65..s70 = " << apply({64,65,66,67,68,69}, i -> sci SC#i) << endl;
+    w := apply(70, k -> (phi * UC_{k})_(0,0));
+    << "    |phi(w_k)|/|phi| for k = 1..69 max = " << sci(max apply(69, k -> abs w#k) / phin) << " ; k = 70: " << sci(abs(w#69)/phin) << endl;
+    << "    per k (k=60..70): " << apply(toList(59..69), k -> sci(abs(w#k)/phin)) << endl;
+    SC);
+sRR = testT("I_T (rows 1,2 of A; rows 1,2 of B)", minorsRows A | minorsRows B);
+sRC = testT("I_T' (rows 1,2 of A; columns 1,2 of B)", minorsRows A | minorsCols B);
+setRandomSeed 27;
+Crand = matrix apply(3, i -> apply(3, j -> sum(8, k -> toCC(toRR(p, random(-100,100)/37), toRR(p, random(-100,100)/37)) * x_k)));
+sCtl = testT("control (rows of A; rows of a random matrix C)", minorsRows A | minorsRows Crand);

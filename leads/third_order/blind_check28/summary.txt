@@ -1,0 +1,94 @@
+b1_k1_d3_p31991_s1_m4.log: done=True exit=[('0', '1')] errors=0
+b1_k1_d3_p31991_s2_m4.log: done=True exit=[('0', '0')] errors=0
+b1_k1_d3_p32003_s1_m4.log: done=True exit=[('0', '1')] errors=0
+b1_k1_d3_p32003_s2_m4.log: done=True exit=[('0', '0')] errors=0
+b1_k1_d4_p31991_s1_m4.log: done=True exit=[('0', '2')] errors=0
+b1_k1_d4_p31991_s2_m4.log: done=True exit=[('0', '2')] errors=0
+b1_k1_d4_p32003_s1_m4.log: done=True exit=[('0', '2')] errors=0
+b1_k1_d4_p32003_s2_m4.log: done=True exit=[('0', '1')] errors=0
+b1_k2_d3_p31991_s1_m4.log: done=True exit=[('0', '152')] errors=0
+b1_k2_d3_p31991_s2_m4.log: done=True exit=[('0', '116')] errors=0
+b1_k2_d3_p32003_s1_m4.log: done=True exit=[('0', '159')] errors=0
+b1_k2_d3_p32003_s2_m4.log: done=True exit=[('0', '139')] errors=0
+b1_k2_d4_p31991_s1_m3.log: done=True exit=[('0', '269')] errors=0
+b1_k2_d4_p31991_s2_m3.log: done=True exit=[('0', '295')] errors=0
+b1_k2_d4_p32003_s1_m3.log: done=True exit=[('0', '209')] errors=0
+b1_k2_d4_p32003_s1_m4.log: done=False exit=[('124', '1500')] errors=0
+b1_k2_d4_p32003_s2_m3.log: done=True exit=[('0', '212')] errors=0
+b1_k3_d3_p31991_s1_m4.log: done=True exit=[('0', '1439')] errors=0
+b1_k3_d3_p32003_s1_m4.log: done=False exit=[('124', '2400')] errors=0
+b1_k3_d4_p32003_s1_m4.log: done=False exit=[] errors=0
+b2_k1_d3_p31991_s1_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d3_p31991_s1_m21_m30.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d3_p31991_s2_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d3_p32003_s1_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d3_p32003_s1_m21_m30.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d3_p32003_s2_m20_m31.log: done=True exit=[('0', '1')] errors=0
+b2_k1_d4_p31991_s1_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d4_p31991_s1_m21_m30.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d4_p31991_s2_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d4_p32003_s1_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d4_p32003_s1_m21_m30.log: done=True exit=[('0', '0')] errors=0
+b2_k1_d4_p32003_s2_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k2_d3_p31991_s1_m20_m31.log: done=True exit=[('0', '1')] errors=0
+b2_k2_d3_p31991_s1_m21_m30.log: done=True exit=[('0', '1')] errors=0
+b2_k2_d3_p31991_s2_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k2_d3_p32003_s1_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k2_d3_p32003_s1_m21_m30.log: done=True exit=[('0', '1')] errors=0
+b2_k2_d3_p32003_s2_m20_m31.log: done=True exit=[('0', '0')] errors=0
+b2_k2_d4_p31991_s1_m20_m31.log: done=True exit=[('0', '2')] errors=0
+b2_k2_d4_p31991_s2_m20_m31.log: done=True exit=[('0', '3')] errors=0
+b2_k2_d4_p32003_s1_m20_m31.log: done=True exit=[('0', '2')] errors=0
+b2_k2_d4_p32003_s2_m20_m31.log: done=True exit=[('0', '2')] errors=0
+b2_k3_d3_p31991_s1_m20_m31.log: done=True exit=[('0', '5')] errors=0
+b2_k3_d3_p31991_s2_m20_m31.log: done=True exit=[('0', '5')] errors=0
+b2_k3_d3_p32003_s1_m20_m31.log: done=True exit=[('0', '5')] errors=0
+b2_k3_d3_p32003_s2_m20_m31.log: done=True exit=[('0', '4')] errors=0
+b2_k3_d4_p31991_s1_m20_m31.log: done=True exit=[('0', '25')] errors=0
+b2_k3_d4_p31991_s2_m20_m31.log: done=True exit=[('0', '24')] errors=0
+b2_k3_d4_p32003_s1_m20_m31.log: done=True exit=[('0', '24')] errors=0
+b2_k3_d4_p32003_s2_m20_m31.log: done=True exit=[('0', '24')] errors=0
+
+B1: (k,d,m): tests, equal, nonzero, ctrl weights=1 equal, ctrl drop-term equal, primes, A kinds
+  (1, 3, 0): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=12 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 3, 1): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 3, 2): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 3, 3): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 3, 4): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 4, 0): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=12 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 4, 1): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 4, 2): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 4, 3): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (1, 4, 4): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (2, 3, 0): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=12 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (2, 3, 1): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (2, 3, 2): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (2, 3, 3): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=0 prodform=12
+  (2, 3, 4): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=0 prodform=12
+  (2, 4, 0): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=12 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=12 prodform=0
+  (2, 4, 1): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=0 prodform=12
+  (2, 4, 2): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=0 prodform=12
+  (2, 4, 3): tests=12 EQ=12 NZ=12 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=6 p31991=6 dense=0 prodform=12
+  (2, 4, 4): tests=1 EQ=1 NZ=1 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=1 p31991=0 dense=0 prodform=1
+  (3, 3, 0): tests=4 EQ=4 NZ=4 ctrl_w1_EQ=4 ctrl_drop_EQ=0 p32003=2 p31991=2 dense=4 prodform=0
+  (3, 3, 1): tests=4 EQ=4 NZ=4 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=2 p31991=2 dense=0 prodform=4
+  (3, 3, 2): tests=4 EQ=4 NZ=4 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=2 p31991=2 dense=0 prodform=4
+  (3, 3, 3): tests=4 EQ=4 NZ=4 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=2 p31991=2 dense=0 prodform=4
+  (3, 3, 4): tests=3 EQ=3 NZ=3 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=1 p31991=2 dense=0 prodform=3
+  (3, 4, 0): tests=2 EQ=2 NZ=2 ctrl_w1_EQ=2 ctrl_drop_EQ=0 p32003=2 p31991=0 dense=0 prodform=2
+  (3, 4, 1): tests=2 EQ=2 NZ=2 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=2 p31991=0 dense=0 prodform=2
+  (3, 4, 2): tests=2 EQ=2 NZ=2 ctrl_w1_EQ=0 ctrl_drop_EQ=0 p32003=2 p31991=0 dense=0 prodform=2
+
+B2: (k,d,Ptype): counts (x/y = equal or nonzero out of tests where the field was computed)
+  (1, 3, 'denseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=16/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=0/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 M2_EQ0=8/8 M2_EQ1=8/8 M2_EQ2=8/8 NZ0=16
+  (1, 3, 'sparseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=10/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=6/16 ctrl_w1_EQ=4/16 M3_EQ1=16/16 M3_EQ2=16/16 M2_EQ0=8/8 M2_EQ1=8/8 M2_EQ2=8/8 NZ0=10
+  (1, 4, 'denseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=16/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=0/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 M2_EQ0=8/8 M2_EQ1=8/8 M2_EQ2=8/8 NZ0=16
+  (1, 4, 'sparseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=12/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=4/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 M2_EQ0=8/8 M2_EQ1=8/8 M2_EQ2=8/8 NZ0=2
+  (2, 3, 'denseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=16/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=0/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 M2_EQ0=8/8 M2_EQ1=8/8 M2_EQ2=8/8 NZ0=16
+  (2, 3, 'sparseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=14/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=2/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 M2_EQ0=8/8 M2_EQ1=8/8 M2_EQ2=8/8 NZ0=6
+  (2, 4, 'denseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=16/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=0/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 NZ0=16
+  (2, 4, 'sparseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=8/16 NZ2=8/16 ctrl_nohalf_EQ=8/16 ctrl_flip_EQ=8/16 ctrl_w1_EQ=8/16 M3_EQ1=16/16 M3_EQ2=16/16 NZ0=2
+  (3, 3, 'denseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=16/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=0/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 NZ0=16
+  (3, 3, 'sparseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=10/16 NZ2=14/16 ctrl_nohalf_EQ=2/16 ctrl_flip_EQ=6/16 ctrl_w1_EQ=4/16 M3_EQ1=16/16 M3_EQ2=16/16 NZ0=2
+  (3, 4, 'denseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=16/16 NZ2=16/16 ctrl_nohalf_EQ=0/16 ctrl_flip_EQ=0/16 ctrl_w1_EQ=0/16 M3_EQ1=16/16 M3_EQ2=16/16 NZ0=16
+  (3, 4, 'sparseP'): tests=16 (p32003=8, p31991=8) EQ0=16/16 EQ1=16/16 EQ2=16/16 NZ1=4/16 NZ2=8/16 ctrl_nohalf_EQ=8/16 ctrl_flip_EQ=12/16 ctrl_w1_EQ=10/16 M3_EQ1=16/16 M3_EQ2=16/16 NZ0=2

@@ -1,0 +1,32 @@
+int K=1; int Dd=3; int PR=31991; int SEED=1; int MMAX=4; int NA=3;
+// B1 core: expects int K, Dd, PR, SEED, MMAX, NA defined. AI-written, unreviewed.
+LIB "res28.lib";
+int n = 2*K + 2; int t = (K+1)*(Dd-2); int i; int m; int s;
+ring R = PR, (x(0..n-1)), dp;
+system("random", 1000*SEED + 10*K + Dd);
+ideal phi; ideal psi; poly F = 0;
+for (i=1; i<=K+1; i++) { phi[i] = var(i); psi[i] = randDense(Dd-1); F = F + phi[i]*psi[i]; }
+list dF; for (i=1; i<=n; i++) { dF[i] = diff(F, var(i)); }
+list RD; RD[1] = Rdata(phi, psi, 0);
+int thr = 4000; int nt = 25;
+for (m=0; m<=MMAX; m++) {
+  RD[m+2] = Rdata(phi, psi, m+1);
+  int DA = t + m*Dd + 1;
+  for (s=1; s<=NA; s++) {
+    list A; for (i=1; i<=n; i++) { A[i] = randForm(DA, thr, nt); }
+    string kind = "dense"; if (nmon(DA) > thr) { kind = "sparse"; }
+    list tl; list tr;
+    for (i=1; i<=n; i++) { tl[i] = list(number(1), list(A[i], dF[i])); tr[i] = list(number(1), list(diff(A[i], var(i)))); }
+    number L0 = RmSum(RD[m+2], tl, 0, 0); number R0 = RmSum(RD[m+1], tr, 0, 0);
+    number L1 = RmSum(RD[m+2], tl, 1, 0); number R1 = RmSum(RD[m+1], tr, 1, 0);
+    number L2 = RmSum(RD[m+2], tl, 0, 1);
+    "RES k=" + string(K) + " d=" + string(Dd) + " p=" + string(PR) + " seed=" + string(SEED) + " m=" + string(m)
+      + " A#" + string(s) + " " + kind + " LHS=" + string(L0) + " RHS=" + string(R0)
+      + " EQ=" + string(L0 == R0) + " NZ=" + string(L0 != 0)
+      + " ctrl_w1_EQ=" + string(L1 == R1) + " ctrl_drop_EQ=" + string(L2 == R0);
+    kill A; kill kind; kill tl; kill tr; kill L0; kill R0; kill L1; kill R1; kill L2;
+  }
+  kill DA;
+}
+"DONE";
+quit;

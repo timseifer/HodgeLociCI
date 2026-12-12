@@ -2931,7 +2931,7 @@ Numerical, eps = 1/800, 250 digits (mx4_pipeline.py with N = 30, then polish.py)
 
 **Evidence.** leads/tenfold_twodet/matrices/results/route_c/ (log, JSON, polished matrices), polish.py, crt/, arc_true_order31.txt, periods_deg4_order30.txt, PREREG_route_c.md (Outcome).
 
-**Independent check.** Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 (own code, 280 digits, from the polished matrices): residual 4.47e-30, det A 8.8e-67, det B 4.5e-50, relation ranks 1 and 3 -- CONFIRMED; the Jacobian rank 53 at B NOT confirmed (tolerance-dependent).
+**Independent check.** Blind check 25 (separate agent, own code, from the JSON): det A - G_A 5.1e-46, det B - G_B 8.4e-13 (before the polish), G_A + G_B = F, relation ranks 3 and 1 -- CONFIRMED. Blind check 26 (own code, 280 digits, from the polished matrices): residual 4.47e-30, det A 8.8e-67, det B 4.5e-50, relation ranks 1 and 3 -- CONFIRMED; the Jacobian rank 53 at B NOT confirmed (tolerance-dependent). Blind check 27 (30 Nov 2026, Macaulay2 CC_850): the drop at 53 is a scaling artifact of the raw generators; with the generator cubics normalised the cofactor span of B has rank 56 (A 56, both 112) at the arithmetic floor (see D-TWO-DET-GERM-ALONG-ARC).
 
 **Not established.** The matrices as series in eps or at other eps; exactness; the flat limit of T and its class at the cubic of D (the actual replacement for the paper chain of D-W-MINUS1-IS-TWO-DET-CLOSURE); what B's special type means geometrically.
 

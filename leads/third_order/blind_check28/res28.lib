@@ -1,0 +1,188 @@
+// res28.lib -- blind check 28, own Grothendieck residue code (Singular). AI-written, unreviewed.
+// Res[P/g] = (prod deg g_i) * c(P)/c(det Jac g); c = coefficient of the unique standard monomial of degree sigma.
+option(redSB); option(redTail);
+
+proc resData(ideal g)
+{
+  int n = nvars(basering);
+  if (ncols(g) != n) { ERROR("need n elements"); }
+  int i; int pd = 1; int sd = 0;
+  for (i=1; i<=n; i++) { pd = pd*deg(g[i]); sd = sd + deg(g[i]); }
+  int sigma = sd - n;
+  ideal G = std(g);
+  if (vdim(G) != pd) { ERROR("not a complete intersection: vdim " + string(vdim(G)) + " vs " + string(pd)); }
+  ideal kb = kbase(G, sigma);
+  if (size(kb) != 1) { ERROR("socle not 1-dim"); }
+  poly mono = kb[1];
+  poly NJ = detMod(jacob(g), G);
+  if (NJ == 0) { ERROR("Jac in ideal"); }
+  if (size(NJ) != 1 || leadmonom(NJ) != mono) { ERROR("NF(Jac) not a multiple of socle monomial"); }
+  list D = G, sigma, mono, leadcoef(NJ), pd;
+  return(D);
+}
+
+// NF of det(M) modulo G: Laplace DP over column subsets (bitmasks), reducing after every product
+proc detMod(matrix M, ideal G)
+{
+  int n = nrows(M); int r; int S; int j; int pos; int bit; int N = 2^n;
+  list mn; mn[N] = 0;                 // mn[S+1] = minor(rows 1..|S|, columns S)
+  mn[1] = poly(1);
+  list pc; pc[N] = 0;                 // popcount
+  for (S=0; S<N; S++) { r = 0; for (j=0; j<n; j++) { if ((S div 2^j) mod 2 == 1) { r++; } } pc[S+1] = r; }
+  for (S=1; S<N; S++) {
+    r = pc[S+1]; poly acc = 0; pos = 0;
+    for (j=0; j<n; j++) {
+      bit = 2^j;
+      if ((S div bit) mod 2 == 1) {
+        pos++;
+        if (M[r, j+1] != 0 && mn[S-bit+1] != 0) {
+          acc = acc + (-1)^(r+pos) * reduce(M[r, j+1]*mn[S-bit+1], G);
+        }
+      }
+    }
+    mn[S+1] = reduce(acc, G); kill acc;
+  }
+  return(mn[N]);
+}
+
+// coefficient of socle monomial in NF of a polynomial already reduced (or not)
+proc socCoef(list D, poly q)
+{
+  ideal G = D[1];
+  poly r = reduce(jet(q, D[2]) - jet(q, D[2]-1), G);   // degree-sigma part only
+  if (r == 0) { return(number(0)); }
+  if (size(r) != 1 || leadmonom(r) != D[3]) { ERROR("NF not multiple of socle monomial"); }
+  return(leadcoef(r));
+}
+
+proc resVal(list D, poly q)
+{
+  number c = socCoef(D, q);
+  return(D[5]*c/D[4]);
+}
+
+// residue of a product of factors, using NF(fg) = NF(NF(f)NF(g)); only the degree-sigma part counts
+proc resProd(list D, list fac)
+{
+  ideal G = D[1];
+  int i; int tot = 0;
+  for (i=1; i<=size(fac); i++) { tot = tot + deg(fac[i]); }
+  if (tot != D[2]) { return(number(0)); }
+  poly r = 1;
+  for (i=1; i<=size(fac); i++) { r = reduce(r*reduce(fac[i], G), G); }
+  return(resVal(D, r));
+}
+
+// all a in N^K with |a| = m
+proc comps(int K, int m)
+{
+  list L; int i; int j; list S; intvec v;
+  if (K == 1) { v = m; L[1] = v; return(L); }
+  for (i=0; i<=m; i++) {
+    S = comps(K-1, m-i);
+    for (j=1; j<=size(S); j++) { v = S[j], i; L[size(L)+1] = v; }
+  }
+  return(L);
+}
+
+proc factv(intvec a)
+{
+  int i; int f = 1; int j;
+  for (i=1; i<=size(a); i++) { for (j=2; j<=a[i]; j++) { f = f*j; } }
+  return(f);
+}
+
+// interleaved pair sequence (phi_0^(a0+1), psi_0^(a0+1), ...)
+proc pairSeq(ideal phi, ideal psi, intvec a)
+{
+  ideal g; int i;
+  for (i=1; i<=ncols(phi); i++) { g[2*i-1] = phi[i]^(a[i]+1); g[2*i] = psi[i]^(a[i]+1); }
+  return(g);
+}
+
+// precompute residue data for all |a| = m; returns list of (a, weight, D)
+proc Rdata(ideal phi, ideal psi, int m)
+{
+  list A = comps(ncols(phi), m); list out; int i;
+  for (i=1; i<=size(A); i++) {
+    list D = resData(pairSeq(phi, psi, A[i]));
+    out[i] = list(A[i], factv(A[i]), D);
+    kill D;
+  }
+  return(out);
+}
+
+// R_m of a product of factors; mode 0: weights a!, mode 1: weights 1; skip = index of term to drop (0: none)
+proc Rm(list RD, list fac, int mode, int skip)
+{
+  number s = 0; int i; number w;
+  for (i=1; i<=size(RD); i++) {
+    if (i != skip) {
+      if (mode == 0) { w = RD[i][2]; } else { w = 1; }
+      s = s + w*resProd(RD[i][3], fac);
+    }
+  }
+  return(s);
+}
+
+// R_m of a sum of products: list of (coef, list fac)
+proc RmSum(list RD, list terms, int mode, int skip)
+{
+  number s = 0; int i;
+  for (i=1; i<=size(terms); i++) { s = s + terms[i][1]*Rm(RD, terms[i][2], mode, skip); }
+  return(s);
+}
+
+// per-ideal values v[i] = Res_(a_i)[sum of terms] (unweighted); then combine
+proc RmVals(list RD, list terms)
+{
+  list v; int i; int j;
+  for (i=1; i<=size(RD); i++) {
+    number s = 0;
+    for (j=1; j<=size(terms); j++) { s = s + terms[j][1]*resProd(RD[i][3], terms[j][2]); }
+    v[i] = s; kill s;
+  }
+  return(v);
+}
+proc combine(list RD, list v, int mode, int skip)
+{
+  number s = 0; int i;
+  for (i=1; i<=size(RD); i++) {
+    if (i != skip) { if (mode == 0) { s = s + RD[i][2]*v[i]; } else { s = s + v[i]; } }
+  }
+  return(s);
+}
+
+proc randcoef() { return(number(random(1, 2147483646))); }
+
+proc randDense(int D)
+{
+  ideal M = maxideal(D); poly f = 0; int i;
+  if (D == 0) { return(poly(randcoef())); }
+  for (i=1; i<=ncols(M); i++) { f = f + randcoef()*M[i]; }
+  return(f);
+}
+
+proc randSparse(int D, int nt)
+{
+  poly f = 0; int i; int j; poly mo; int n = nvars(basering);
+  for (i=1; i<=nt; i++) {
+    mo = 1;
+    for (j=1; j<=D; j++) { mo = mo*var(random(1, n)); }
+    f = f + randcoef()*mo;
+  }
+  return(f);
+}
+
+proc nmon(int D)
+{
+  bigint b = 1; int i; int n = nvars(basering);
+  for (i=1; i<=n-1; i++) { b = b*(D+i); b = b div i; }
+  return(b);
+}
+
+proc randForm(int D, int thr, int nt)
+{
+  if (nmon(D) <= thr) { return(randDense(D)); }
+  return(randSparse(D, nt));
+}
