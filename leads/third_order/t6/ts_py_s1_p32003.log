@@ -1,0 +1,5 @@
+controls: L(random * dF) = [0, 0, 0, 0] (must be 0), L(socle monomial) = 1 (must be 1)
+test 0: L(P*G1^2) = 27654
+test 1: L(P*G1^2) = 21740
+test 2: L(P*G1^2) = 1843
+SUMMARY p=32003 seed=1: P*G1^2 not in J for 3/3

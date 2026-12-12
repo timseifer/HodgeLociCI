@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (13)
+## Entries on this page (14)
 
 | id | status | title |
 |---|---|---|
@@ -24,6 +24,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-CUBIC-EIGHTFOLD-INVARIANT](#d-cubic-eightfold-invariant) | `PROVED_AI_UNREVIEWED` | Cubic eightfolds (4-planes meeting in a line) and sixfolds (3-planes meeting in a line): the invariant D |
 | [D-SURFACES-DISJOINT-CURVES](#d-surfaces-disjoint-curves) | `PROVED_AI_UNREVIEWED` | Disjoint complete-intersection curves on surfaces (tau = 0, c = 2): law (r+1)/r, special coefficient -1 |
 | [D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES](#d-residue-ibp-and-transport-identities) | `PROVED_AI_UNREVIEWED` | Two residue identities for R_m(P) = sum_\|a\|=m a! Res[P/(phi^(a+1), psi^(a+1))]: integration by parts R_(m+1)(A.dF) = R_m(div A), and the e^1, e^2 Taylor coefficients of Res[P/(phi + e a, psi + e b)] |
+| [D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD](#d-third-order-formula-quartic-sixfold) | `PROVED_AI_UNREVIEWED` | Third-order period formula in the socle degree for quartic sixfolds containing a 3-plane: I_2 = (kappa/20) R_2 on all of degree 16 (conditional on Lemma 2.1 of note 3) |
 | [D-TENFOLD-COBLE-ARC-ORDERS](#d-tenfold-coble-arc-orders) | `MOD_P` | Tenfold lead: the explicit arc of the Coble family through a point of F_T satisfies the Hodge condition for [V] exactly at orders 2 and 3 (prescribed terms, no freedom; MOD p) |
 
 ## Related entries on other pages
@@ -930,6 +931,80 @@ Use B2 as a derivation, not a test: with Lemma 2.1 it fixes I_2 on R_t K^2 + J (
 O-THIRD-ORDER-PERIOD-FORMULA for the socle degree.
 
 **Session references (files not public).** Sessions of 29 Nov (t1-t4), 30 Nov (t5, blind check 28) and 12 Dec 2026 (blind check 28 report).
+
+---
+
+## D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD
+
+**Third-order period formula in the socle degree for quartic sixfolds containing a 3-plane: I_2 = (kappa/20) R_2 on all of degree 16 (conditional on Lemma 2.1 of note 3)**
+
+kind: `result` | area: `second_order` | status: **`PROVED_AI_UNREVIEWED`**
+
+**Statement.**
+
+```text
+Quartic sixfolds (k = 3, d = 4, n = 8), F = sum_nu x_nu psi_nu smooth, Y = {x_0 = .. = x_3 = 0}, kappa as in Lemma 2.1
+of the unreviewed note 3, I_m(f) = integral over [Y] of f Omega / F^(k+1+m), R_m as in
+D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES. Then I_2 = kappa k!/(k+2)! R_2 = (kappa/20) R_2 on ALL of degree 16, the
+socle degree of the Jacobian ring, where Griffiths-Dwork leaves one number free.
+Proof (AI, unreviewed). (1) Transport: along F_e = sum (x_nu + e a_nu)(psi_nu + e b_nu) the class [Y] moves with the
+3-plane Y_e; the period of P Omega / F_e^(k+1) over it is kappa Res[P / (x + e a, psi + e b)] (Lemma 2.1(1) at F_e,
+kappa independent of e); expanding the integral on a fixed cycle gives the e^2 coefficient (k+1)(k+2)/2 I_2(P G1^2) -
+(k+1) I_1(P G2); with B2 and I_1 = kappa/(k+1) R_1 (Lemma 2.1(3)) this gives I_2(P G1^2) = (kappa/20) R_2(P G1^2) for
+all P (degree 8), a, b. (2) On J_16 both sides are fixed by the level below (Griffiths-Dwork for I, B1 for R) and
+agree. (3) Socle reach: some P G1^2 is not in J, at EVERY smooth such F: J is generated in degree 3, so x_0^2 is not in
+J; R/J is Gorenstein with socle degree 16, so L(x_0^2 Q) != 0 for some Q of degree 14; products P b^2 span degree 14;
+take a = 0, G1 = x_0 b_0. The span of all P G1^2 is (I_Y'^2)_16 with I_Y' = (x, psi). Since (R/J)_16 is 1-dimensional,
+(1)-(3) give the formula on all of degree 16. Together with D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES (all degrees above
+the socle) the third-order formula I_2 = (kappa/20) R_2 holds in every degree where I_2 is defined for these sixfolds.
+```
+
+**Data.**
+
+Socle reach MOD p (L = socle functional, controls L(J_16) = 0): session t6 at F = sum (x^4 + x y^3) (Thom-Sebastiani),
+6/6 tests nonzero at 32003 and 31991; blind check 29 at four smooth F (two Thom-Sebastiani, two coupled non
+Thom-Sebastiani), both primes, all nonzero, controls passing.
+
+**Conditions.**
+
+Conditional on Lemma 2.1 (1) and (3) of the unreviewed note 3 (D-POINTWISE-FORMULA) -- (3) on all of degree 12 --
+and on D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES; LIT: Griffiths-Dwork reduction, Macaulay/Gorenstein duality for the
+Jacobian ring, transport of the class with the plane. Only m = 2 and (k, d) = (3, 4).
+
+**Evidence.**
+
+leads/third_order/t6/ (PREREG.md -- written after the first runs, recorded there; t6_socle_ts.py and logs);
+derivation: leads/third_order/blind_check28/REPORT.md ("Caution on how B2 is interpreted").
+
+**Independent check.**
+
+Blind check 29 (leads/blind_check29/, own Macaulay2 code, forbidden to read t6): socle reach CONFIRMED (MOD p) at four
+smooth F and PROVED (AI, unreviewed) at every smooth F by the duality argument above (which supersedes the session's
+"open condition" argument, valid only at good primes); the derivation from blind check 28 checked: no algebraic gap,
+the two routes give the same constant kappa/20.
+
+**Not established.**
+
+Human review. Lemma 2.1 itself is unreviewed. Degrees BELOW the socle for other (k, d, m) (there the span of the
+P G1^m and their lower-order companions need not cover R/J; open). Fourth and higher order in the socle degree.
+
+**Known before.** D-POINTWISE-FORMULA (Lemma 2.1, first and second order); O-THIRD-ORDER-PERIOD-FORMULA (the question).
+
+**Reproduce.**
+
+```text
+From the repository root (Python 3, about 30 s per prime):
+    python3 leads/third_order/t6/t6_socle_ts.py 32003 1 3
+Independent: leads/blind_check29/run_c.sh (Macaulay2).
+```
+
+**Next step.**
+
+Use I_2 = (kappa/20) R_2 for third-order periods of linear 3-planes on quartic sixfolds (cheap: residues only) in the
+stuck items that need third-order periods (O-E1-GENERAL-POINT-AND-E2); the same argument for other socle cases with
+m = 2 (2d = (k+1)(d-2), e.g. (k, d) = (2, 6)) and for m = 3.
+
+**Session references (files not public).** Session of 12 Dec 2026 (Claude Opus 5.5); blind checks 28 and 29.
 
 ---
 

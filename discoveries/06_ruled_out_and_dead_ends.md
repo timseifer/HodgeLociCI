@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (39)
+## Entries on this page (40)
 
 | id | status | title |
 |---|---|---|
@@ -25,6 +25,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [N-NUMERICAL-RANDOM-START-SEARCH](#n-numerical-random-start-search) | `RULED_OUT` | Random-start numerical search for solutions of the balanced system has no evidential value |
 | [N-SYMMETRIC-DEGENERATION-PENCIL](#n-symmetric-degeneration-pencil) | `RULED_OUT` | Degenerating to a symmetric point can never show emptiness of the balanced regime at pencil-type points |
 | [N-LOW-DEGREE-CERTIFICATES-PENCIL](#n-low-degree-certificates-pencil) | `STUCK` | No inconsistency certificate for the balanced system up to weighted degree 8; all exact runs timed out |
+| [N-PENCIL-MSOLVE-FULL-SYSTEM](#n-pencil-msolve-full-system) | `RULED_OUT` | msolve (F4) on the full balanced system at a split pencil-type point runs out of memory at Groebner degree 8 on a 7 GB machine |
 | [N-TWODET-FIT](#n-twodet-fit) | `STUCK` | Numerical least-squares fitting of a cubic by det A + det B does not converge even on an exact sum |
 | [N-CODIM-IJ4-AT-FERMAT](#n-codim-ij4-at-fermat) | `RULED_OUT` | 'codim (I_T + J)_4 = 1' fails at the Fermat cubic sixfold: the value there is 16 |
 | [N-T3-ARC-BEYOND-ORDER-7](#n-t3-arc-beyond-order-7) | `RULED_OUT` | The exported arc six_lam-1_arc.txt is a truncation of a true arc only modulo eps^8 |
@@ -575,6 +576,50 @@ analogue with time limits below about half an hour, and do not look for nilpoten
 degree 10: all tried. See O-PENCIL-REGIME for what would unstick it.
 
 **Session references (files not public).** LEDGER_DISCOVERY.md "[T1] 16:47Z", "[T1] 18:10Z", "[T1] 19:20Z" (item 4), "[T1] 19:32Z".
+
+---
+
+## N-PENCIL-MSOLVE-FULL-SYSTEM
+
+**msolve (F4) on the full balanced system at a split pencil-type point runs out of memory at Groebner degree 8 on a 7 GB machine**
+
+kind: `dead_end` | area: `fake_linear_cycles` | status: **`RULED_OUT`**
+
+**Statement.**
+
+The split-point system of O-PENCIL-REGIME (18 equations in tau (6) and q (12), plus L(q) = 1 for a random linear L)
+was given to msolve 0.6 (-g 2, one thread) at a random net mod 32003: degree 7 needed an 83477 x 257177 matrix
+(362 s); the run died at degree 8 under a 4.5 GB cap. The planted control (net (v0^3, ., .), positive-dimensional
+solution set) was killed at 5.9 GB after 872 s. Expected degree of regularity about 19. The rank-one chart tau = (0, l)
+(15 unknowns, 12 Dec 2026) also died at degree 7 under a 3 GB cap (230 s).
+
+**Conditions.** 2 cores, about 7 GB; msolve from Ubuntu; one net, one prime. Ruled out only as a route on this hardware.
+
+**Evidence.** leads/pencil_msolve/PREREG.md (outcome section), runs/s1_p32003_random.log, runs/s1_p32003_planted.log, runs/s1_p32003_rankone0.log.
+
+**Independent check.** none (a negative about resources).
+
+**Not established.** Anything about solutions of the full system.
+
+**Known before.** N-LOW-DEGREE-CERTIFICATES-PENCIL (Singular std / slimgb timed out).
+
+**Reproduce.**
+
+```text
+From the repository root (Macaulay2 1.22, msolve; needs well over 6 GB):
+    M2 --script leads/pencil_msolve/make_system.m2 32003 1 random /tmp/s1.ms
+    msolve -g 2 -v 2 -f /tmp/s1.ms -o /tmp/s1.out
+```
+
+**Do not repeat.**
+
+Do not rerun the full 18-unknown system, or the rank-one charts (15-16 unknowns), with msolve on a machine with less
+than about 32 GB. tau = 0 is done (see D-PENCIL-TAU-ZERO-SUBCASE); for the rest, eliminate tau through the linear
+system M(q) tau = 0 of the t-equations, or use a bigger machine.
+
+**Next step.** The rank-one and rank-two tau sub-cases separately, or a bigger machine.
+
+**Session references (files not public).** Session of 30 Nov 2026 (Claude Opus 5.5).
 
 ---
 

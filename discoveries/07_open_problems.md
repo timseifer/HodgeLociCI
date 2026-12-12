@@ -144,6 +144,10 @@ expected at a general net, but this is not shown. Also open: the corank-2 surfac
 (non-split) pencil-type point, described by formula at split points only.
 A solution would only be the leading term of a possible component of codimension 43 through the pencil-type
 stratum, still to be tested at higher order. Status: live question, not a candidate.
+Update (12 Dec 2026): the sub-case tau = 0 is settled at a general net (D-PENCIL-TAU-ZERO-SUBCASE); blind check 29
+observed (MOD p + ARG, not rechecked) that tau = 0 solutions occur on a divisor of nets, so the special locus is
+larger than the l^4 family. msolve on the full system and on the rank-one charts does not fit 7 GB
+(N-PENCIL-MSOLVE-FULL-SYSTEM).
 
 **Conditions.** D-PENCIL-TYPE-CLOSED-PART, D-PENCIL-REDUCTION-TO-W.
 
@@ -163,7 +167,8 @@ worthless (N-NUMERICAL-RANDOM-START-SEARCH); symmetric degenerations cannot help
 
 **Next step.**
 
-Run an F4-type engine (msolve or Magma; neither was installed in the session) on the split-point system, first on
+tau = 0 done; for tau != 0 use the normal form eps = m_1^3 + m_2^3 (see D-PENCIL-TAU-ZERO-SUBCASE) or a machine with
+much more memory (N-PENCIL-MSOLVE-FULL-SYSTEM). Original: run an F4-type engine on the split-point system, first on
 the two-variable analogue (10 unknowns, 10 equations), at one non-symmetric point modulo a prime below 2^31;
 emptiness at one pencil-type point implies emptiness at the general one. Alternative: prove that the incidence
 variety {graded homomorphisms C[t,n]/J_w -> R_h} has no component of dimension >= 21 over the 21-dimensional
@@ -187,12 +192,17 @@ It is what blocks: the exact version of "the cone locus E1 is a component of the
 the quartic form Psi_S at a general Noether-Lefschetz surface, which needs third-order periods at non-split
 surfaces); extra equations for the balanced regime at pencil-type points; and second-order data along strata
 without the p-adic or dual-number detour.
+Update (12 Dec 2026): partly answered. With R_m(P) = sum_|a|=m a! Res[P/(phi^(a+1), psi^(a+1))]: I_m = kappa
+k!/(k+m)! R_m in every degree above the socle degree (D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES, via Griffiths-Dwork),
+and I_2 = (kappa/20) R_2 also in the socle degree for quartic sixfolds with a 3-plane
+(D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD); all conditional on Lemma 2.1 and AI-unreviewed. Still open: degrees below the
+socle for m >= 2, other socle cases, m >= 3 in the socle degree, and the use in O-E1-GENERAL-POINT-AND-E2.
 
 **Conditions.** n/a
 
 **Evidence.** Team T1, 16:26Z (item C: why the E1 statement is stuck), 19:27Z (item C.4).
 
-**Independent check.** none
+**Independent check.** none for the question; the partial answers above went through blind checks 28 and 29.
 
 **Not established.** n/a
 
@@ -202,7 +212,9 @@ without the p-adic or dual-number detour.
 
 **Next step.**
 
-Derive the eps^3 coefficient of the vanishing period functions along F_eps = sum (phi + eps a)(psi + eps b) as in
+(Done for the socle degree of quartic sixfolds, see the update.) Remaining: the transport argument at order m with
+the companions P G1^(m-2j) G2^j, for degrees below the socle; then apply to O-E1-GENERAL-POINT-AND-E2. Original:
+derive the eps^3 coefficient of the vanishing period functions along F_eps = sum (phi + eps a)(psi + eps b) as in
 the proof of Lemma 2.1(3), and test it against the dual-number route (M-DUAL-NUMBER-AND-PADIC-SECOND-ORDER) one
 order higher, at a quartic sixfold with four linear P^3.
 

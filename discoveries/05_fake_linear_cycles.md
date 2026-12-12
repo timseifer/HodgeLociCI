@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (12)
+## Entries on this page (13)
 
 | id | status | title |
 |---|---|---|
@@ -22,6 +22,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-CORANK6-STRATA](#d-corank6-strata) | `PAPER_ARGUMENT_AI` | At general 'three hyperplanes through a common plane' points of Sigma_4 the reduced Hodge locus is Sigma_4 |
 | [D-PENCIL-TYPE-CLOSED-PART](#d-pencil-type-closed-part) | `MOD_P` | Pencil-type points of Sigma_4 (corank 12): no branch transversal to Sigma_4; two of three regimes excluded |
 | [D-PENCIL-REDUCTION-TO-W](#d-pencil-reduction-to-w) | `PAPER_ARGUMENT_AI` | At split pencil-type points the leading problem is Res_h of one polynomial w(t1,t2,n1,n2) independent of the cubics |
+| [D-PENCIL-TAU-ZERO-SUBCASE](#d-pencil-tau-zero-subcase) | `PROVED_AI_UNREVIEWED` | Balanced pencil system, sub-case tau = 0: no solution with q != 0 at a general net (reduces to m^2 = 0 in (R_h)_4) |
 | [D-PENCIL-W-ALGEBRA](#d-pencil-w-algebra) | `EXACT` | Algebraic properties of the polynomial w: no critical point with n != 0; (n1,n2)^4 in the Jacobian ideal |
 | [D-FAKE-TYPE-FIRST-RANKS-OTHER-DEGREES](#d-fake-type-first-ranks-other-degrees) | `MOD_P` | First-order ranks for combinations of the linear spaces of one P^(k+1)-section in other degrees |
 
@@ -31,6 +32,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 |---|---|---|---|---|
 | [N-SYMMETRIC-DEGENERATION-PENCIL](06_ruled_out_and_dead_ends.md#n-symmetric-degeneration-pencil) | dead_end | `RULED_OUT` | 06 | Degenerating to a symmetric point can never show emptiness of the balanced regime at pencil-type points |
 | [N-LOW-DEGREE-CERTIFICATES-PENCIL](06_ruled_out_and_dead_ends.md#n-low-degree-certificates-pencil) | dead_end | `STUCK` | 06 | No inconsistency certificate for the balanced system up to weighted degree 8; all exact runs timed out |
+| [N-PENCIL-MSOLVE-FULL-SYSTEM](06_ruled_out_and_dead_ends.md#n-pencil-msolve-full-system) | dead_end | `RULED_OUT` | 06 | msolve (F4) on the full balanced system at a split pencil-type point runs out of memory at Groebner degree 8 on a 7 GB machine |
 | [N-REDUCED-LOCUS-IS-SIGMA4-AT-FERMAT](06_ruled_out_and_dead_ends.md#n-reduced-locus-is-sigma4-at-fermat) | negative | `RULED_OUT` | 06 | 'The reduced Hodge locus of the fake class is Sigma_4 near the Fermat point' is false; so is the third-order criterion |
 | [N-DPRIME-PROXY](06_ruled_out_and_dead_ends.md#n-dprime-proxy) | dead_end | `RULED_OUT` | 06 | The auxiliary class D' at the Fermat point is a poor proxy for the general point of the cone locus E1 |
 | [O-PENCIL-REGIME](07_open_problems.md#o-pencil-regime) | open | `STUCK` | 07 | Pencil-type points of Sigma_4: does the balanced system (nu ~ tau^2) have a solution at a general point? |
@@ -668,6 +670,68 @@ not reproducible from this repository: the comparison with residues is a session
 of w are in D-PENCIL-W-ALGEBRA.
 
 **Session references (files not public).** LEDGER_DISCOVERY.md "[T1] 19:20Z", "[T1] 19:27Z", "[T1] 19:32Z", "[CHECK C21] 19:42Z", "[COORD] 19:33Z".
+
+---
+
+## D-PENCIL-TAU-ZERO-SUBCASE
+
+**Balanced pencil system, sub-case tau = 0: no solution with q != 0 at a general net (reduces to m^2 = 0 in (R_h)_4)**
+
+kind: `result` | area: `fake_linear_cycles` | status: **`PROVED_AI_UNREVIEWED`**
+
+**Statement.**
+
+```text
+In the split-point system of O-PENCIL-REGIME (D-PENCIL-REDUCTION-TO-W), put tau = 0. Then every t-equation vanishes
+identically (each term of dw/dt_i has t-degree 2 -- EXACT) and the n-equations become grad eps(q_1, q_2) = 0 in
+(R_h)_4, eps the binary cubic part of w (6 w(0, n) = -eps(n)), disc(eps) = -136587/32 != 0 (EXACT). Reduction
+(PROVED, AI, unreviewed): eps is GL2-equivalent over C to m_1^3 + m_2^3, so a solution with q != 0 exists iff some
+nonzero ternary quadric m has m^2 = 0 in (R_h)_4. At two integer nets that system has Groebner basis {1} over QQ
+(EXACT); the set of nets with such an m is closed; so at a general net the sub-case tau = 0 has only q = 0.
+```
+
+**Data.**
+
+MOD p: session (msolve, 12 equations in the 12 q-coordinates plus L(q) = 1): basis {1} at 3 random nets (32003 x 2,
+31991), != {1} at the planted net (v0^3, ., .) each time. Blind check 29 (own builder): basis {1} at 5 random nets,
+both primes; planted control != {1}; full and reduced systems agree at 13 nets.
+Observation of blind check 29 (MOD p + ARG; NOT independently rechecked): tau = 0 solutions exist on a DIVISOR of
+nets -- nets built from m^2 = sum_j v_j h_j ("conic nets", m a smooth conic) have no l^4 in the ideal -- so the special
+locus is larger than the codimension-4 l^4 family of D-PENCIL-REDUCTION-TO-W (f). Does not affect general nets.
+
+**Conditions.** General net; the instance z = (1, 2, 4, -1), a = (3, 1, 0, -3) of w (the reduction uses only disc(eps) != 0).
+
+**Evidence.** leads/pencil_msolve/ (PREREG.md with outcomes; make_system.m2 modes tauzero, tauzeroplanted; runs/*tauzero*).
+
+**Independent check.**
+
+Blind check 29 (leads/blind_check29/, own Macaulay2 code, forbidden to read make_system.m2 and runs/): CONFIRMED
+(MOD p); found the m^2 reduction and settled the characteristic-0 statement (EXACT 6-unknown computation over QQ). It
+also corrected the session's offered shortcut: "the two quadrics d eps/dn_a have no common zero" alone does NOT settle
+the sub-case.
+
+**Not established.**
+
+The cases tau != 0 (rank-one and rank-two tau): O-PENCIL-REGIME stays open. Higher-order behaviour of the solutions on
+the special divisor.
+
+**Known before.** D-PENCIL-REDUCTION-TO-W, D-PENCIL-W-ALGEBRA (Team T1's reduction and w).
+
+**Reproduce.**
+
+```text
+From the repository root (Macaulay2 1.22 and msolve; seconds):
+    M2 --script leads/pencil_msolve/make_system.m2 32003 1 tauzero /tmp/tz.ms
+    msolve -g 2 -f /tmp/tz.ms -o /tmp/tz.out
+Exact (QQ) version: leads/blind_check29/run_d.sh.
+```
+
+**Next step.**
+
+The same normal form for the full system: with eps = m_1^3 + m_2^3 the n-equations read S(tau) q = M^T (m_1^2, m_2^2)
+(q = M^(-1) m), which may make the tau != 0 cases tractable.
+
+**Session references (files not public).** Session of 30 Nov / 12 Dec 2026 (Claude Opus 5.5); blind check 29.
 
 ---
 
