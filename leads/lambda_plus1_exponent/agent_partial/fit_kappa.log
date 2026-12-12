@@ -1,0 +1,35 @@
+(points, 16)
+(checks, {{true, true, true, 7, true, true, 7, true}})
+(0, identically 0 at all points)
+                8    8  3    8    8  2      8    8     8    8   3
+(1, (3, 3, 16, (-z + -)t  + (-z + -)t  + (- -z - -)t - -z - -, t , {(-1, 2, 0), (1, 1, 0), (0, 0, 3)}))
+                9    9       9    9         9    9     9    9
+(2, identically 0 at all points)
+                16    8  3    16    8  2      16    8     16    8   3
+(3, (3, 3, 16, (--z - -)t  + (--z - -)t  + (- --z + -)t - --z + -, t , {(-1, 2, 0), (1, 1, 0), (0, 0, 3)}))
+                 9    9        9    9          9    9      9    9
+(4, identically 0 at all points)
+(5, identically 0 at all points)
+                  16    8  3      16    8  2    16    8     16    8   3
+(6, (3, 3, 16, (- --z + -)t  + (- --z + -)t  + (--z - -)t + --z - -, t , {(-1, 2, 0), (1, 1, 0), (0, 0, 3)}))
+                   9    9          9    9        9    9      9    9
+(7, identically 0 at all points)
+                  16    8  3      16    8  2    16    8     16    8   3
+(8, (3, 3, 16, (- --z + -)t  + (- --z + -)t  + (--z - -)t + --z - -, t , {(-1, 2, 0), (1, 1, 0), (0, 0, 3)}))
+                   9    9          9    9        9    9      9    9
+                  8    8  3      8    8  2    8    8     8    8   3
+(9, (3, 3, 16, (- -z - -)t  + (- -z - -)t  + (-z + -)t + -z + -, t , {(-1, 2, 0), (1, 1, 0), (0, 0, 3)}))
+                  9    9         9    9       9    9     9    9
+(10, identically 0 at all points)
+                   8    8  3      8    8  2    8    8     8    8   3
+(11, (3, 3, 16, (- -z - -)t  + (- -z - -)t  + (-z + -)t + -z + -, t , {(-1, 2, 0), (1, 1, 0), (0, 0, 3)}))
+                   9    9         9    9       9    9     9    9
+(12, identically 0 at all points)
+(13, identically 0 at all points)
+(14, identically 0 at all points)
+(15, identically 0 at all points)
+(16, identically 0 at all points)
+(17, identically 0 at all points)
+(18, identically 0 at all points)
+(reference component, 1)
+(all components proportional to a fixed vector (ratio lambda-independent):, true)

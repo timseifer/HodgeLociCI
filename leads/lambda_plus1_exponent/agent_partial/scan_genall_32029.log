@@ -1,0 +1,11 @@
+scan_local.m2:26:35:(3):[6]: warning: local declaration of B shields variable with same name
+(2, {true, true, true, 7, true, true, 7, true}, 235.864)
+(3, {true, true, true, 7, true, true, 7, true}, 187.89)
+(4, {true, true, true, 7, true, true, 7, true}, 183.864)
+(5, {true, true, true, 7, true, true, 7, true}, 184.385)
+(-2, {true, true, true, 7, true, true, 7, true}, 181.62)
+(-3, {true, true, true, 7, true, true, 7, true}, 189.903)
+(1/2, {true, true, true, 7, true, true, 7, true}, 186.056)
+(1/3, {true, true, true, 7, true, true, 7, true}, 185.365)
+(-1/2, {true, true, true, 7, true, true, 7, true}, 193.424)
+(3/2, {true, true, true, 7, true, true, 7, true}, 199.794)
