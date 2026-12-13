@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (14)
+## Entries on this page (15)
 
 | id | status | title |
 |---|---|---|
@@ -19,6 +19,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-POINTWISE-FORMULA](#d-pointwise-formula) | `PROVED_AI_UNREVIEWED` | Pointwise second-order period formula: a sum of residue symbols with one pair squared |
 | [D-LINEAR-LIST-SECOND-ORDER](#d-linear-list-second-order) | `PROVED_AI_UNREVIEWED` | Two linear subspaces, lambda != lambda_0: non-reduced structure on V_Z exactly for the list L |
 | [D-SECOND-ORDER-EXCEPTIONS](#d-second-order-exceptions) | `MOD_P` | Exceptions to 'all excess directions die': rows with K = 0 and one row where only some die |
+| [D-SOME-DIE-616-NOT-A-COMPONENT](#d-some-die-616-not-a-component) | `MOD_P` | Type (6; 1; 1; 3) (two plane cubics sharing a cubic surface on a sextic surface): V_Z is not a component of the Hodge locus of [Y1] + lambda [Y2] for lambda != 1; near a general point the locus is V_Z x (cone over a smooth conic), codimension 10 |
 | [D-COPLANAR-LINES-FERMAT](#d-coplanar-lines-fermat) | `EXACT` | Two coplanar lines on Fermat surfaces: the second-order term vanishes on the quintic, not on the sextic |
 | [D-CUBIC-SIXFOLD-DETC](#d-cubic-sixfold-detc) | `PROVED_AI_UNREVIEWED` | Cubic sixfolds, two 3-planes meeting in a point: Hessian = nu * det C * ((lambda-1)/lambda) * A^2 |
 | [D-CUBIC-EIGHTFOLD-INVARIANT](#d-cubic-eightfold-invariant) | `PROVED_AI_UNREVIEWED` | Cubic eightfolds (4-planes meeting in a line) and sixfolds (3-planes meeting in a line): the invariant D |
@@ -528,6 +529,69 @@ s = secondOrderObstruction(W, 2); print(s#"dimK", s#"verdict");
 Expected: (0, ALL SURVIVE). All rows: tests/validation/12_session_second_order.m2, part (c).
 
 **Session references (files not public).** night/paper3/paper3.tex (table tab:tau); tests/SOURCES.md E4; tests/expected/12_session_second_order.out.
+
+---
+
+## D-SOME-DIE-616-NOT-A-COMPONENT
+
+**Type (6; 1; 1; 3) (two plane cubics sharing a cubic surface on a sextic surface): V_Z is not a component of the Hodge locus of [Y1] + lambda [Y2] for lambda != 1; near a general point the locus is V_Z x (cone over a smooth conic), codimension 10**
+
+kind: `result` | area: `second_order` | status: **`MOD_P`**
+
+**Statement.**
+
+```text
+F = f M h + p s in P^3 (deg f = deg h = 1, deg M = 4, deg p = deg s = 3), Y1 = V(f, p), Y2 = V(h, p), V_Z the locus
+where this configuration persists. At random instances: codim V_Z = 12 (T V_Z = (fM, hM, fh, p, s)_6, dimension 72
+of 84), while the Hodge locus is cut out by h^{2,0} = 10 equations (MOD p). Hence every component through a point of
+V_Z has codimension <= 10, and V_Z is not a component for any lambda (ARG). For lambda != 1 (tested 2, -2, 5/3, 3):
+the first-order map has rank 9, kernel T V_Z + 3 excess dimensions, one dependent equation (dim K = 1), and its
+second-order quadric on the excess space has rank 3 (MOD p). With the implicit function theorem and the Morse lemma
+with parameters (ARG), near a general point of V_Z the Hodge locus is V_Z x (cone over a smooth conic): irreducible,
+codimension 10, singular along V_Z. At lambda = 1 the locus is smooth of codimension 9: the sextics containing a
+(2,3) complete intersection (kernel (p, s, fh, M)_6). This resolves the SOME DIE verdict of D-SECOND-ORDER-EXCEPTIONS
+(b) at general points. General form (a near-tautology): when dim K < e_tau, V_Z is not a component of the reduced locus.
+```
+
+**Data.**
+
+Session (leads/local_hodge_locus/c1_dimension.m2, package functions): seeds 1, 2 mod 32003, lambda in {2, -2, 5/3,
+3}: dim T V_Z = 72, codim 12, e_tau = 3, dim K = 1, quadric rank 3, common zero locus a conic. Blind check 31 (own
+Jacobian-ring computation, seeds 1, 2 mod 32003 and seed 1 mod 10007): the same numbers, rank 9 for lambda in
+{2, -2, 5/3, 3, 1, -1}; the package's excess vectors lie in its kernel and fill it with T V_Z; the Hessian of the
+quadric has rank 3.
+
+**Conditions.**
+
+Random instances (general points of V_Z), two primes; the quadric is the package's (second-order formula of the
+unreviewed note 3), not recomputed independently; the local structure is ARG (implicit function theorem, Morse
+lemma with parameters, constant rank along V_Z near a general point).
+
+**Evidence.** leads/local_hodge_locus/ (PREREG.md with addendum, c1_dimension.m2), 13 Dec 2026.
+
+**Independent check.**
+
+Blind check 31 (leads/blind_check31/, own code, did not read c1_dimension.m2): numbers CONFIRMED (MOD p); ARG
+sound with two clarifications worked in above (why g vanishes to order 2 along V_Z: constant rank along V_Z near a
+general point; the general version is near-tautological and needs dim K = full cokernel).
+
+**Not established.**
+
+What the codimension-10 component is geometrically (which surfaces, which curve classes; for surfaces every Hodge class
+is algebraic, so it is a Noether-Lefschetz component). Special points of V_Z.
+
+**Known before.** D-SECOND-ORDER-EXCEPTIONS (the SOME DIE verdict), O-COMMON-ZEROS-AND-SECOND-ORDER-GAPS item (1).
+
+**Reproduce.**
+
+```text
+From the repository root (Macaulay2 1.22; about a minute):
+    M2 --script leads/local_hodge_locus/c1_dimension.m2
+```
+
+**Next step.** Identify the codimension-10 component (e.g. its general member's Neron-Severi lattice); other SOME DIE types, if any.
+
+**Session references (files not public).** Session of 13 Dec 2026 (Claude Opus 5.5); blind check 31.
 
 ---
 

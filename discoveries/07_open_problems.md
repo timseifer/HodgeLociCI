@@ -785,7 +785,8 @@ AGENT FINAL' (not run by it).
 
 **Next step.**
 
-For the package: time secondOrderObstruction on linear pairs (3,4,3), (3,4,2), (3,4,1) modulo 32003 with a column
+Item (1) for the type (6; 1; 1; 3) at general points: done, D-SOME-DIE-616-NOT-A-COMPONENT (13 Dec 2026). Remaining:
+special points. For the package: time secondOrderObstruction on linear pairs (3,4,3), (3,4,2), (3,4,1) modulo 32003 with a column
 subset of the linear system, and add a slow test. For (1): treat the type (6; 1; 1; 3) at a random instance to
 third order on the common zero locus.
 

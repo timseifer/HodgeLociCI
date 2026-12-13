@@ -1,0 +1,78 @@
+== seed 1 field ZZ/32003
+F == f M h + p s: true, deg M = 4
+dim S_6 = 84, dim (fM,hM,fh,p,s)_6 = 72, codim = 12
+dim (fh,p)_6 (sextics containing Y1 u Y2) = 51
+rank of differential of (f,h,M,p,s) -> fMh+ps: 72
+Hilbert function of R=S/J at 2,8,14,16,17: {10, 85, 10, 1, 0}
+lambda = 2: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+lambda = -2: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+         5
+lambda = -: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+         3
+lambda = 3: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+lambda = 1: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: true, dim(TVZ + G_lambda(E')) = 75
+lambda = -1: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+ker L_1 == (p,s,fh,M)_6: true
+dim (p,s,fh,M)_6 = 75 (codim 9); contained in ker L_1: true; ker of cW-map dim 75
+rank of {c1,c2,cW} in R_8: 2, rank{c1+c2, cW}: 1, rank {c1-c2,cW}: 2
+package: eTau = 3, codimVZ = 12, codimNLAtLambda0 = 9
+package lambda=2: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+  quadric: {-3868*n_0^2+9304*n_0*n_1+15706*n_1^2-591*n_0*n_2-385*n_1*n_2+n_2^2}
+  Q(l^2) for 5 random linear l: {12137, -583, 9077, -14167, 5295}
+package lambda=-2: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+               5
+package lambda=-: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+               3
+package lambda=3: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+== seed 2 field ZZ/32003
+F == f M h + p s: true, deg M = 4
+dim S_6 = 84, dim (fM,hM,fh,p,s)_6 = 72, codim = 12
+dim (fh,p)_6 (sextics containing Y1 u Y2) = 51
+rank of differential of (f,h,M,p,s) -> fMh+ps: 72
+Hilbert function of R=S/J at 2,8,14,16,17: {10, 85, 10, 1, 0}
+lambda = 2: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+lambda = -2: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+         5
+lambda = -: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+         3
+lambda = 3: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+lambda = 1: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: true, dim(TVZ + G_lambda(E')) = 75
+lambda = -1: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+ker L_1 == (p,s,fh,M)_6: true
+dim (p,s,fh,M)_6 = 75 (codim 9); contained in ker L_1: true; ker of cW-map dim 75
+rank of {c1,c2,cW} in R_8: 2, rank{c1+c2, cW}: 1, rank {c1-c2,cW}: 2
+package: eTau = 3, codimVZ = 12, codimNLAtLambda0 = 9
+package lambda=2: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+  quadric: {3190*n_0^2-5818*n_0*n_1+7338*n_1^2+14676*n_0*n_2-13834*n_1*n_2+n_2^2}
+  Q(l^2) for 5 random linear l: {10566, -15463, -10091, 10191, 4448}
+package lambda=-2: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+               5
+package lambda=-: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+               3
+package lambda=3: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+== seed 1 field ZZ/10007
+F == f M h + p s: true, deg M = 4
+dim S_6 = 84, dim (fM,hM,fh,p,s)_6 = 72, codim = 12
+dim (fh,p)_6 (sextics containing Y1 u Y2) = 51
+rank of differential of (f,h,M,p,s) -> fMh+ps: 72
+Hilbert function of R=S/J at 2,8,14,16,17: {10, 85, 10, 1, 0}
+lambda = 2: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+lambda = -2: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+         5
+lambda = -: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+         3
+lambda = 3: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+lambda = 1: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: true, dim(TVZ + G_lambda(E')) = 75
+lambda = -1: rank L = 9, dim ker = 75, TVZ in ker: true, G_lambda(N) in ker: true, N*M in ker: false, dim(TVZ + G_lambda(E')) = 75
+ker L_1 == (p,s,fh,M)_6: true
+dim (p,s,fh,M)_6 = 75 (codim 9); contained in ker L_1: true; ker of cW-map dim 75
+rank of {c1,c2,cW} in R_8: 2, rank{c1+c2, cW}: 1, rank {c1-c2,cW}: 2
+package: eTau = 3, codimVZ = 12, codimNLAtLambda0 = 9
+package lambda=2: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+  quadric: {-4455*n_0^2-1155*n_0*n_1-4798*n_1^2+411*n_0*n_2-4151*n_1*n_2+n_2^2}
+  Q(l^2) for 5 random linear l: {2752, 3331, -179, 3227, -2188}
+package lambda=-2: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+               5
+package lambda=-: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}
+               3
+package lambda=3: verdict SOME DIE, excess 3, dimK 1, rankOfQuadrics 1, #quadrics 1, my Hessian ranks {1}

@@ -1,0 +1,15 @@
+seed 1 ZZ/32003 lambda 2: Hessian rank 3, det 11706, package matrix ranks {3}, commonZeroLocusDim 1, Q = -3868*n_0^2+9304*n_0*n_1+15706*n_1^2-591*n_0*n_2-385*n_1*n_2+n_2^2
+seed 1 ZZ/32003 lambda -2: Hessian rank 3, det 11706, package matrix ranks {3}, commonZeroLocusDim 1, Q = -3868*n_0^2+9304*n_0*n_1+15706*n_1^2-591*n_0*n_2-385*n_1*n_2+n_2^2
+seed 1 ZZ/32003 lambda 5/3: Hessian rank 3, det 11706, package matrix ranks {3}, commonZeroLocusDim 1, Q = -3868*n_0^2+9304*n_0*n_1+15706*n_1^2-591*n_0*n_2-385*n_1*n_2+n_2^2
+seed 1 ZZ/32003 lambda 3: Hessian rank 3, det 11706, package matrix ranks {3}, commonZeroLocusDim 1, Q = -3868*n_0^2+9304*n_0*n_1+15706*n_1^2-591*n_0*n_2-385*n_1*n_2+n_2^2
+  lambda 1: ALL SURVIVE
+seed 2 ZZ/32003 lambda 2: Hessian rank 3, det -12111, package matrix ranks {3}, commonZeroLocusDim 1, Q = 3190*n_0^2-5818*n_0*n_1+7338*n_1^2+14676*n_0*n_2-13834*n_1*n_2+n_2^2
+seed 2 ZZ/32003 lambda -2: Hessian rank 3, det -12111, package matrix ranks {3}, commonZeroLocusDim 1, Q = 3190*n_0^2-5818*n_0*n_1+7338*n_1^2+14676*n_0*n_2-13834*n_1*n_2+n_2^2
+seed 2 ZZ/32003 lambda 5/3: Hessian rank 3, det -12111, package matrix ranks {3}, commonZeroLocusDim 1, Q = 3190*n_0^2-5818*n_0*n_1+7338*n_1^2+14676*n_0*n_2-13834*n_1*n_2+n_2^2
+seed 2 ZZ/32003 lambda 3: Hessian rank 3, det -12111, package matrix ranks {3}, commonZeroLocusDim 1, Q = 3190*n_0^2-5818*n_0*n_1+7338*n_1^2+14676*n_0*n_2-13834*n_1*n_2+n_2^2
+  lambda 1: ALL SURVIVE
+seed 1 ZZ/10007 lambda 2: Hessian rank 3, det 4675, package matrix ranks {3}, commonZeroLocusDim 1, Q = -4455*n_0^2-1155*n_0*n_1-4798*n_1^2+411*n_0*n_2-4151*n_1*n_2+n_2^2
+seed 1 ZZ/10007 lambda -2: Hessian rank 3, det 4675, package matrix ranks {3}, commonZeroLocusDim 1, Q = -4455*n_0^2-1155*n_0*n_1-4798*n_1^2+411*n_0*n_2-4151*n_1*n_2+n_2^2
+seed 1 ZZ/10007 lambda 5/3: Hessian rank 3, det 4675, package matrix ranks {3}, commonZeroLocusDim 1, Q = -4455*n_0^2-1155*n_0*n_1-4798*n_1^2+411*n_0*n_2-4151*n_1*n_2+n_2^2
+seed 1 ZZ/10007 lambda 3: Hessian rank 3, det 4675, package matrix ranks {3}, commonZeroLocusDim 1, Q = -4455*n_0^2-1155*n_0*n_1-4798*n_1^2+411*n_0*n_2-4151*n_1*n_2+n_2^2
+  lambda 1: ALL SURVIVE
