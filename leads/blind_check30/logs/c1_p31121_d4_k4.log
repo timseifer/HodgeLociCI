@@ -1,0 +1,17 @@
+start 31121 4 4 2 17 3 Sun Dec 13 02:44:36 UTC 2026
+p=31121 d=4 k=4 t=10 socle=20 z=-4102 P = det Jac: ok [cpu 1s]
+kappa = 9538 (fitted at m=0 on x_0^2*x_3^2*x_5^2*x_6*x_7*x_9^2) [cpu 1s]
+m=0 deg=10 (BELOW socle 20) type I: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=0 deg=10 (BELOW socle 20) type low: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=0 deg=10 (BELOW socle 20) type mix: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=0 deg=10 (BELOW socle 20) type rand: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=1 deg=14 (BELOW socle 20) type I: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 0 [cpu 1.7s]
+m=1 deg=14 (BELOW socle 20) type low: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.7s]
+m=1 deg=14 (BELOW socle 20) type mix: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 0 [cpu 1.7s]
+m=1 deg=14 (BELOW socle 20) type rand: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.7s]
+m=2 deg=18 (BELOW socle 20) type I: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 2, ctrl 1/m! equal 0 [cpu 2.2s]
+m=2 deg=18 (BELOW socle 20) type low: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 2.2s]
+m=2 deg=18 (BELOW socle 20) type mix: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 1, ctrl 1/m! equal 0 [cpu 2.2s]
+m=2 deg=18 (BELOW socle 20) type rand: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 2.2s]
+done
+exit 0 Sun Dec 13 02:44:38 UTC 2026

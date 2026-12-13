@@ -1,0 +1,11 @@
+M2/HodgeLociCI/Fermat.m2:65:32:(2):[10]: error: fermatRing: the prime must be 1 mod 2d = 8 (so that ZZ/p contains the 2d-th roots of unity)
+M2/HodgeLociCI/Fermat.m2:82:5:(2):[9]: --back trace--
+/usr/share/Macaulay2/Core/methods.m2:154:80:(1):[8]: --back trace--
+/usr/share/Macaulay2/Core/option.m2:17:8:(1):[7]: --back trace--
+leads/third_order/t7/t7_below_socle.m2:7:18:(3):[6]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:66:17:(0):[6]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:106:22:(1):[5]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:102:10:(1):[3]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:113:22:(1):[2]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:552:63:(0):[1]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:662:6:(0): --back trace--

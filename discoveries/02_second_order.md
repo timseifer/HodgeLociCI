@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (15)
+## Entries on this page (16)
 
 | id | status | title |
 |---|---|---|
@@ -26,6 +26,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-SURFACES-DISJOINT-CURVES](#d-surfaces-disjoint-curves) | `PROVED_AI_UNREVIEWED` | Disjoint complete-intersection curves on surfaces (tau = 0, c = 2): law (r+1)/r, special coefficient -1 |
 | [D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES](#d-residue-ibp-and-transport-identities) | `PROVED_AI_UNREVIEWED` | Two residue identities for R_m(P) = sum_\|a\|=m a! Res[P/(phi^(a+1), psi^(a+1))]: integration by parts R_(m+1)(A.dF) = R_m(div A), and the e^1, e^2 Taylor coefficients of Res[P/(phi + e a, psi + e b)] |
 | [D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD](#d-third-order-formula-quartic-sixfold) | `PROVED_AI_UNREVIEWED` | Third-order period formula in the socle degree for quartic sixfolds containing a 3-plane: I_2 = (kappa/20) R_2 on all of degree 16 (conditional on Lemma 2.1 of note 3) |
+| [D-ALL-ORDER-PERIOD-FORMULA](#d-all-order-period-formula) | `PAPER_ARGUMENT_AI` | All-order period formula for complete-intersection cycles: I_m = kappa k!/(k+m)! R_m in every degree, for every m (MOD p evidence + argument) |
 | [D-TENFOLD-COBLE-ARC-ORDERS](#d-tenfold-coble-arc-orders) | `MOD_P` | Tenfold lead: the explicit arc of the Coble family through a point of F_T satisfies the Hodge condition for [V] exactly at orders 2 and 3 (prescribed terms, no freedom; MOD p) |
 
 ## Related entries on other pages
@@ -1069,6 +1070,103 @@ stuck items that need third-order periods (O-E1-GENERAL-POINT-AND-E2); the same 
 m = 2 (2d = (k+1)(d-2), e.g. (k, d) = (2, 6)) and for m = 3.
 
 **Session references (files not public).** Session of 12 Dec 2026 (Claude Opus 5.5); blind checks 28 and 29.
+
+---
+
+## D-ALL-ORDER-PERIOD-FORMULA
+
+**All-order period formula for complete-intersection cycles: I_m = kappa k!/(k+m)! R_m in every degree, for every m (MOD p evidence + argument)**
+
+kind: `result` | area: `second_order` | status: **`PAPER_ARGUMENT_AI`**
+
+**Statement.**
+
+```text
+Y = {phi_0 = .. = phi_k = 0} of dimension k on X = {F = 0} of degree d in P^(2k+1), F = sum phi_nu psi_nu,
+I_m(f) = period of f Omega / F^(k+1+m) over [Y] (deg f = t + m d, t = (k+1)(d-2)), R_m(f) = sum_|a|=m a!
+Res[f / (phi_nu^(a_nu+1), psi_nu^(a_nu+1))_nu]. Then I_m = kappa k!/(k+m)! R_m in every degree and for every m,
+kappa the constant of the zeroth-order formula (m = 0: Villaflor Loyola, LIT). Equivalently, along any polynomial arc
+F + H, the period of P Omega / F^(k+1-q) over [Y] is kappa sum_(j>q) binom(-(k-q), j) k!/(k+j-q-1)! R_(j-q-1)(P H^j);
+for q = 0: kappa k sum_(j>=1) (-1)^j/j! R_(j-1)(P H^j). So Hodge-locus equations of combinations of such cycles are
+explicit power series in residues at any point, not only at Fermat.
+Argument (ARG). (i) Transport: along F_e = sum (phi + e a)(psi + e b) the class moves with Y_e; the zeroth-order
+formula at F_e and the expansion of 1/F_e^(k+1) on a fixed cycle give, with (ii), I_m on all products P G1^m.
+(ii) The residue expansion Res[P/(phi + e a, psi + e b)] = sum_j (-1)^j/j! R_j(P (F_e - F)^j) (e^1, e^2: PROVED,
+D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES; all orders: MOD p, see data). (iii) S/K^m = 0 in degree t + m d (K = (phi,
+psi): S/K Artinian of socle degree t, K^j/K^(j+1) generated in degrees <= j(d-1)), so the products P G1^m span the
+whole degree; induction on m. This makes the socle argument of D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD unnecessary.
+```
+
+**Data.**
+
+Direct test at the Fermat point (Griffiths-Dwork periods of linear spaces from the package vs Grothendieck
+residues; kappa fitted at m = 0; 6 forms with nonzero periods per order): (k,d) = (1,5), (2,4): m = 0..4, all agree;
+(3,5): m = 0..3 (m = 2, 3 below the socle degree), all agree; (4,4): m = 0..2 (m = 2 below the socle), all agree.
+Identity (ii) at random F (evaluation in e + rational reconstruction mod p, 8 held-out points, dense P, all
+predictions nonzero): (k,d) = (1,3), (1,4), (2,3) through e^4; (3,3), (2,4) through e^3; a complete intersection
+(k = 1, d = 4, deg phi = 2) through e^4; negative control (without 1/j!) fails at every order >= 2.
+Residue engine (leads/ci_periods/): the period series of [P1] + 2[P2] at the pair X1 on the Fermat cubic eightfold
+along the certified arc of M2/HodgeLociCI/data/x1_lam2_obstruction.txt, computed by residues R_0..R_4, vanishes at
+orders 1-4 and its order-5 vector equals the certificate's c_5 times one global constant (15 nonzero entries of 45;
+MOD 31081). Not independent of the Fermat formulas (see independent_check), but a full check of code, normalisation
+and the relative sign of two cycles.
+
+**Conditions.**
+
+```text
+(ii) is PROVED (AI, unreviewed) at all orders (blind check 30) and confirmed MOD p; the induction is an argument
+(ARG) resting on: the zeroth-order formula at every nearby F_e with a fixed kappa (LIT for complete intersections:
+Villaflor Loyola, Manuscripta Math. 2021, arXiv 1812.03964, Thm 2, which covers only pole order k + 1, i.e. m = 0;
+normalisation and sign not re-checked), the standard transport of [Y_e], Lemma E of blind check 28 (AI,
+unreviewed); polarisation needs p > m in characteristic p.
+```
+
+**Evidence.**
+
+leads/third_order/t7/ (PREREG.md with outcome sections, t7_below_socle.m2, logs), leads/third_order/t8_allorder.m2,
+t8_reconstruct.py, t8out/ (13 Dec 2026).
+
+**Independent check.**
+
+Blind check 30 (leads/blind_check30/, own residue code with 16/16 sanity checks, forbidden to read t7/t8): Fermat
+tests 369/369 at 31081 and 31121 (all orders listed above, nonzero periods; weights-1 and 1/m! controls fail from
+m >= 2; kappa = (-1)^(k+1) d^(2k+2) in all runs); identity (ii) 164/164 coefficients, all nonzero, by linear
+algebra over ZZ/p[e]/(e^(M+1)) (no Lemma E), also complete intersections (1,4), (1,5), (2,4); (ii) PROVED (AI,
+unreviewed) at all orders (Gaussian-shift identity, checked EXACTLY over QQ); the algebra (iii) correct, with the
+sharper bound top degree of S/K^m = t + (m-1)(d-1). Caveat from the checker: at the Fermat point the formula follows
+from B1 and factorisation over variable pairs (PROVED there, assuming the Fermat period formula), so the Fermat tests
+-- and the X1 certificate check -- are not independent evidence at general F; the evidence at general F is (ii)
+plus the zeroth-order formula. Literature search (not exhaustive): no published formula for pole order above
+n/2 + 1 over complete-intersection cycles at non-Fermat hypersurfaces (Villaflor Loyola 1812.03964, thesis,
+2306.12931; Movasati-Villaflor Loyola 1705.00084; Movasati 2211.11405, 2502.19988).
+
+**Not established.**
+
+An exact proof of (ii) at all orders; human review; the sign/orientation convention of kappa for several cycles is
+the package's (pairs (phi_nu, psi_nu) in order). Not checked: non-linear complete intersections against independent
+periods (only identity (ii) was tested for them).
+
+**Known before.**
+
+m = 0: Villaflor Loyola (LIT); Carlson-Griffiths for the cup product; at the Fermat point all pole orders are known for
+linear cycles (Movasati-Villaflor Loyola) -- the package's Fermat engine uses that. m = 1: Lemma 2.1(3) of the
+unreviewed note 3. A residue formula for m >= 1 at general points was not found in what we read.
+
+**Reproduce.**
+
+```text
+From the repository root (Macaulay2 1.22; seconds each):
+    M2 --script leads/third_order/t7/t7_below_socle.m2 32051 3 5 6 3 3
+    M2 --script leads/third_order/t8_allorder.m2 32003 1 1 3 4 80 /tmp/k1d3 4 && python3 leads/third_order/t8_reconstruct.py 32003 /tmp/k1d3 8 4
+```
+
+**Next step.**
+
+Package function for the period series of combinations of complete-intersection cycles along arcs at any point
+(O-PACKAGE-FEATURES-NEEDED); then higher-order tests at general points that were Fermat-only so far
+(O-TENFOLD-CONE-LEAD, D-X1-ORDER5-FORMULA). An exact proof of (ii) if a result depends on it.
+
+**Session references (files not public).** Session of 13 Dec 2026 (Claude Opus 5.5).
 
 ---
 

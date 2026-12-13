@@ -1,0 +1,40 @@
+p=32003 k=1 d=4 deg phi=1 t=4; S/K: dim 0, vdim 9, top degree 4
+m=1: top nonzero degree of S/K^m = 4 (bound t+(m-1)*maxgendeg = 4), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 165 of dim S_(t+md) = 165
+m=2: top nonzero degree of S/K^m = 7 (bound t+(m-1)*maxgendeg = 7), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 455 of dim S_(t+md) = 455
+m=3: top nonzero degree of S/K^m = 10 (bound t+(m-1)*maxgendeg = 10), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 969 of dim S_(t+md) = 969
+p=32003 k=1 d=3 deg phi=1 t=2; S/K: dim 0, vdim 4, top degree 2
+m=1: top nonzero degree of S/K^m = 2 (bound t+(m-1)*maxgendeg = 2), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 56 of dim S_(t+md) = 56
+m=2: top nonzero degree of S/K^m = 4 (bound t+(m-1)*maxgendeg = 4), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 165 of dim S_(t+md) = 165
+m=3: top nonzero degree of S/K^m = 6 (bound t+(m-1)*maxgendeg = 6), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 364 of dim S_(t+md) = 364
+p=32003 k=1 d=4 deg phi=2 t=4; S/K: dim 0, vdim 16, top degree 4
+m=1: top nonzero degree of S/K^m = 4 (bound t+(m-1)*maxgendeg = 4), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 165 of dim S_(t+md) = 165
+m=2: top nonzero degree of S/K^m = 6 (bound t+(m-1)*maxgendeg = 6), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 455 of dim S_(t+md) = 455
+m=3: top nonzero degree of S/K^m = 8 (bound t+(m-1)*maxgendeg = 8), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 969 of dim S_(t+md) = 969
+p=2 k=1 d=4 deg phi=1 t=4; S/K: dim 0, vdim 9, top degree 4
+m=1: top nonzero degree of S/K^m = 4 (bound t+(m-1)*maxgendeg = 4), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 165 of dim S_(t+md) = 165
+m=2: top nonzero degree of S/K^m = 7 (bound t+(m-1)*maxgendeg = 7), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 454 of dim S_(t+md) = 455
+p=3 k=1 d=4 deg phi=1 t=4; S/K: dim 0, vdim 9, top degree 4
+m=1: top nonzero degree of S/K^m = 4 (bound t+(m-1)*maxgendeg = 4), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 165 of dim S_(t+md) = 165
+m=2: top nonzero degree of S/K^m = 7 (bound t+(m-1)*maxgendeg = 7), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 455 of dim S_(t+md) = 455
+m=3: top nonzero degree of S/K^m = 10 (bound t+(m-1)*maxgendeg = 10), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 870 of dim S_(t+md) = 969
+p=5 k=1 d=4 deg phi=1 t=4; S/K: dim 0, vdim 9, top degree 4
+m=1: top nonzero degree of S/K^m = 4 (bound t+(m-1)*maxgendeg = 4), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 165 of dim S_(t+md) = 165
+m=2: top nonzero degree of S/K^m = 7 (bound t+(m-1)*maxgendeg = 7), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 455 of dim S_(t+md) = 455
+m=3: top nonzero degree of S/K^m = 10 (bound t+(m-1)*maxgendeg = 10), dim (S/K^m)_(t+md) = 0
+   rank span{P G1^m} = 969 of dim S_(t+md) = 969

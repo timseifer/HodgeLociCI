@@ -1,0 +1,16 @@
+1var a=1 ok=true
+1var a=2 ok=true
+1var a=3 ok=true
+1var a=4 ok=true
+1var a=5 ok=true
+mono ok=true
+mono other monomial 0 ok=true
+Jac ok=true
+translaw ok=true nonzero=true
+Jac ok=true
+translaw ok=true nonzero=true
+Jac ok=true
+translaw ok=true nonzero=true
+IBP ok=true nonzero=true
+IBP ok=true nonzero=true
+IBP ok=true nonzero=true

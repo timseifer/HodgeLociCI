@@ -197,6 +197,9 @@ k!/(k+m)! R_m in every degree above the socle degree (D-RESIDUE-IBP-AND-TRANSPOR
 and I_2 = (kappa/20) R_2 also in the socle degree for quartic sixfolds with a 3-plane
 (D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD); all conditional on Lemma 2.1 and AI-unreviewed. Still open: degrees below the
 socle for m >= 2, other socle cases, m >= 3 in the socle degree, and the use in O-E1-GENERAL-POINT-AND-E2.
+Update (13 Dec 2026): answered in all degrees and all orders, for complete-intersection cycles, as an argument with
+LIT inputs: D-ALL-ORDER-PERIOD-FORMULA. What stays open here: an exact/human-reviewed version, and the application
+to O-E1-GENERAL-POINT-AND-E2 (where the class is not a combination of complete intersections along E1).
 
 **Conditions.** n/a
 

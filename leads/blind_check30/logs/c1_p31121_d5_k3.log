@@ -1,0 +1,20 @@
+start 31121 5 3 3 15 3 Sun Dec 13 02:44:31 UTC 2026
+p=31121 d=5 k=3 t=12 socle=24 z=2524 P = det Jac: ok [cpu 1s]
+kappa = -13948 (fitted at m=0 on x_0^3*x_2^3*x_4^3*x_6*x_7^2) [cpu 1s]
+m=0 deg=12 (BELOW socle 24) type I: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=0 deg=12 (BELOW socle 24) type low: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=0 deg=12 (BELOW socle 24) type mix: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=0 deg=12 (BELOW socle 24) type rand: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.3s]
+m=1 deg=17 (BELOW socle 24) type I: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 0 [cpu 1.7s]
+m=1 deg=17 (BELOW socle 24) type low: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.7s]
+m=1 deg=17 (BELOW socle 24) type mix: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 0 [cpu 1.7s]
+m=1 deg=17 (BELOW socle 24) type rand: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 1.7s]
+m=2 deg=22 (BELOW socle 24) type I: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 0 [cpu 2.1s]
+m=2 deg=22 (BELOW socle 24) type low: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 2.1s]
+m=2 deg=22 (BELOW socle 24) type mix: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 1, ctrl 1/m! equal 0 [cpu 2.1s]
+m=2 deg=22 (BELOW socle 24) type rand: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 2.1s]
+m=3 deg=27 (above socle 24) type I: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 2, ctrl 1/m! equal 0 [cpu 2.6s]
+m=3 deg=27 (above socle 24) type mix: tests 3, I=c R 3, I!=0 3, full=factorised 3, ctrl weights1 equal 0, ctrl 1/m! equal 0 [cpu 2.6s]
+m=3 deg=27 (above socle 24) type rand: tests 3, I=c R 3, I!=0 0, full=factorised 3, ctrl weights1 equal 3, ctrl 1/m! equal 3 [cpu 2.6s]
+done
+exit 0 Sun Dec 13 02:44:33 UTC 2026

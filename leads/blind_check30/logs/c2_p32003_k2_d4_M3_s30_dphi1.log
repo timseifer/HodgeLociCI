@@ -1,0 +1,12 @@
+start 32003 2 4 3 30 3 1 Sun Dec 13 02:47:06 UTC 2026
+p=32003 k=2 d=4 deg phi=1 t=6 M=3 seed=30 [cpu .9s]
+LHS: dim V = 1848, rank W = 1844 (expect 1844), rank W+Jac = 1848 (expect 1848) [cpu 16.1s]
+  P #1 done [cpu 44.3s]
+  P #2 done [cpu 48.4s]
+  P #3 done [cpu 52.4s]
+e^0: tests 3, LHS=RHS 3, LHS!=0 3, ctrl no-1/j! equal 3, ctrl weights-1 equal 3
+e^1: tests 3, LHS=RHS 3, LHS!=0 3, ctrl no-1/j! equal 3, ctrl weights-1 equal 3
+e^2: tests 3, LHS=RHS 3, LHS!=0 3, ctrl no-1/j! equal 0, ctrl weights-1 equal 0
+e^3: tests 3, LHS=RHS 3, LHS!=0 3, ctrl no-1/j! equal 0, ctrl weights-1 equal 0
+done
+exit 0 Sun Dec 13 02:48:10 UTC 2026
