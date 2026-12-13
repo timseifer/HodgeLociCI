@@ -1,0 +1,87 @@
+seed 202 p 32009 rank C 2 det C 0
+F smooth: ok [cpu 1.2s]
+residue data built [cpu 8.7s]
+rank L1 4 rank L2 4 rank(L1||L2) 8 [cpu 8.9s]
+dim T V = 112 (codim 8)
+dim TV_P2 116, dim TV_P1 116, rank L1 on TV_P2 4, rank L2 on TV_P1 4
+alpha, beta found; L1(alpha) = L2(beta) != 0: ok
+t=2 Q_t (N2, kernel of L_t^T) = x7
+t=-1 Q_t (N2, kernel of L_t^T) = x7
+t=3 Q_t (N2, kernel of L_t^T) = x7
+t=-16004 Q_t (N2, kernel of L_t^T) = x7
+t=-2 Q_t (N2, kernel of L_t^T) = x7
+t=-10668 Q_t (N2, kernel of L_t^T) = x7
+t=1 Q_t (N2, kernel of L_t^T) = x7
+t=2 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 9958, 14860}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8371, 14860}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8522, 14860}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 3777, 14860}  cubic-consistency true
+ [cpu 54s]
+t=-1 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 9958, 12700}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8371, 12700}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8522, 12700}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 3777, 12700}  cubic-consistency true
+ [cpu 96.9s]
+t=3 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -2135, 14731}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -6896, 14731}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -6443, 14731}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 11331, 14731}  cubic-consistency true
+ [cpu 140.5s]
+t=-16004 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -9247, 14282}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 10957, 14282}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 6937, 14282}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 3529, 14282}  cubic-consistency true
+ [cpu 183.6s]
+t=-2 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -2135, 3931}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -6896, 3931}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -6443, 3931}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 11331, 3931}  cubic-consistency true
+ [cpu 226s]
+t=-10668 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -8694, -6104}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 1094, -6104}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8291, -6104}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 12768, -6104}  cubic-consistency true
+ [cpu 268.5s]
+--- s^3 coefficient independent of w: true
+--- matrix psi_t(w_i) (rows t): rank 1
+| 9958  8371  8522  3777  |
+| 9958  8371  8522  3777  |
+| -2135 -6896 -6443 11331 |
+| -9247 10957 6937  3529  |
+| -2135 -6896 -6443 11331 |
+| -8694 1094  8291  12768 |
+--- r(t) = psi_t(w0)/psi_2(w0) (N2: kappa = x7) vs t(t-1)/2:
+  t=2 r=1  t(t-1)/2=1
+  t=-1 r=1  t(t-1)/2=1
+  t=3 r=3  t(t-1)/2=3
+  t=-16004 r=4001  t(t-1)/2=4001
+  t=-2 r=3  t(t-1)/2=3
+  t=-10668 r=-3556  t(t-1)/2=-3556
+--- a3/a2: A=-13737 B(slope)=-2025
+  t=2 a3=14860 a3/a2=14222 affine pred=14222 match true
+  t=-1 a3=12700 a3/a2=-11712 affine pred=-11712 match true
+  t=3 a3=14731 a3/a2=12197 affine pred=12197 match true
+  t=-16004 a3=14282 a3/a2=1255 affine pred=1255 match true
+  t=-2 a3=3931 a3/a2=-9687 affine pred=-9687 match true
+  t=-10668 a3=-6104 a3/a2=14897 affine pred=14897 match true
+--- adapted alpha' = alpha + B w0, beta' = beta - A w0 (sign: s^3 of ob3 along e_t + c w0 is a3 + c a2):
+  t=2 s-coeffs along w0 + s e'_t: {0, 0, 9958, 0} [cpu 279.2s]
+  t=-1 s-coeffs along w0 + s e'_t: {0, 0, 9958, 0} [cpu 289.8s]
+  t=3 s-coeffs along w0 + s e'_t: {0, 0, -2135, 0} [cpu 300.7s]
+  t=-16004 s-coeffs along w0 + s e'_t: {0, 0, -9247, 0} [cpu 311.2s]
+  t=-2 s-coeffs along w0 + s e'_t: {0, 0, -2135, 0} [cpu 321.8s]
+  t=-10668 s-coeffs along w0 + s e'_t: {0, 0, -8694, 0} [cpu 332.7s]
+--- T D check: dim span(f E h^T, x7 S_2, J_3) = 112, inside T V: true
+    dim restricted span (tr(adj C dC0) = 0) = 111
+    random restricted element: psi_2 = s^2 coeff = 0 (s^0,s^1: {0, 0}) [cpu 341.6s]
+    random restricted element: psi_2 = s^2 coeff = 0 (s^0,s^1: {0, 0}) [cpu 349.7s]
+    random restricted element: psi_2 = s^2 coeff = 0 (s^0,s^1: {0, 0}) [cpu 357.9s]
+    tr(adjC * adjC^T... ) check: tr(adjC*transpose adjC) = -4085
+    transversal element f (x0 adj(C)^T) h^T: psi_2 = -11378 [cpu 358.5s]
+done

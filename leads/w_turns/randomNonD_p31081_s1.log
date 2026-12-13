@@ -1,0 +1,22 @@
+det C(q) = 9338;  smooth: true
+rank L1 = 4, rank L2 = 4, dim T V = 112 (codim 8)
+L1 alpha == L2 beta: true
+t = 2: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{-5580}}, ob3(w0 + s e) coefficients a0..a3 = null, psi_t(w_j) = {, , , , , }
+t = -1: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{-5580}}, ob3(w0 + s e) coefficients a0..a3 = null, psi_t(w_j) = {, , , , , }
+t = 3: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{14341}}, ob3(w0 + s e) coefficients a0..a3 = null, psi_t(w_j) = {, , , , , }
+    1
+t = -: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{-14843}}, ob3(w0 + s e) coefficients a0..a3 = null, psi_t(w_j) = {, , , , , }
+    2
+t = -2: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{14341}}, ob3(w0 + s e) coefficients a0..a3 = null, psi_t(w_j) = {, , , , , }
+    5
+t = -: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{-3100}}, ob3(w0 + s e) coefficients a0..a3 = null, psi_t(w_j) = {, , , , , }
+    3
+/usr/share/Macaulay2/Core/matrix1.m2:278:23:(1):[9]: error: expected nonempty list
+/usr/share/Macaulay2/Core/methods.m2:154:80:(1):[8]: --back trace--
+leads/w_turns/w_turns.m2:78:5:(3):[6]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:66:17:(0):[6]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:106:22:(1):[5]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:102:10:(1):[3]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:113:22:(1):[2]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:552:63:(0):[1]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:662:6:(0): --back trace--

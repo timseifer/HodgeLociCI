@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (16)
+## Entries on this page (17)
 
 | id | status | title |
 |---|---|---|
@@ -24,6 +24,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-CUBIC-SIXFOLD-DETC](#d-cubic-sixfold-detc) | `PROVED_AI_UNREVIEWED` | Cubic sixfolds, two 3-planes meeting in a point: Hessian = nu * det C * ((lambda-1)/lambda) * A^2 |
 | [D-CUBIC-EIGHTFOLD-INVARIANT](#d-cubic-eightfold-invariant) | `PROVED_AI_UNREVIEWED` | Cubic eightfolds (4-planes meeting in a line) and sixfolds (3-planes meeting in a line): the invariant D |
 | [D-SURFACES-DISJOINT-CURVES](#d-surfaces-disjoint-curves) | `PROVED_AI_UNREVIEWED` | Disjoint complete-intersection curves on surfaces (tau = 0, c = 2): law (r+1)/r, special coefficient -1 |
+| [D-W-TANGENT-GENERAL-POINT-OF-D](#d-w-tangent-general-point-of-d) | `MOD_P` | Cubic sixfolds, two 3-planes meeting in a point: at a GENERAL point of D the tangent of W_lambda is T D + <beta' - lambda alpha'>, as at the Fermat point |
 | [D-RESIDUE-IBP-AND-TRANSPORT-IDENTITIES](#d-residue-ibp-and-transport-identities) | `PROVED_AI_UNREVIEWED` | Two residue identities for R_m(P) = sum_\|a\|=m a! Res[P/(phi^(a+1), psi^(a+1))]: integration by parts R_(m+1)(A.dF) = R_m(div A), and the e^1, e^2 Taylor coefficients of Res[P/(phi + e a, psi + e b)] |
 | [D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD](#d-third-order-formula-quartic-sixfold) | `PROVED_AI_UNREVIEWED` | Third-order period formula in the socle degree for quartic sixfolds containing a 3-plane: I_2 = (kappa/20) R_2 on all of degree 16 (conditional on Lemma 2.1 of note 3) |
 | [D-ALL-ORDER-PERIOD-FORMULA](#d-all-order-period-formula) | `PAPER_ARGUMENT_AI` | All-order period formula for complete-intersection cycles: I_m = kappa k!/(k+m)! R_m in every degree, for every m (MOD p evidence + argument) |
@@ -910,6 +911,74 @@ and the values obey the factor (lambda + 1)/lambda.
 
 deliverables/hodge_loci_session/papers/paper2.tex; LEDGER.md "OCTIC SURFACES", "REFEREE 6", "REFEREE 7", "REFEREE
 6b", "REFEREE 8", "REFEREE 9".
+
+---
+
+## D-W-TANGENT-GENERAL-POINT-OF-D
+
+**Cubic sixfolds, two 3-planes meeting in a point: at a GENERAL point of D the tangent of W_lambda is T D + <beta' - lambda alpha'>, as at the Fermat point**
+
+kind: `result` | area: `second_order` | status: **`MOD_P`**
+
+**Statement.**
+
+```text
+Setting of D-CUBIC-SIXFOLD-DETC and D-TANGENT-OF-W-TURNS: F = f M h^T + x7 s, P1 = V(f, x7), P2 = V(h, x7) meeting in
+q = e_0, D = {det C = 0} (C = M at q). Computed with the all-order period formula (D-ALL-ORDER-PERIOD-FORMULA) at
+random points of D, for t in {2, -1, 3, 1/2, -2, 5/3} (MOD p):
+(1) T V has codim 8, rank L_t = 7, the cokernel functional is the same for all t (Q = x7), and the Hessian vanishes
+    on ker L_t;
+(2) along T1 = w + s e_t (w in T V, e_t = beta - t alpha with L_1 alpha = L_2 beta) the order-3 obstruction is
+    s^2 psi_t(w) + s^3 a3(t), with psi_t = t (t - 1) psi for one fixed linear form psi, and ker psi = T D;
+(3) a3(t)/psi_t(w0) is affine in t, so with adapted representatives alpha' = alpha - B w*, beta' = beta + A w*
+    (w* in T V, psi(w*) = 1) the s^3 term vanishes for every t, and the tangent line of W_t is
+    T D + <beta' - t alpha'>.
+So the Fermat statement of D-TANGENT-OF-W-TURNS holds at general points of D, up to the choice of alpha, beta modulo
+T V. Whether a3 is zero (as at the Fermat point) depends on that choice, so it is not a difference of geometry.
+```
+
+**Data.**
+
+Session (leads/w_turns/, MOD 32003 seed 1 and MOD 31991 seed 2): rank {psi_t} = 1 and the t(t-1) ratio at all six t;
+affine tilt fitted on two t and confirmed at four; nonzero slope for the alpha, beta found. Validation at the Fermat
+point of D-TANGENT-OF-W-TURNS (MOD 31081): s^0, s^1, s^3 parts zero, psi_t = t(t-1) psi. Control at a point with
+det C != 0: Hessian nonzero at every t != 1.
+
+**Conditions.**
+
+Two random points of D, primes 32003, 31991 (session) and 32003, 32009 (check); six values of t; depends on the
+all-order period formula (PAPER_ARGUMENT_AI). The reading of the leading cubic as the tangent of W_t assumes W_t is
+smooth there (not checked).
+
+**Evidence.** leads/w_turns/ (PREREG.md with outcome, w_turns.m2, logs), 13 Dec 2026; engine leads/ci_periods/ciPeriods.m2.
+
+**Independent check.**
+
+Blind check 32 (leads/blind_check32/, residues from blind check 30's res30.m2, did not read w_turns.m2 or the engine):
+CONFIRMED (MOD p) at two random points of D (32003, 32009), all six t. It also checked separately, without the
+order-3 form, that ker psi = T D: psi vanishes on the 111-dimensional space of directions staying in D. It added
+that the cokernel is spanned by x7 for every t (x7 lies in both planes' ideals), so the t(t-1) comparison is literal.
+Its interpretation was worked into the statement: "affine tilt" is equivalent to the Fermat form with adapted
+alpha, beta, and "a3 != 0" is a property of the choice, not of the point.
+
+**Not established.**
+
+An exact version; the identity for all t (six values tested); points of D with rank C = 1; smoothness of W_t at these
+points.
+
+**Known before.** D-TANGENT-OF-W-TURNS (Fermat point only), D-CUBIC-SIXFOLD-DETC (W_lambda meets V_Z along D).
+
+**Reproduce.**
+
+```text
+From the repository root (Macaulay2 1.22; about 10 min per point MOD p):
+    M2 --script leads/w_turns/w_turns.m2 randomD 32003 1 6
+and M2 --script leads/w_turns/w_turns.m2 fermat 31081 1 6 (validation).
+```
+
+**Next step.** The eightfold analogue (D-CUBIC-EIGHTFOLD-INVARIANT, points with D = 0); rank C = 1 points.
+
+**Session references (files not public).** Session of 13 Dec 2026 (Claude Opus 5.5); blind check 32.
 
 ---
 

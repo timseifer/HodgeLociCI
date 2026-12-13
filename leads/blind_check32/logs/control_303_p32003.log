@@ -1,0 +1,15 @@
+seed 303 p 32003 rank C 3 det C 12486
+F smooth: ok [cpu 1.3s]
+residue data built [cpu 8.7s]
+rank L1 4 rank L2 4 rank(L1||L2) 8 [cpu 8.9s]
+dim T V = 112 (codim 8)
+dim TV_P2 116, dim TV_P1 116, rank L1 on TV_P2 4, rank L2 on TV_P1 4
+alpha, beta found; L1(alpha) = L2(beta) != 0: ok
+CONTROL t=2: Hess(e_t,e_t) = -8495, Hess(w,w) = 0, Hess(w,e_t) = 0, Hess(w+e) = -8495 [cpu 11s]
+CONTROL t=-1: Hess(e_t,e_t) = -8495, Hess(w,w) = 0, Hess(w,e_t) = 0, Hess(w+e) = -8495 [cpu 11.3s]
+CONTROL t=3: Hess(e_t,e_t) = 6518, Hess(w,w) = 0, Hess(w,e_t) = 0, Hess(w+e) = 6518 [cpu 11.5s]
+CONTROL t=-16001: Hess(e_t,e_t) = 13063, Hess(w,w) = 0, Hess(w,e_t) = 0, Hess(w+e) = 13063 [cpu 11.7s]
+CONTROL t=-2: Hess(e_t,e_t) = 6518, Hess(w,w) = 0, Hess(w,e_t) = 0, Hess(w+e) = 6518 [cpu 11.9s]
+CONTROL t=-10666: Hess(e_t,e_t) = 13060, Hess(w,w) = 0, Hess(w,e_t) = 0, Hess(w+e) = 13060 [cpu 12.2s]
+CONTROL t=1: Hess(e_t,e_t) = 0, Hess(w,w) = 0, Hess(w,e_t) = 0, Hess(w+e) = 0 [cpu 12.4s]
+done

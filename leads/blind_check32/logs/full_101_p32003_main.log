@@ -1,0 +1,92 @@
+seed 101 p 32003 rank C 2 det C 0
+F smooth: ok [cpu 1.6s]
+residue data built [cpu 10.1s]
+rank L1 4 rank L2 4 rank(L1||L2) 8 [cpu 10.4s]
+dim T V = 112 (codim 8)
+dim TV_P2 116, dim TV_P1 116, rank L1 on TV_P2 4, rank L2 on TV_P1 4
+alpha, beta found; L1(alpha) = L2(beta) != 0: ok
+t=2 Q_t (N2, kernel of L_t^T) = x7
+t=-1 Q_t (N2, kernel of L_t^T) = x7
+t=3 Q_t (N2, kernel of L_t^T) = x7
+t=-16001 Q_t (N2, kernel of L_t^T) = x7
+t=-2 Q_t (N2, kernel of L_t^T) = x7
+t=-10666 Q_t (N2, kernel of L_t^T) = x7
+t=1 Q_t (N2, kernel of L_t^T) = x7
+t=2 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -9997, -14691}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -7362, -14691}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 2753, -14691}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 12369, -14691}  cubic-consistency true
+ [cpu 61.5s]
+t=-1 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -9997, -15007}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -7362, -15007}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 2753, -15007}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 12369, -15007}  cubic-consistency true
+ [cpu 106.5s]
+t=3 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 2012, -11754}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 9917, -11754}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8259, -11754}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 5104, -11754}  cubic-consistency true
+ [cpu 152.7s]
+t=-16001 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 5250, -10145}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8921, -10145}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 11657, -10145}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 10455, -10145}  cubic-consistency true
+ [cpu 197.8s]
+t=-2 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 2012, -13334}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 9917, -13334}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 8259, -13334}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 5104, -13334}  cubic-consistency true
+ [cpu 241.8s]
+t=-10666 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -1998, 511}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -4090, 511}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, 15753, 511}  cubic-consistency true
+   s-coeffs (s^0..s^3) = {0, 0, -3796, 511}  cubic-consistency true
+ [cpu 288s]
+--- s^3 coefficient independent of w: true
+--- matrix psi_t(w_i) (rows t): rank 1
+| -9997 -7362 2753  12369 |
+| -9997 -7362 2753  12369 |
+| 2012  9917  8259  5104  |
+| 5250  8921  11657 10455 |
+| 2012  9917  8259  5104  |
+| -1998 -4090 15753 -3796 |
+--- r(t) = psi_t(w0)/psi_2(w0) (N2: kappa = x7) vs t(t-1)/2:
+  t=2 r=1  t(t-1)/2=1
+  t=-1 r=1  t(t-1)/2=1
+  t=3 r=3  t(t-1)/2=3
+  t=-16001 r=12001  t(t-1)/2=12001
+  t=-2 r=3  t(t-1)/2=3
+  t=-10666 r=-14223  t(t-1)/2=-14223
+--- a3/a2: A=-10727 B(slope)=2736
+  t=2 a3=-14691 a3/a2=-5255 affine pred=-5255 match true
+  t=-1 a3=-15007 a3/a2=-13463 affine pred=-13463 match true
+  t=3 a3=-11754 a3/a2=-2519 affine pred=-2519 match true
+  t=-16001 a3=-10145 a3/a2=-9359 affine pred=-9359 match true
+  t=-2 a3=-13334 a3/a2=15804 affine pred=15804 match true
+  t=-10666 a3=511 a3/a2=-6167 affine pred=-6167 match true
+--- adapted alpha' = alpha + B w0, beta' = beta - A w0 (sign: s^3 of ob3 along e_t + c w0 is a3 + c a2):
+  t=2 s-coeffs along w0 + s e'_t: {0, 0, -9997, 0} [cpu 299.6s]
+  t=-1 s-coeffs along w0 + s e'_t: {0, 0, -9997, 0} [cpu 310.9s]
+  t=3 s-coeffs along w0 + s e'_t: {0, 0, 2012, 0} [cpu 322.6s]
+  t=-16001 s-coeffs along w0 + s e'_t: {0, 0, 5250, 0} [cpu 333.7s]
+  t=-2 s-coeffs along w0 + s e'_t: {0, 0, 2012, 0} [cpu 344.7s]
+  t=-10666 s-coeffs along w0 + s e'_t: {0, 0, -1998, 0} [cpu 355.7s]
+/usr/share/Macaulay2/Core/methods.m2:158:19:(1):[11]: error: no method found for applying coefficients to:
+     argument   :               2                             2. (of class List)
+                   {x0*x1*x4, x1 x4, x1*x2*x4, x1*x3*x4, x1*x4 .
+/usr/share/Macaulay2/Core/methods.m2:154:80:(1):[10]: --back trace--
+/usr/share/Macaulay2/Core/option.m2:17:8:(1):[9]: --back trace--
+leads/blind_check32/bc32.m2:42:21:(3):[8]: --back trace--
+leads/blind_check32/bc32.m2:140:27:(3):[6]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:66:17:(0):[6]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:106:22:(1):[5]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:102:10:(1):[3]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:113:22:(1):[2]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:552:63:(0):[1]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:662:6:(0): --back trace--

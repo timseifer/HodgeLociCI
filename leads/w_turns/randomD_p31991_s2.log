@@ -1,0 +1,14 @@
+det C(q) = 0;  smooth: true
+rank L1 = 4, rank L2 = 4, dim T V = 112 (codim 8)
+L1 alpha == L2 beta: true
+t = 2: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 12187, -6491}, psi_t(w_j) = {12187, 6189, 8113, 10711, -3702, 2761}
+t = -1: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 12187, 6757}, psi_t(w_j) = {12187, 6189, 8113, 10711, -3702, 2761}
+t = 3: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 4570, -730}, psi_t(w_j) = {4570, -13424, -7652, 142, -11106, 8283}
+    1
+t = -: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, -13520, 11980}, psi_t(w_j) = {-13520, 11223, -5013, 2660, -7535, -4344}
+    2
+t = -2: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 4570, 1528}, psi_t(w_j) = {4570, -13424, -7652, 142, -11106, 8283}
+    5
+t = -: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 3216, -13452}, psi_t(w_j) = {3216, 14102, -9711, 2396, 8607, 8643}
+    3
+SUMMARY randomD p=31991 seed=2: rank of {psi_t} over t = 1 (6 values of t)

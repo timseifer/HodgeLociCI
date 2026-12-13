@@ -964,7 +964,11 @@ at lambda = 1; order-2 obstruction at a rational corank-0 pair for lambda = -1, 
 
 **Independent check.** C5 (blind, own code, exact): confirmed at the values tested, not as an identity in t.
 
-**Not established.** The same statement at a general point of D (expected form: the s^3 coefficient is affine in lambda; not tested).
+**Not established.**
+
+The same statement at a general point of D (expected form: the s^3 coefficient is affine in lambda): tested on
+13 Dec 2026 at two random points of D, MOD p -- it holds up to the choice of alpha, beta modulo T V
+(D-W-TANGENT-GENERAL-POINT-OF-D).
 
 **Known before.** not found in the sources we read (machine-read, see tests/SOURCES.md); not checked further
 

@@ -1,0 +1,22 @@
+seed 101 p 32003 rank C 2 det C 0
+F smooth: ok [cpu 1.4s]
+residue data built [cpu 9.1s]
+rank L1 4 rank L2 4 rank(L1||L2) 8 [cpu 9.4s]
+dim T V = 112 (codim 8)
+dim TV_P2 116, dim TV_P1 116, rank L1 on TV_P2 4, rank L2 on TV_P1 4
+alpha, beta found; L1(alpha) = L2(beta) != 0: ok
+t=2 Q_t (N2, kernel of L_t^T) = x7
+t=-1 Q_t (N2, kernel of L_t^T) = x7
+t=3 Q_t (N2, kernel of L_t^T) = x7
+t=-16001 Q_t (N2, kernel of L_t^T) = x7
+t=-2 Q_t (N2, kernel of L_t^T) = x7
+t=-10666 Q_t (N2, kernel of L_t^T) = x7
+t=1 Q_t (N2, kernel of L_t^T) = x7
+--- T D check: dim span(f E h^T, x7 S_2, J_3) = 112, inside T V: true
+    dim restricted span (tr(adj C dC0) = 0) = 111
+    random restricted element: psi_2 = s^2 coeff = 0 (s^0,s^1: {0, 0}) [cpu 23.9s]
+    random restricted element: psi_2 = s^2 coeff = 0 (s^0,s^1: {0, 0}) [cpu 32.9s]
+    random restricted element: psi_2 = s^2 coeff = 0 (s^0,s^1: {0, 0}) [cpu 41s]
+    tr(adjC * adjC^T... ) check: tr(adjC*transpose adjC) = 2095
+    transversal element f (x0 adj(C)^T) h^T: psi_2 = 4848 [cpu 41.5s]
+done

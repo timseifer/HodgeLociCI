@@ -1,0 +1,14 @@
+rank L1 = 4, rank L2 = 4, dim T V = 112 (codim 8)
+L1 alpha == L2 beta: true
+t = 2: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 1291, 0}, psi_t(w_j) = {1291, 6384, 4189, 9090, -3565, -14987}
+t = -1: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 1291, 0}, psi_t(w_j) = {1291, 6384, 4189, 9090, -3565, -14987}
+t = 3: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 3873, 0}, psi_t(w_j) = {3873, -11929, 12567, -3811, -10695, -13880}
+    1
+t = -: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 11494, 0}, psi_t(w_j) = {11494, -798, -12179, 6634, 12101, -9782}
+    2
+t = -2: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 3873, 0}, psi_t(w_j) = {3873, -11929, 12567, -3811, -10695, -13880}
+    5
+t = -: rank L_t = 7, coker dim 1, Hessian(e,e) = matrix {{0}}, ob3(w0 + s e) coefficients a0..a3 = {0, 0, 14531, 0}, psi_t(w_j) = {14531, 13907, -14940, 5050, -5434, -15233}
+    3
+SUMMARY fermat p=31081 seed=1: rank of {psi_t} over t = 1 (6 values of t)
+fermat check psi_t proportional to t(t-1): true

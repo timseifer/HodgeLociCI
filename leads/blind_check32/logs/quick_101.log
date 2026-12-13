@@ -1,0 +1,62 @@
+seed 101 p 32003 rank C 2 det C 0
+F smooth: ok [cpu 1.5s]
+residue data built [cpu 9.2s]
+rank L1 4 rank L2 4 rank(L1||L2) 8 [cpu 9.4s]
+dim T V = 112 (codim 8)
+dim TV_P2 116, dim TV_P1 116, rank L1 on TV_P2 4, rank L2 on TV_P1 4
+alpha, beta found; L1(alpha) = L2(beta) != 0: ok
+t=2 Q_t (N2, kernel of L_t^T) = x7
+t=-1 Q_t (N2, kernel of L_t^T) = x7
+t=3 Q_t (N2, kernel of L_t^T) = x7
+t=-16001 Q_t (N2, kernel of L_t^T) = x7
+t=-2 Q_t (N2, kernel of L_t^T) = x7
+t=-10666 Q_t (N2, kernel of L_t^T) = x7
+t=1 Q_t (N2, kernel of L_t^T) = x7
+t=2 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -9997, -14691}  cubic-consistency true
+ [cpu 21.5s]
+t=-1 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -9997, -15007}  cubic-consistency true
+ [cpu 32.1s]
+t=3 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 2012, -11754}  cubic-consistency true
+ [cpu 42.6s]
+t=-16001 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 5250, -10145}  cubic-consistency true
+ [cpu 52.9s]
+t=-2 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, 2012, -13334}  cubic-consistency true
+ [cpu 63s]
+t=-10666 Hess on 2 random ker L_t elements: {0, 0}
+   s-coeffs (s^0..s^3) = {0, 0, -1998, 511}  cubic-consistency true
+ [cpu 73.2s]
+--- s^3 coefficient independent of w: true
+--- matrix psi_t(w_i) (rows t): rank 1
+| -9997 |
+| -9997 |
+| 2012  |
+| 5250  |
+| 2012  |
+| -1998 |
+--- r(t) = psi_t(w0)/psi_2(w0) (N2: kappa = x7) vs t(t-1)/2:
+  t=2 r=1  t(t-1)/2=1
+  t=-1 r=1  t(t-1)/2=1
+  t=3 r=3  t(t-1)/2=3
+  t=-16001 r=12001  t(t-1)/2=12001
+  t=-2 r=3  t(t-1)/2=3
+  t=-10666 r=-14223  t(t-1)/2=-14223
+--- a3/a2: A=-10727 B(slope)=2736
+  t=2 a3=-14691 a3/a2=-5255 affine pred=-5255 match true
+  t=-1 a3=-15007 a3/a2=-13463 affine pred=-13463 match true
+  t=3 a3=-11754 a3/a2=-2519 affine pred=-2519 match true
+  t=-16001 a3=-10145 a3/a2=-9359 affine pred=-9359 match true
+  t=-2 a3=-13334 a3/a2=15804 affine pred=15804 match true
+  t=-10666 a3=511 a3/a2=-6167 affine pred=-6167 match true
+--- adapted alpha' = alpha + B w0, beta' = beta - A w0 (sign: s^3 of ob3 along e_t + c w0 is a3 + c a2):
+  t=2 s-coeffs along w0 + s e'_t: {0, 0, -9997, 0} [cpu 83s]
+  t=-1 s-coeffs along w0 + s e'_t: {0, 0, -9997, 0} [cpu 93.3s]
+  t=3 s-coeffs along w0 + s e'_t: {0, 0, 2012, 0} [cpu 103.6s]
+  t=-16001 s-coeffs along w0 + s e'_t: {0, 0, 5250, 0} [cpu 113.7s]
+  t=-2 s-coeffs along w0 + s e'_t: {0, 0, 2012, 0} [cpu 123.7s]
+  t=-10666 s-coeffs along w0 + s e'_t: {0, 0, -1998, 0} [cpu 133.8s]
+done
