@@ -1,0 +1,18 @@
+leads/order5_general/o5arc.m2:93:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:93:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+certificate functional value Lambda.c_5 = 12638
+LamC annihilates L1, L2: true, true
+certificate arc: c_2..c_4 zero: {true, true, true}
+certificate arc: c_5 proportional to certificate c_5: true, constant -12329, nonzero entries 15
+certificate arc: LamC.c_5(engine) * constant = 12638 (certificate value 12638)
+tau_*(2) + kappa equals certificate T_1: true
+  [2] order 2: solvable directly
+  [2] order 3: solvable directly
+  [2] order 4: Newton step 1, residual zero true, lower orders ok true
+  [2] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+2 => {"obstructed",5,-2333,true,19}   cpu 30.2255
+C0 DONE
+
+real	0m37.284s
+user	0m43.282s
+sys	0m0.151s

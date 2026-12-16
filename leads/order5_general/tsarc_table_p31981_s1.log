@@ -1,0 +1,22 @@
+leads/order5_general/o5arc.m2:106:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:106:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+POINT ts p=31981 seed=1
+  ~ order 2: obstructed (no freedom)  [cpu 2.63042]
+lambda=-1 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .44543
+    order 2: obstructed (no freedom)
+  ~ order 2: obstructed (no freedom)  [cpu 2.76162]
+lambda=2 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .129571
+    order 2: obstructed (no freedom)
+  ~ order 2: obstructed (no freedom)  [cpu 2.83682]
+lambda=3 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .073717
+    order 2: obstructed (no freedom)
+  ~ order 2: obstructed (no freedom)  [cpu 2.91303]
+lambda=1/2 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .0746632
+    order 2: obstructed (no freedom)
+  ~ order 2: obstructed (no freedom)  [cpu 2.98985]
+lambda=-2 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .0752471
+    order 2: obstructed (no freedom)
+  ~ order 2: obstructed (no freedom)  [cpu 3.06433]
+lambda=5/3 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .0729821
+    order 2: obstructed (no freedom)
+TS_ARC DONE

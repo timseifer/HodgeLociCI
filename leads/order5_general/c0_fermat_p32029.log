@@ -1,0 +1,83 @@
+leads/order5_general/o5arc.m2:93:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:93:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+certificate functional value Lambda.c_5 = -472
+LamC annihilates L1, L2: true, true
+certificate arc: c_2..c_4 zero: {true, true, true}
+certificate arc: c_5 proportional to certificate c_5: true, constant -11993, nonzero entries 15
+certificate arc: LamC.c_5(engine) * constant = -472 (certificate value -472)
+tau_*(2) + kappa equals certificate T_1: true
+  [2] order 2: solvable directly
+  [2] order 3: solvable directly
+  [2] order 4: Newton step 1, residual zero true, lower orders ok true
+  [2] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+2 => {"obstructed",5,-15033,true,19}   cpu 29.0893
+  [3] order 2: solvable directly
+  [3] order 3: solvable directly
+  [3] order 4: Newton step 1, residual zero true, lower orders ok true
+  [3] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+3 => {"obstructed",5,-7138,true,19}   cpu 26.5028
+  [1/2] order 2: solvable directly
+  [1/2] order 3: solvable directly
+  [1/2] order 4: Newton step 1, residual zero true, lower orders ok true
+  [1/2] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+1/2 => {"obstructed",5,-7852,true,19}   cpu 25.4217
+  [-2] order 2: solvable directly
+  [-2] order 3: solvable directly
+  [-2] order 4: Newton step 1, residual zero true, lower orders ok true
+  [-2] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+-2 => {"obstructed",5,-5011,true,19}   cpu 25.5808
+  [5/3] order 2: solvable directly
+  [5/3] order 3: solvable directly
+  [5/3] order 4: Newton step 1, residual zero true, lower orders ok true
+  [5/3] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+5/3 => {"obstructed",5,-5911,true,19}   cpu 26.0211
+  [5] order 2: solvable directly
+  [5] order 3: solvable directly
+  [5] order 4: Newton step 1, residual zero true, lower orders ok true
+  [5] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+5 => {"obstructed",5,5361,true,19}   cpu 26.4595
+  [-3] order 2: solvable directly
+  [-3] order 3: solvable directly
+  [-3] order 4: Newton step 1, residual zero true, lower orders ok true
+  [-3] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+-3 => {"obstructed",5,-3569,true,19}   cpu 25.4808
+  [1/3] order 2: solvable directly
+  [1/3] order 3: solvable directly
+  [1/3] order 4: Newton step 1, residual zero true, lower orders ok true
+  [1/3] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+1/3 => {"obstructed",5,552,true,19}   cpu 26.5133
+  [4] order 2: solvable directly
+  [4] order 3: solvable directly
+  [4] order 4: Newton step 1, residual zero true, lower orders ok true
+  [4] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+4 => {"obstructed",5,12366,true,19}   cpu 25.7494
+  [7] order 2: solvable directly
+  [7] order 3: solvable directly
+  [7] order 4: Newton step 1, residual zero true, lower orders ok true
+  [7] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+7 => {"obstructed",5,10159,true,19}   cpu 25.4756
+  [-1/2] order 2: solvable directly
+  [-1/2] order 3: solvable directly
+  [-1/2] order 4: Newton step 1, residual zero true, lower orders ok true
+  [-1/2] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+-1/2 => {"obstructed",5,-8059,true,19}   cpu 25.7435
+  [3/2] order 2: solvable directly
+  [3/2] order 3: solvable directly
+  [3/2] order 4: Newton step 1, residual zero true, lower orders ok true
+  [3/2] order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+3/2 => {"obstructed",5,-11582,true,19}   cpu 26.1325
+  [-1] order 2: solvable directly
+  [-1] order 3: solvable directly
+  [-1] order 4: Newton step 1, residual zero true, lower orders ok true
+  [-1] order 5: Newton step 1, residual zero true, lower orders ok true
+-1 => {"ok",5,0,"n/a",0}   cpu 27.2016
+  [1] order 2: solvable directly
+  [1] order 3: solvable directly
+  [1] order 4: solvable directly
+  [1] order 5: solvable directly
+1 => {"ok",5,0,"n/a",0}   cpu 1.10428
+C0 DONE
+
+real	5m51.757s
+user	6m19.886s
+sys	0m0.470s

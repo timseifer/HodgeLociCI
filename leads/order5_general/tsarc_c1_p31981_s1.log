@@ -1,0 +1,13 @@
+leads/order5_general/o5arc.m2:106:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:106:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+POINT ts p=31981 seed=1
+  ~ order 2: solvable directly  [cpu 2.63253]
+  ~ order 3: solvable directly  [cpu 6.26921]
+  ~ order 4: solvable directly  [cpu 44.3985]
+  ~ order 5: solvable directly  [cpu 469.147]
+lambda=1 T_1 = tau + w0: status ok, order 5   cpu 640.398
+    order 2: solvable directly
+    order 3: solvable directly
+    order 4: solvable directly
+    order 5: solvable directly
+TS_ARC DONE

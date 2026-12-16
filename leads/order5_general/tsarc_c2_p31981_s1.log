@@ -1,0 +1,17 @@
+leads/order5_general/o5arc.m2:105:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:105:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+POINT ts p=31981 seed=1
+c2 lambda=2 T_1 in TV: status ok order 5
+    order 2: solvable directly
+    order 3: solvable directly
+    order 4: solvable directly
+    order 5: solvable directly
+c2 lambda=-1 T_1 in TV: status ok order 5
+    order 2: solvable directly
+    order 3: solvable directly
+    order 4: solvable directly
+    order 5: solvable directly
+lambda=-1 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .0452287
+    order 2: obstructed (no freedom)
+lambda=2 T_1 = tau + w0: status obstructed, order 2, obstruction rank 1   cpu .0433939
+    order 2: obstructed (no freedom)

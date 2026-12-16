@@ -1,0 +1,17 @@
+POINT ts p=31981 seed=1; #Lfix = 26
+lambda=2: zero false, rank [ref|H] 1, ratio to lambda=2: 1
+lambda=3: zero false, rank [ref|H] 1, ratio to lambda=2: 3
+lambda=-1: zero false, rank [ref|H] 1, ratio to lambda=2: 1
+lambda=1/2: zero false, rank [ref|H] 1, ratio to lambda=2: -11993
+lambda=-2: zero false, rank [ref|H] 1, ratio to lambda=2: 3
+lambda=5/3: zero false, rank [ref|H] 1, ratio to lambda=2: 3554
+lambda=1: zero true, rank [ref|H] 1
+lambda=7: zero false, rank [ref|H] 1, ratio to lambda=2: 21
+  H/(lam(lam-1)) at 2 equals H/(lam(lam-1)) at 2: true
+  H/(lam(lam-1)) at 3 equals H/(lam(lam-1)) at 2: true
+  H/(lam(lam-1)) at -1 equals H/(lam(lam-1)) at 2: true
+  H/(lam(lam-1)) at 1/2 equals H/(lam(lam-1)) at 2: true
+  H/(lam(lam-1)) at -2 equals H/(lam(lam-1)) at 2: true
+  H/(lam(lam-1)) at 5/3 equals H/(lam(lam-1)) at 2: true
+  H/(lam(lam-1)) at 7 equals H/(lam(lam-1)) at 2: true
+HESS_SHAPE DONE

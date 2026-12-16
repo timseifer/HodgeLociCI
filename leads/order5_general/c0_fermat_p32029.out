@@ -1,0 +1,14 @@
+2 => {"obstructed",5,-15033,true,19}
+3 => {"obstructed",5,-7138,true,19}
+1/2 => {"obstructed",5,-7852,true,19}
+-2 => {"obstructed",5,-5011,true,19}
+5/3 => {"obstructed",5,-5911,true,19}
+5 => {"obstructed",5,5361,true,19}
+-3 => {"obstructed",5,-3569,true,19}
+1/3 => {"obstructed",5,552,true,19}
+4 => {"obstructed",5,12366,true,19}
+7 => {"obstructed",5,10159,true,19}
+-1/2 => {"obstructed",5,-8059,true,19}
+3/2 => {"obstructed",5,-11582,true,19}
+-1 => {"ok",5,0,"n/a",0}
+1 => {"ok",5,0,"n/a",0}
