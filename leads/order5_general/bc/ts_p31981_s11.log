@@ -1,0 +1,61 @@
+smooth: true  (cpu .336528)
+dim P1, P2, P1 cap P2 (projective): {4, 4, 1}
+setup cpu 3.5645
+  first order done
+lambda = -1  cpu 3.6604
+   bilinear_e_2randomTV_in_imL = true
+   codimTV1 = 10
+   codimTV2 = 10
+   control_TV_solvable = true
+   dimCoker = 36
+   dimKer = 201
+   dimTV = 200
+   dimTV1+TV2 = 220
+   excess = 1
+   J3inTV = true
+   lambda = -1
+   numNonzeroCokerValues = 2
+   order2_random_ker_solvable = false
+   order2_random_ker2_solvable = false
+   rankL = 19
+   TVinKer = true
+  first order done
+lambda = 2  cpu 3.51523
+   bilinear_e_2randomTV_in_imL = true
+   codimTV1 = 10
+   codimTV2 = 10
+   control_TV_solvable = true
+   dimCoker = 36
+   dimKer = 201
+   dimTV = 200
+   dimTV1+TV2 = 220
+   excess = 1
+   J3inTV = true
+   lambda = 2
+   numNonzeroCokerValues = 2
+   order2_random_ker_solvable = false
+   order2_random_ker2_solvable = false
+   rankL = 19
+   TVinKer = true
+  first order done
+lambda = 1  cpu 3.50214
+   bilinear_e_2randomTV_in_imL = true
+   codimTV1 = 10
+   codimTV2 = 10
+   control_TV_solvable = true
+   dimCoker = 36
+   dimKer = 201
+   dimTV = 200
+   dimTV1+TV2 = 220
+   excess = 1
+   J3inTV = true
+   lambda = 1
+   numNonzeroCokerValues = 0
+   order2_random_ker_solvable = true
+   order2_random_ker2_solvable = true
+   rankL = 19
+   TVinKer = true
+PKG excessFromData: eTau 1 excessAtLambda0 1 excessElsewhere 1 codimVZ 20
+PKG lambda -1: excess 1 verdict ALL DIE rank 1 strategiesAgree true
+PKG lambda 2: excess 1 verdict ALL DIE rank 1 strategiesAgree true
+PKG lambda 1: excess 1 verdict ALL SURVIVE rank 0 strategiesAgree NotDetermined

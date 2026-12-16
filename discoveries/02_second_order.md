@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (17)
+## Entries on this page (18)
 
 | id | status | title |
 |---|---|---|
@@ -29,6 +29,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [D-THIRD-ORDER-FORMULA-QUARTIC-SIXFOLD](#d-third-order-formula-quartic-sixfold) | `PROVED_AI_UNREVIEWED` | Third-order period formula in the socle degree for quartic sixfolds containing a 3-plane: I_2 = (kappa/20) R_2 on all of degree 16 (conditional on Lemma 2.1 of note 3) |
 | [D-ALL-ORDER-PERIOD-FORMULA](#d-all-order-period-formula) | `PAPER_ARGUMENT_AI` | All-order period formula for complete-intersection cycles: I_m = kappa k!/(k+m)! R_m in every degree, for every m (MOD p evidence + argument) |
 | [D-TENFOLD-COBLE-ARC-ORDERS](#d-tenfold-coble-arc-orders) | `MOD_P` | Tenfold lead: the explicit arc of the Coble family through a point of F_T satisfies the Hodge condition for [V] exactly at orders 2 and 3 (prescribed terms, no freedom; MOD p) |
+| [D-TS-EIGHTFOLD-EXCESS-DIES-AT-ORDER-2](#d-ts-eightfold-excess-dies-at-order-2) | `MOD_P` | Eightfold pair of 4-planes meeting in a line: at general Thom-Sebastiani points x6^3 + x7^3 + c(y), D != 0 and the excess dies at order 2 for every lambda != 1, lambda = -1 included (so the order-5 law of X1 cannot be tested there) |
 
 ## Related entries on other pages
 
@@ -1299,3 +1300,60 @@ From leads/tenfold_coble/ (needs ../tenfold_session_scripts/so_t6/solib.m2 and s
 ```
 
 **Session references (files not public).** Session of 25 Nov 2026 (Claude Fable 5.2, chat), second part.
+
+---
+
+## D-TS-EIGHTFOLD-EXCESS-DIES-AT-ORDER-2
+
+**Eightfold pair of 4-planes meeting in a line: at general Thom-Sebastiani points x6^3 + x7^3 + c(y), D != 0 and the excess dies at order 2 for every lambda != 1, lambda = -1 included (so the order-5 law of X1 cannot be tested there)**
+
+kind: `result` | area: `second_order` | status: **`MOD_P`**
+
+**Statement.**
+
+Pre-registered (leads/order5_general/PREREG.md, 16 Dec 2026). X = {x6^3 + x7^3 + c(y) = 0}, c a random cubic in the
+other 8 variables containing two 3-planes Q1, Q2 meeting in a point, P_i = Q_i joined with {x6 = z x7} (two
+4-planes meeting in a line; X1 of D-X1-ORDER5-FORMULA is the case c = Fermat). MOD 31981 and 32029, two random c
+each: rank L_lambda = 19, dim T V = 200, first-order excess e = 1 for lambda in {-1, 2, 1, 3, 1/2, -2, 5/3}; the
+order-2 obstruction on the excess is nonzero modulo im L for every lambda != 1 and zero at lambda = 1, and does not
+depend on the T V part of T_1. On the lambda-independent excess vector beta - lambda alpha it equals
+lambda (lambda - 1) times one fixed vector: the shape of note 1's Theorem C (D-CUBIC-EIGHTFOLD-INVARIANT) with
+D != 0. At X1 the same code gives D = 0 and reproduces the order-5 law (lambda - 1)(lambda + 1)^2 / lambda^3 from its
+own arc (blind rational fit over 12 values: double zero at -1, simple zero at 1). Pre-registered outcome C (NOT
+APPLICABLE): the double zero at -1 cannot be tested at general TS points; it needs non-Fermat points with D = 0
+(follow-up pre-registered in leads/order5_general/PREREG2.md, running).
+
+**Conditions.**
+
+Four TS points (two primes, two seeds) plus three more in the blind check; order 2 at TS points, order 5 only at X1.
+The period formula is PAPER_ARGUMENT_AI (D-ALL-ORDER-PERIOD-FORMULA); the reading via Theorem C is
+PROVED_AI_UNREVIEWED. New tool: leads/order5_general/o5engine.m2 (residues in cached Artinian quotients; agrees
+exactly with ciPeriodSeries through order 3, about 100 times faster) and o5arc.m2 (order-by-order solver modulo
+linear variations of earlier kernel choices; nonlinear dependence not covered).
+
+**Evidence.** leads/order5_general/ (RESULTS.md, step0_*.log, tsarc_*.log, hess_shape_*.log, c0_fermat_*.log, c0_fit_*.log).
+
+**Independent check.**
+
+Blind check BC-O5G (own TS points, own residue code, own L and T V; shared: the period formula, the second-order
+residue form and the residue convention): AGREE on e = 1, the order-2 death for lambda = -1, 2 and survival at
+lambda = 1, and D = 0 at X1. The package's secondOrderObstruction on its data gives ALL DIE for lambda = -1, 2 and
+ALL SURVIVE for lambda = 1. Files leads/order5_general/bc/.
+
+**Not established.** Whether the double zero at lambda = -1 persists at non-Fermat points with D = 0 (PREREG2, running); exact versions.
+
+**Known before.**
+
+D-CUBIC-EIGHTFOLD-INVARIANT (note 1, Theorem C: Hessian proportional to ((lambda - 1)/lambda) D), D-X1-ORDER5-FORMULA,
+D-LAMBDA2-CONE-TYPE (Thom-Sebastiani structure of X1), D-ALL-ORDER-PERIOD-FORMULA.
+
+**Reproduce.**
+
+```text
+From the repository root (seconds per run; the blind check's script):
+    M2 --script leads/order5_general/bc/bc_ts.m2 31981 11
+```
+
+**Next step.** Non-Fermat points with D = 0 (leads/order5_general/PREREG2.md).
+
+**Session references (files not public).** Session of 16 Dec 2026 (Claude Opus 5.5, chat; agents O5G and BC-O5G); owner: 'continue making progress'.
