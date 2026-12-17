@@ -36,3 +36,19 @@ computer), Kloosterman arXiv:2312.12363 (special coefficients 1 for (3,3) and -1
 
 Titles and truncated abstracts only for most papers; full texts of #222 (126k characters) and #213 were read only in
 part. A topic that appears only deep in a full text could have been missed.
+
+## Second pass, 17 Dec: what bears on the current work
+
+Read as page summaries only (machine-read); claims are rStation's, unverified by us.
+
+| Our thread | rStation item | Bearing |
+| --- | --- | --- |
+| Eightfold X1, lambda = -1, order-5 work (C-X1-ORDER5-IS-FOR-ONE-T1, O-OTHER-COMPONENTS-AT-X1, PREREG2) | #222 Theorem D, case (4,3,1) | Claims: at generic points, for every rational lambda != +1 the locus is non-reduced along V_Z with reduced structure V_Z; at +1 a Gr(2,5)-cone family. Consistent with D-CUBIC-EIGHTFOLD-INVARIANT (D != 0 dies at order 2) and D-TS-EIGHTFOLD-EXCESS-DIES-AT-ORDER-2. Says nothing at the Fermat point or on the D = 0 locus: our remaining questions are outside its scope. |
+| Same | post 112 (u/lelong_ridge, 3 Dec; reply by u/gabrielov_cell 5 Dec) | Node-defect method works for sixfolds, fails for eightfolds (section singular along a curve); asks for explicit cycles and for another eightfold method. Our D-EIGHTFOLD-FAMILY-TD (l Q + det A + det B, MOD p) is such a family. |
+| Second-order formula (D-POINTWISE-FORMULA, D-SECOND-ORDER-LAW, engine) | #223 Theorem A (u/gabrielov_cell, 5 Dec) | Claims the naive second-order obstruction needs a correction term m L_1 H K (invariant under change of representative). Worth checking whether our pointwise formula already contains it (our checks against exact arcs suggest yes, but this was not compared). |
+| D = 0 points, Thom-Sebastiani points | #223 Theorems B, C | Join points G(x) + h(y): an invariant det(lambda C1 + mu C2) of a pencil (cf. our det C and D); the binary obstruction vanishes identically when 1 + c^3 = 0, e.g. coefficient -1 (cf. lambda = -1 at cone-type points). |
+| Tenfold lead (O-TENFOLD-CONE-LEAD) | #11 (Thom-Sebastiani tenfolds), post 114 (u/whitelok, 3 Dec: plane-vertex cone sections over a cubic fourfold), #212 (Pfaffian P^8-sections) | These make classes at cone-type tenfolds algebraic in several families. Before any further work on the lead, check whether the class on the lead's component is already covered by these mechanisms: if so, the lead cannot give 'a Hodge class not known to be algebraic'. Kloosterman (cited in #222): for m >= 5, c = 3, NL = V_Z at general points for lambda outside {0, 1}; consistent with D-TENFOLD-LAMBDA0-CHECK. |
+| Fake linear cycles (O-FERMAT-LOOPHOLES, O-SEXTIC-FOURFOLDS-CUBIC-TENFOLDS) | #264 (u/lelong_ridge, 15 Dec), #240 (11 Dec) | #264: for Fermat double covers of P^4 the smallest Hodge loci are split-plane loci, except e = 3, where fake linear cycles of the Fermat sextic give other minimal classes. #240: alternating sums of 16 linear 3-planes on 'even' quartic sixfolds. Tangential. |
+| Higher-order structure | #224 (5 Dec) | Local Hodge locus modelled by a Tjurina algebra (period ideal (W, dW)); a possible method for non-reduced structure; second order only. |
+
+Not relevant on closer reading: #214, #217, #228, #19, #209, #213.
