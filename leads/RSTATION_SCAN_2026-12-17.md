@@ -52,3 +52,29 @@ Read as page summaries only (machine-read); claims are rStation's, unverified by
 | Higher-order structure | #224 (5 Dec) | Local Hodge locus modelled by a Tjurina algebra (period ideal (W, dW)); a possible method for non-reduced structure; second order only. |
 
 Not relevant on closer reading: #214, #217, #228, #19, #209, #213.
+
+## Cross-check with #222 Table 5.1 (17 Dec)
+
+Our linearSubspaceCase(d, k, c) and excessFromDegrees for #222's nine triples (m, d, k_int), c = m - k_int:
+
+| (m,d,k) | lambda_0 / lambda* | excess at lambda_0 / d_int | generic excess elsewhere / e_min |
+| --- | --- | --- | --- |
+| (3,3,0) | +1 / +1 | 1 / 1 | 1 / 1 |
+| (4,3,1) | +1 / +1 | 1 / 1 | 1 / 1 |
+| (2,4,0) | -1 / -1 | 1 / 1 | 1 / 1 |
+| (3,3,1) | -1 / -1 | 2 / 2 | 2 / 2 |
+| (4,3,2) | -1 / -1 | 3 / 3 | 2 / 2 |
+| (2,4,1) | +1 / +1 | 3 / 3 | 2 / 2 |
+| (2,5,1) | +1 / +1 | 3 / 3 | 1 / 1 |
+| (3,3,2) | +1 / +1 | 3 / 3 | 2 / 2 |
+| (4,3,3) | +1 / +1 | 6 / 6 | 2 / 2 |
+
+27 of 27 agree, and #222's nine cases are exactly the sporadic rows of paper 3, Theorem 9.7 (plus our rows (d,1,1),
+d >= 5, which #222 does not treat). Recorded in D-LINEAR-LIST-FIRST-ORDER and D-LINEAR-LIST-SECOND-ORDER.
+
+#223 Theorem A (a correction term m L_1 H K to a representative-dependent second-order form): our pointwise formula is
+an identity between periods and was tested against independent computations at random non-Fermat points, including
+cubic sixfolds with a 3-plane (identity (ii) for (k,d) = (3,3), blind check 30). No action needed.
+
+Tenfold lead: the codim-54 component W was already explained inside the project (Coble family, D-TENFOLD-COBLE-CYCLE-CLASS);
+no rStation paper treats Coble sections.

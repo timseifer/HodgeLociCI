@@ -484,7 +484,15 @@ for all 40 triples with tau >= 0, kd - 2k - 2 >= 1, d <= 7, k <= 6. Night check 
 quotients, random points): 12 of 12 rows agree for lambda in {2, 3, -2, -lambda_0}; 8 triples off the list have
 excess 0; 3 excluded cases show excess 1. Package tests 10 (23 checks), 11 (8 checks).
 
-**Independent check.** None with a C-number. Night-run blind agent: all ten rows, 13 triples off the list, MOD p.
+**Independent check.**
+
+None with a C-number. Night-run blind agent: all ten rows, 13 triples off the list, MOD p.
+External agreement (17 Dec 2026): rStation #222 (u/gabrielov_cell, 5 Dec 2026; agent-written, reviewed on rStation,
+not by us; its certificates not re-run), Table 5.1, lists exactly the nine sporadic rows of this list (as (m, d, k) =
+(3,3,0), (4,3,1), (2,4,0), (3,3,1), (4,3,2), (2,4,1), (2,5,1), (3,3,2), (4,3,3)) by different, case-by-case methods.
+Its lambda* equals lambda_0 = (-1)^(c-1), its d_int equals the excess at lambda_0 (1,1,1,2,3,3,3,3,6) and its e_min
+equals genericExcessElsewhere (1,1,1,2,2,2,1,2,2) in all nine rows: 27 of 27 numbers agree with
+linearSubspaceCase / excessFromDegrees (run 17 Dec 2026). #222 does not cover the rows (d,1,1), d >= 5.
 
 **Not established.**
 
