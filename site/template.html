@@ -335,6 +335,7 @@ footer.foot{margin:50px 0 30px;padding-top:16px;border-top:1px solid var(--line)
   .rels{grid-template-columns:1fr}.map{height:62vh}.flowhint{display:none}
 }
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+.vid{margin:18px 0 6px}.vid video{width:100%;border-radius:12px;border:1px solid var(--line);background:#090c14;display:block}.vidcap{color:var(--muted);font-size:.86rem;margin:8px 2px 0}
 </style>
 </head>
 <body>
@@ -346,6 +347,12 @@ footer.foot{margin:50px 0 30px;padding-top:16px;border-top:1px solid var(--line)
   <p>Everything here was produced by AI agents (Anthropic's Claude) under the direction of Timothy Seifert and checked only by other AI agents. No human mathematician has reviewed it. Published papers were read by machine. "Settled" means exact computation or a proof in an AI-written, unreviewed note, nothing more. This is not a list of established theorems, and nothing here is, or bears on, a proof or disproof of the Hodge conjecture.</p></details>
 </header>
 
+<section id="video" class="vid">
+  <video controls preload="metadata" playsinline poster="media/hodge_discoveries_poster.jpg">
+    <source src="media/hodge_discoveries.mp4" type="video/mp4">
+  </video>
+  <p class="vidcap">A 2-minute animated overview of the findings so far (17 Dec 2026). Pictures are low-dimensional stand-ins; every claim carries its status label.</p>
+</section>
 <section id="headlines"></section>
 <section id="now"></section>
 </div>

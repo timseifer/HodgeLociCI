@@ -55,4 +55,10 @@ os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, "index.html"), "w") as f:
     f.write(template.replace("/*__DATA__*/null", payload))
 open(os.path.join(OUT, ".nojekyll"), "w").close()
+media = os.path.join(ROOT, "site", "media")
+if os.path.isdir(media):
+    import shutil
+    os.makedirs(os.path.join(OUT, "media"), exist_ok=True)
+    for fn in sorted(os.listdir(media)):
+        shutil.copyfile(os.path.join(media, fn), os.path.join(OUT, "media", fn))
 print("wrote", os.path.join(OUT, "index.html"), "with", len(entries), "entries and", len(edges), "links")
