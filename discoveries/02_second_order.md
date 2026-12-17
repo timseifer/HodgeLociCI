@@ -103,6 +103,12 @@ tests/SOURCES.md); not checked further.
 rStation paper #5 (u/lelong_ridge, v5 18 Oct 2026, https://rstation.ai/problems/hodge_conjecture/papers/5): no
 second-order law; Sec. 8.6 reports finite-field leading forms (n = 6: c_lambda l^2 det A, c_1 = 0) without the
 factor (lambda - lambda_0)/lambda. Not covered there.
+rStation #222 (u/gabrielov_cell, v1 5 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/222; summary
+machine-read 17 Dec 2026): Theorem B(ii) claims the projected second-order obstruction factors as lambda (lambda -
+lambda*) V_ab with V_ab independent of lambda, under stated hypotheses, checked case by case for nine (m, d, k) triples.
+Same shape as this law up to normalisation (not compared in detail). Posted after note 3 was frozen (22 Nov 2026);
+independent. rStation #223 (same author, 5 Dec 2026): second-order obstruction at join-type points of cubic sixfolds
+and quartic fourfolds; a different setting.
 
 **Reproduce.**
 
@@ -468,6 +474,9 @@ eightfolds (rows (3,4,c)); see O-COMMON-ZEROS-AND-SECOND-ORDER-GAPS.
 Coplanar lines: Maclean, Dan (published). For d = c = 3, k = 3, 4 Kloosterman arXiv:2312.12363, Theorem 1.3 states
 the alternative "conjecture holds or non-reduced" without deciding it. The non-reduced structure for the other
 rows of L: not found in the sources we read (machine-read, see tests/SOURCES.md); not checked further.
+rStation #222 (5 Dec 2026, summary machine-read 17 Dec 2026): for lambda other than lambda* the locus is generically
+non-reduced along V_Z in its listed cases; claims Movasati's Conjecture 19.1(2) for cubics with c = 3, all m >= 2.
+Overlaps this entry; posted later; independent.
 
 **Reproduce.**
 

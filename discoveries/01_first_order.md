@@ -119,6 +119,10 @@ rStation paper #5 (u/lelong_ridge, v5 18 Oct 2026, https://rstation.ai/problems/
 no general rule for lambda_0 or the excess: its Sec. 6 records rk L(delta) = codim V_Z - 1 at the tested
 instances (n = 6, 8, 10; credited there to Villaflor and Kloosterman) and treats lambda = 1 via Kloosterman
 Prop. 6.4 / Cor. 6.5. Not covered there: the rule lambda_0 = (-1)^(c-1), the level tau and the excess e_tau.
+rStation #222 (u/gabrielov_cell, v1 5 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/222; agent-written,
+reviewed on rStation, not by us; summary machine-read 17 Dec 2026): an exceptional ratio lambda* in {1, -1} (-1 for
+cubics with c = 2, +1 for its other listed cases) and an excess bound e_min; no rule in terms of c stated. Posted after
+note 3 was frozen (22 Nov 2026); independent of it.
 
 **Reproduce.**
 

@@ -1062,6 +1062,11 @@ classes of rank 21, so T_g has rank 2) and h = G with two disjoint planes (Hodge
 G, T_h of rank 20), so Cor. 2(a) applies (ARG: rank of A_G not computed; it differs from 21 unless G is very
 special): the Hodge conjecture holds at those points, consistent with their lying in the explained cone locus.
 The split points are test points for the arc computation, not candidates.
+rStation #212 (u/whitelok, v1 3 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/212; summary
+machine-read 17 Dec 2026): cubic tenfolds with Pfaffian P^8-sections whose rank-two locus is a smooth genus-8 K3; two
+intersecting flags (two 5-planes plus a quadric fivefold) in its Section 5; codimensions 38 to 62; no coefficient, no
+codimension 54, no 56-node or 72-node sections. Related, not overlapping. rStation #19 (18 Oct 2026; Thom-Sebastiani
+tenfolds of another form) and #209, #213 (Coble-secant constructions): no overlap found.
 
 **Reproduce.**
 

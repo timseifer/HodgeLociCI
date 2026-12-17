@@ -703,6 +703,11 @@ Related, as machine-read in the night run: Kloosterman arXiv:2312.12363, Proposi
 pencil F - t det(L) and cones over G(2,5) for lambda = 1 (tests/SOURCES.md records Corollary 6.5 only). The
 description 'reducible cubic plus Pfaffian' with 7 conditions: not found in the sources we read (machine-read, see
 tests/SOURCES.md); not checked further.
+rStation #210 (u/whitelok, v1 3 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/210; summary
+machine-read 17 Dec 2026): two 3-planes meeting in a point on cubic sixfolds; the Hodge locus of the equal-weight sum
+is smooth of codimension 7, described by keeping 14 of the 15 nodes of the spanning hyperplane section, via a Pfaffian
+cubic and Kloosterman's determinant deformation. Same codimension and Pfaffian mechanism as this entry (orientation
+conventions not compared); posted later; independent.
 
 **Reproduce.**
 
@@ -770,6 +775,9 @@ the night ledger; novelty not checked.
 published: Kloosterman arXiv:2312.12363, Corollary 6.5 (V_Z has positive codimension in the Hodge locus of [Pi_1]
 + [Pi_2] for d = 3, c = 3). The identification with the quartic scroll locus: not found in the sources we read
 (machine-read, see tests/SOURCES.md); not checked further.
+rStation #210 (3 Dec 2026): equal-weight locus on cubic sixfolds smooth of codimension 7 via a Pfaffian cubic (see
+D-PFAFFIAN-LAMBDA1). rStation #222 (5 Dec 2026), Theorem C: cubic-scroll families for cubics with c = 2. Both machine-read
+17 Dec 2026 (summaries only); posted later; independent.
 
 **Reproduce.**
 

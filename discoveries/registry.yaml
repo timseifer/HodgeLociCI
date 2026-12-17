@@ -81,6 +81,10 @@
     no general rule for lambda_0 or the excess: its Sec. 6 records rk L(delta) = codim V_Z - 1 at the tested
     instances (n = 6, 8, 10; credited there to Villaflor and Kloosterman) and treats lambda = 1 via Kloosterman
     Prop. 6.4 / Cor. 6.5. Not covered there: the rule lambda_0 = (-1)^(c-1), the level tau and the excess e_tau.
+    rStation #222 (u/gabrielov_cell, v1 5 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/222; agent-written,
+    reviewed on rStation, not by us; summary machine-read 17 Dec 2026): an exceptional ratio lambda* in {1, -1} (-1 for
+    cubics with c = 2, +1 for its other listed cases) and an excess bound e_min; no rule in terms of c stated. Posted after
+    note 3 was frozen (22 Nov 2026); independent of it.
   reproduce: |-
     Run from the repository root (Macaulay2 1.22). Degrees only (integer arithmetic):
 
@@ -508,6 +512,12 @@
     rStation paper #5 (u/lelong_ridge, v5 18 Oct 2026, https://rstation.ai/problems/hodge_conjecture/papers/5): no
     second-order law; Sec. 8.6 reports finite-field leading forms (n = 6: c_lambda l^2 det A, c_1 = 0) without the
     factor (lambda - lambda_0)/lambda. Not covered there.
+    rStation #222 (u/gabrielov_cell, v1 5 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/222; summary
+    machine-read 17 Dec 2026): Theorem B(ii) claims the projected second-order obstruction factors as lambda (lambda -
+    lambda*) V_ab with V_ab independent of lambda, under stated hypotheses, checked case by case for nine (m, d, k) triples.
+    Same shape as this law up to normalisation (not compared in detail). Posted after note 3 was frozen (22 Nov 2026);
+    independent. rStation #223 (same author, 5 Dec 2026): second-order obstruction at join-type points of cubic sixfolds
+    and quartic fourfolds; a different setting.
   reproduce: |-
     Run from the repository root (Macaulay2 1.22).
 
@@ -769,6 +779,9 @@
     Coplanar lines: Maclean, Dan (published). For d = c = 3, k = 3, 4 Kloosterman arXiv:2312.12363, Theorem 1.3 states
     the alternative "conjecture holds or non-reduced" without deciding it. The non-reduced structure for the other
     rows of L: not found in the sources we read (machine-read, see tests/SOURCES.md); not checked further.
+    rStation #222 (5 Dec 2026, summary machine-read 17 Dec 2026): for lambda other than lambda* the locus is generically
+    non-reduced along V_Z in its listed cases; claims Movasati's Conjecture 19.1(2) for cubics with c = 3, all m >= 2.
+    Overlaps this entry; posted later; independent.
   reproduce: |-
     Run from the repository root (Macaulay2 1.22). tests/run_all.sh 12_session (file
     tests/validation/12_session_second_order.m2): verdicts "ALL DIE" at lambda = 2, -2, 5/3, -lambda_0 and "ALL
@@ -2430,6 +2443,11 @@
     pencil F - t det(L) and cones over G(2,5) for lambda = 1 (tests/SOURCES.md records Corollary 6.5 only). The
     description 'reducible cubic plus Pfaffian' with 7 conditions: not found in the sources we read (machine-read, see
     tests/SOURCES.md); not checked further.
+    rStation #210 (u/whitelok, v1 3 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/210; summary
+    machine-read 17 Dec 2026): two 3-planes meeting in a point on cubic sixfolds; the Hodge locus of the equal-weight sum
+    is smooth of codimension 7, described by keeping 14 of the 15 nodes of the spanning hyperplane section, via a Pfaffian
+    cubic and Kloosterman's determinant deformation. Same codimension and Pfaffian mechanism as this entry (orientation
+    conventions not compared); posted later; independent.
   reproduce: |-
     Run from the repository root (Macaulay2 1.22).
 
@@ -2481,6 +2499,9 @@
     published: Kloosterman arXiv:2312.12363, Corollary 6.5 (V_Z has positive codimension in the Hodge locus of [Pi_1]
     + [Pi_2] for d = 3, c = 3). The identification with the quartic scroll locus: not found in the sources we read
     (machine-read, see tests/SOURCES.md); not checked further.
+    rStation #210 (3 Dec 2026): equal-weight locus on cubic sixfolds smooth of codimension 7 via a Pfaffian cubic (see
+    D-PFAFFIAN-LAMBDA1). rStation #222 (5 Dec 2026), Theorem C: cubic-scroll families for cubics with c = 2. Both machine-read
+    17 Dec 2026 (summaries only); posted later; independent.
   reproduce: |-
     Run from the repository root (Macaulay2 1.22). Second-order side (the excess direction survives at lambda = 1):
     see the snippet of D-CUBIC-SIXFOLD-DETC. Kernel-checked identity: lean/run_all.sh core (file
@@ -9371,6 +9392,11 @@
     G, T_h of rank 20), so Cor. 2(a) applies (ARG: rank of A_G not computed; it differs from 21 unless G is very
     special): the Hodge conjecture holds at those points, consistent with their lying in the explained cone locus.
     The split points are test points for the arc computation, not candidates.
+    rStation #212 (u/whitelok, v1 3 Dec 2026, https://rstation.ai/problems/hodge_conjecture/papers/212; summary
+    machine-read 17 Dec 2026): cubic tenfolds with Pfaffian P^8-sections whose rank-two locus is a smooth genus-8 K3; two
+    intersecting flags (two 5-planes plus a quadric fivefold) in its Section 5; codimensions 38 to 62; no coefficient, no
+    codimension 54, no 56-node or 72-node sections. Related, not overlapping. rStation #19 (18 Oct 2026; Thom-Sebastiani
+    tenfolds of another form) and #209, #213 (Coble-secant constructions): no overlap found.
   reproduce: |-
     not reproducible from this repository: session scripts (use fermatExtendArc with care: obstruction orders above
     the first nonzero Taylor order can depend on the choice of lower terms).
