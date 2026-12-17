@@ -58,7 +58,7 @@ Run from the repository root.
 
 How to tell success:
 
-- Install and check: exit status 0, AND 41 lines containing `check(` in the output (one per test: 40 read
+- Install and check: exit status 0, AND 44 lines containing `check(` in the output (one per test: 43 read
   `capturing check`, one reads `running check`), AND no line containing `error`. `--stop` makes Macaulay2 exit with
   a non-zero status at the first error; without it Macaulay2 enters its debugger and the exit status says nothing.
   `installPackage` writes to `~/.Macaulay2/local/`; `uninstallPackage "HodgeLociCI"` removes it.
@@ -125,6 +125,7 @@ Things that trip agents up:
 | Do those extra directions survive at second order? | `secondOrderObstruction(D, lambda)` |
 | Tangent codimension of the Hodge locus of the class of any half-dimensional subvariety with ideal `I` in `{F = 0}` | `hodgeLocusTangentCodim(F, I)` |
 | Residue of a form with respect to a regular sequence | `grothendieckResidue`, `residueFunctional` |
+| Along a given arc at ANY smooth point (not only Fermat): do the period functions of `sum c [Y]` vanish to order `N`? | `residuePeriodSeries(cycles, Qs, Hs, N)` |
 | At the Fermat hypersurface: is there an arc in the Hodge locus to order `N` with given first terms? | `fermatExtendArc`, `fermatNextOrderSystem` |
 | Re-verify an arc or obstruction certificate file | `fermatVerifyCertificate(file)` |
 | Hodge numbers and Hodge level of a hypersurface | `primitiveHodgeNumbers(n, d)`, `hodgeLevel(n, d)` |
@@ -137,6 +138,7 @@ Full list with signatures: `docs/API.md`. Worked sessions with real output: `doc
     M2/HodgeLociCI/Excess*.m2         first-order tools: code, documentation, tests
     M2/HodgeLociCI/SecondOrder*.m2    second-order checker: code, documentation, tests
     M2/HodgeLociCI/Fermat*.m2         Fermat expansion: code, documentation, tests
+    M2/HodgeLociCI/Periods*.m2        period series at any point from residues: code, documentation, tests
     M2/HodgeLociCI/ValidationTests.m2 short versions of the validation tests, run by `check`
     M2/HodgeLociCI/data/              certificate files used by tests and examples
     tests/                            validation suite; SOURCES.md gives the source of every expected value

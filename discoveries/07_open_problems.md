@@ -812,6 +812,8 @@ equations on a subspace of the tangent space at a Fermat point (the session's en
 package on one arc at a time); (4) residue functionals at random hyperplane arrangements (points of Sigma_4) and
 the Hessian along curves; (5) an evaluation of the closed-form period Phi(q G^m) for arbitrary polynomials at a
 Fermat point (universal certificates); (6) intersection numbers; (7) cone-type instances.
+17 Dec 2026: (2) in part: residuePeriodSeries (period series along an arc at any smooth point, from residues;
+PAPER ARGUMENT (AI, unreviewed)) is now in the package; Smith forms over power series rings are still missing.
 One practical point found while confirming the pointers: a validation test must be started with an absolute path
 (M2 --script "$PWD/tests/validation/NAME.m2") or through tests/run_all.sh; with a relative path the test cannot
 find tests/validation/common.m2.

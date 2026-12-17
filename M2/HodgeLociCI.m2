@@ -16,6 +16,8 @@
 --   HodgeLociCI/SecondOrderDoc.m2, SecondOrderTests.m2
 --   HodgeLociCI/Fermat.m2               item 3: Fermat-point higher-order expansion              (code + export)
 --   HodgeLociCI/FermatDoc.m2, FermatTests.m2
+--   HodgeLociCI/Periods.m2              item 5: period series at any point from residues          (code + export)
+--   HodgeLociCI/PeriodsDoc.m2, PeriodsTests.m2
 --   HodgeLociCI/ValidationTests.m2      item 4: validation tests with stated sources (TEST blocks only)
 -- Every code file starts with its own `export { ... }`; documentation and tests are loaded after
 -- beginDocumentation().
@@ -35,6 +37,7 @@ newPackage(
 load "./HodgeLociCI/Excess.m2"
 load "./HodgeLociCI/SecondOrder.m2"
 load "./HodgeLociCI/Fermat.m2"
+load "./HodgeLociCI/Periods.m2"
 
 beginDocumentation()
 
@@ -93,6 +96,10 @@ doc ///
     secondOrderFunctional
     :The Fermat higher-order expansion
     "Fermat higher-order expansion"
+    :Period series at any point (residues)
+    residuePeriodSeries
+    combinationResidueSeries
+    cycleResidueSeries
     :Utilities
     grothendieckResidue
     residueFunctional
@@ -110,11 +117,13 @@ doc ///
 load "./HodgeLociCI/ExcessDoc.m2"
 load "./HodgeLociCI/SecondOrderDoc.m2"
 load "./HodgeLociCI/FermatDoc.m2"
+load "./HodgeLociCI/PeriodsDoc.m2"
 
 -- tests
 load "./HodgeLociCI/ExcessTests.m2"
 load "./HodgeLociCI/SecondOrderTests.m2"
 load "./HodgeLociCI/FermatTests.m2"
+load "./HodgeLociCI/PeriodsTests.m2"
 load "./HodgeLociCI/ValidationTests.m2"
 
 end--

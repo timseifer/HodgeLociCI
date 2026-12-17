@@ -67,6 +67,14 @@ last table. `Monomials=>null` means the list `fermatDeformationMonomials S`.
 | `fermatWriteCertificate` | `fermatWriteCertificate(file,HashTable)` | writes an arc / certificate in the same text format |
 | `fermatVerifyCertificate` | `fermatVerifyCertificate(file, Prime=>0) / fermatVerifyCertificate(HashTable, Prime=>0) -> HashTable` | re-verifies every checkable claim of a certificate; pass / fail, first failing order (`Prime` is used only with a file name) |
 
+## Period series at any point (residues)
+
+| Name | Signature | What it does |
+| --- | --- | --- |
+| `residuePeriodSeries` | `residuePeriodSeries(cycles,Qs,Hs,N) -> HashTable` | coefficients eps^1..eps^N of the period functions Phi_Q of sum c [Y] along F0 + sum eps^i H_i, at any smooth F0, from residues (all-order formula, registry D-ALL-ORDER-PERIOD-FORMULA, PAPER ARGUMENT (AI, unreviewed)); cycles are triples (phi, psi, c) with F0 = sum phi psi; the factor kappa*k is omitted; keys series, vanishingOrder, firstNonzeroOrder, label |
+| `combinationResidueSeries` | `combinationResidueSeries(cycles) -> Function` | (m, f) -> sum_i c_i R^(Y_i)_m(f) |
+| `cycleResidueSeries` | `cycleResidueSeries(phi,psi) -> Function` | (m, f) -> R_m(f) = sum_{|a|=m} a! Res[f/(phi_nu^(a_nu+1), psi_nu^(a_nu+1))] |
+
 ## Options and symbols
 
 | Name | Signature | What it does |

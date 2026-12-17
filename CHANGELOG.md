@@ -124,6 +124,14 @@ All notable changes to this package are recorded here. Format: Keep a Changelog;
   examining, not a finding. leads/movasati_arc/pocket/.
 - M-NODE-SECTION-TOOL: see "Tooling" below.
 
+### Package
+- New (17 Dec 2026): `residuePeriodSeries`, `combinationResidueSeries`, `cycleResidueSeries`
+  (M2/HodgeLociCI/Periods*.m2): period series of combinations of complete-intersection cycles along an arc at any
+  smooth point, from Grothendieck residues (all-order formula, registry D-ALL-ORDER-PERIOD-FORMULA; PAPER ARGUMENT
+  (AI, unreviewed), label on every result). Moved from leads/ci_periods/ciPeriods.m2 (kept unchanged). Three new
+  tests (44 check lines), including the X1 certificate on five forms. The functions whose names begin with fermat
+  are unchanged.
+
 ### Tooling
 - `tooling/node_section/` (new, AI-written, unreviewed, not in CI): two Macaulay2 functions that count the nodes of a
   hyperplane section and the relations among them (the "defect"), with seven regression cases (Segre cubic, Coble
