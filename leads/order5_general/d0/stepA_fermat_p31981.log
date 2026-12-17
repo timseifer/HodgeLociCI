@@ -1,0 +1,11 @@
+POINT fermat p=31981 seed=0
+smooth (singular locus of F0 empty over the algebraic closure of F_p): true  [cpu .00170083]
+plane section of the Hessian: degree 10  [cpu .012352]
+Krull dim of the singular scheme of the plane Hessian curve: 1 (0 = smooth curve; 1 = singular points)
+  degree of the singular scheme: 45
+factor degrees over F_p: {(0,1), (1,1), (1,1), (1,1), (1,1), (1,1), (1,1), (1,1), (1,1), (1,1), (1,1)}
+STEPA DONE
+
+real	0m1.532s
+user	0m1.160s
+sys	0m0.048s

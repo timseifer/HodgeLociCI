@@ -1,0 +1,15 @@
+leads/order5_general/o5arc.m2:106:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:106:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:36:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:40:(3):[11]: warning: local declaration of Ks shields variable with same name
+POINT d0 p=31981 seed=1 N=5 #Lfix=26
+  ~ order 2: solvable directly  [cpu 3.50503]
+  ~ order 3: #params 401, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 140.669]
+  ~ order 4: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)  [cpu 1700.79]
+  [2] order 2: solvable directly
+  [2] order 3: #params 401, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true
+  [2] order 4: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)
+lambda=2: status obstructed, order 4, #functionals mod variations 19   cpu 1698.64
+  ~ order 2: solvable directly  [cpu 1700.85]
+  ~ order 3: #params 401, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 1775.77]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 2773.24]

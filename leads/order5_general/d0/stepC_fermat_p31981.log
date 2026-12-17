@@ -1,0 +1,42 @@
+leads/order5_general/o5arc.m2:106:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:106:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:36:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:40:(3):[11]: warning: local declaration of Ks shields variable with same name
+POINT fermat p=31981 seed=0 N=5 #Lfix=26
+  ~ order 2: solvable directly  [cpu 2.36833]
+  ~ order 3: solvable directly  [cpu 2.95184]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 41.2605]
+  ~ order 5: solvable directly  [cpu 44.208]
+  [2] order 2: solvable directly
+  [2] order 3: solvable directly
+  [2] order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true
+  [2] order 5: solvable directly
+lambda=2: status ok, order 5, #functionals mod variations 0   cpu 42.6203
+  ~ order 2: solvable directly  [cpu 44.8216]
+  ~ order 3: solvable directly  [cpu 44.8552]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 69.318]
+  ~ order 5: solvable directly  [cpu 69.7492]
+  [-1] order 2: solvable directly
+  [-1] order 3: solvable directly
+  [-1] order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true
+  [-1] order 5: solvable directly
+lambda=-1: status ok, order 5, #functionals mod variations 0   cpu 25.4364
+  ~ order 2: solvable directly  [cpu 70.2108]
+  ~ order 3: solvable directly  [cpu 70.2869]
+  ~ order 4: solvable directly  [cpu 70.395]
+  ~ order 5: solvable directly  [cpu 70.8317]
+  [1] order 2: solvable directly
+  [1] order 3: solvable directly
+  [1] order 4: solvable directly
+  [1] order 5: solvable directly
+lambda=1: status ok, order 5, #functionals mod variations 0   cpu 1.09792
+  ~ order 2: solvable directly  [cpu 71.3124]
+  ~ order 3: solvable directly  [cpu 71.345]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 93.7979]
+  ~ order 5: solvable directly  [cpu 94.185]
+  [3] order 2: solvable directly
+  [3] order 3: solvable directly
+  [3] order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true
+  [3] order 5: solvable directly
+lambda=3: status ok, order 5, #functionals mod variations 0   cpu 23.3556
+STEPC DONE

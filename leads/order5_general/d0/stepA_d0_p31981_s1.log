@@ -1,0 +1,15 @@
+POINT d0 p=31981 seed=1
+C(y) = matrix {{-7452*x_8+6673*x_9, 10140*x_8-155*x_9, 0}, {-7247*x_8+7828*x_9, -1759*x_8+9956*x_9, 0}, {0, 0, 0}}
+det C on the line == 0: true
+x8*x9-coefficients of the 2x2 minors all zero (minors in span(x8^2, x9^2)): true; #nonzero minors 1
+Q6|line = x_8^2, Q7|line = x_9^2
+rank of C at a random point of the line: 2
+smooth (singular locus of F0 empty over the algebraic closure of F_p): true  [cpu .272463]
+plane section of the Hessian: degree 10  [cpu .0916476]
+Krull dim of the singular scheme of the plane Hessian curve: 0 (0 = smooth curve; 1 = singular points)
+factor degrees over F_p: {(0,1), (10,1)}
+STEPA DONE
+
+real	0m1.805s
+user	0m1.721s
+sys	0m0.052s

@@ -1,0 +1,64 @@
+leads/order5_general/o5arc.m2:106:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:106:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:36:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:40:(3):[11]: warning: local declaration of Ks shields variable with same name
+certificate functional value Lambda.c_5 = 12638
+LamC annihilates L1, L2: true, true
+certificate arc: c_2..c_4 zero: {true, true, true}
+certificate arc: c_5 proportional to certificate c_5: true, constant -12329, nonzero entries 15
+certificate arc: LamC.c_5(engine) * constant = 12638 (certificate value 12638)
+tau_*(2) + kappa equals certificate T_1: true
+  ~ order 2: solvable directly  [cpu 7.34183]
+  ~ order 3: solvable directly  [cpu 7.42883]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true  [cpu 37.8122]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true  [cpu 61.4065]
+  ~ order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true  [cpu 218.876]
+  [2] order 2: solvable directly
+  [2] order 3: solvable directly
+  [2] order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true
+  [2] order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true
+  [2] order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true
+2 => {"ok",5,0,"n/a",0}   cpu 212.022
+  ~ order 2: solvable directly  [cpu 219.32]
+  ~ order 3: solvable directly  [cpu 219.353]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true  [cpu 240.187]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true  [cpu 262.377]
+  ~ order 5: #params 789, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 348.466]
+  [-1] order 2: solvable directly
+  [-1] order 3: solvable directly
+  [-1] order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true
+  [-1] order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true
+  [-1] order 5: #params 789, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true
+-1 => {"ok",5,0,"n/a",0}   cpu 129.573
+  ~ order 2: solvable directly  [cpu 348.904]
+  ~ order 3: solvable directly  [cpu 348.935]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true  [cpu 371.098]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true  [cpu 391.204]
+  ~ order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true  [cpu 470.626]
+  [3] order 2: solvable directly
+  [3] order 3: solvable directly
+  [3] order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true
+  [3] order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true
+  [3] order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true
+3 => {"ok",5,0,"n/a",0}   cpu 122.124
+  ~ order 2: solvable directly  [cpu 471.038]
+  ~ order 3: solvable directly  [cpu 471.07]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true  [cpu 492.607]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true  [cpu 512.565]
+  ~ order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true  [cpu 597.62]
+  [-2] order 2: solvable directly
+  [-2] order 3: solvable directly
+  [-2] order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true
+  [-2] order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true
+  [-2] order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true
+-2 => {"ok",5,0,"n/a",0}   cpu 126.988
+  ~ order 2: solvable directly  [cpu 598.039]
+  ~ order 3: solvable directly  [cpu 598.071]
+  ~ order 4: solvable directly  [cpu 598.223]
+  ~ order 5: solvable directly  [cpu 598.632]
+  [1] order 2: solvable directly
+  [1] order 3: solvable directly
+  [1] order 4: solvable directly
+  [1] order 5: solvable directly
+1 => {"ok",5,0,"n/a",0}   cpu 1.032
+C0 DONE

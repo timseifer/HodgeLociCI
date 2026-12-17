@@ -38,3 +38,11 @@ extends at all orders; at a D != 0 point (from PREREG.md) the Hessian is nonzero
 
 **Labels.** MOD p; period formula PAPER_ARGUMENT_AI; Theorem C PROVED_AI_UNREVIEWED. One short blind check of the
 headline before any registry entry.
+
+## NOTE added 17 Dec 2026 (agent O5D), after control c0 with the extended solver. Outcome definitions unchanged.
+
+At X1 the order-5 law of D-X1-ORDER5-FORMULA holds for a FIXED T_1 (the certificate's). If the T V part of T_1 is
+also free (solver d0/o5arc2.m2), lambda = 2 and 3 extend through order 5 at X1. The arcs were checked independently
+with ciPeriodSeries; see RESULTS2.md. So "one fixed path with the obstruction at order 5" in step C has to mean a
+fixed T_1 = tau(lambda) + w0, with only T_2, T_3, ... free (the old o5arc.m2 mode). A free T_1 can remove the
+obstruction. No step-C fit had been computed when this note was written.

@@ -1,0 +1,37 @@
+leads/order5_general/o5arc.m2:106:10:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/o5arc.m2:106:14:(3):[11]: warning: local declaration of Ks shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:36:(3):[11]: warning: local declaration of Ts shields variable with same name
+leads/order5_general/d0/o5arc2.m2:64:40:(3):[11]: warning: local declaration of Ks shields variable with same name
+X1 p=31981 lambda=2; T1 = certificate-type T_1; T1 in TV: false
+  ~ order 2: solvable directly  [cpu 1.81338]
+  ~ order 3: solvable directly  [cpu 2.5885]
+  ~ order 4: #params 402, dim V_n mod im L 7, Newton step 1, residual zero true, lower orders ok true  [cpu 17.2842]
+  ~ order 5: obstructed modulo linear variations (dim V_n mod im L = 7, #functionals 19)  [cpu 80.4954]
+(0) o5arc2 with T_1 FIXED: status obstructed, order 5, LamC.K_5 = -2333, LamC annihilates VK: true
+  ~ order 2: solvable directly  [cpu 80.5467]
+  ~ order 3: solvable directly  [cpu 80.6385]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true  [cpu 109.575]
+  ~ order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true  [cpu 148.13]
+  ~ order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true  [cpu 259.417]
+    order 2: solvable directly
+    order 3: solvable directly
+    order 4: #params 595, dim V_n mod im L 7, Newton step 1, residual zero false, lower orders ok true
+    order 4: #params 595, dim V_n mod im L 7, Newton step 2, residual zero true, lower orders ok true
+    order 5: #params 789, dim V_n mod im L 11, Newton step 1, residual zero true, lower orders ok true
+(1) o5arc2 with T V part of T_1 free: status ok, order 5
+    Lam.K_n zero for n = 2..5: {true, true, true, true}
+    #terms of T_1..T_5: {9, 0, 2, 5, 0}
+    arc written to leads/order5_general/d0/x1_arc_p31981_lam2.txt
+(2) T_1 changed: true; change lies in T V: true; new T_1 in T V (escaped the excess?): false
+    L_lambda T_1 = 0: true; L1 T_1 zero: false, L2 T_1 zero: false
+    L1 T_1 equals L1 T1c (same excess component): true
+  ~ order 2: solvable directly  [cpu 260.069]
+  ~ order 3: solvable directly  [cpu 260.163]
+  ~ order 4: solvable directly  [cpu 260.312]
+  ~ order 5: solvable directly  [cpu 260.855]
+    old-type solver (T_1 fixed) from the NEW T_1: status ok, order 5
+    LamC . K_5 on the found arc: 0
+(3) ciPeriodSeries of [P1] + lambda [P2] along the arc, orders 1..5, all 45 functions zero: {true, true, true, true, true}  [cpu 57.4285]
+    cycle 1 alone, orders 1..2, #nonzero functions: {12, 0}
+    cycle 2 alone, orders 1..2, #nonzero functions: {12, 0}
+X1_VERIFY DONE

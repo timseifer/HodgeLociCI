@@ -1,0 +1,16 @@
+POINT d0gen p=31981 seed=1 smooth=true
+rank L1 10, rank L2 10, dim TV 200 (codim 20)
+check M_1 (exact, K_3 affine in T_2): true
+check M_2 (linear coefficient of K_4 in T_2): true
+lambda=-1: rank L 19, dim ker L 201, excess e = 1, coker dim 26; Hessian(tau,tau) mod im L zero: false (rank 1); cross(tau, TV) zero: true (rank 0); TVxTV sample zero: true; Hessian values {-15187, -11193, -10104, 0, 0, -14165, 2803, 8755, 0, 0, -12599, 1536, 1857, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4389, -11093, 3723, -6554}
+lambda=2: rank L 19, dim ker L 201, excess e = 1, coker dim 26; Hessian(tau,tau) mod im L zero: false (rank 1); cross(tau, TV) zero: true (rank 0); TVxTV sample zero: true; Hessian values {-15187, -11193, -10104, 0, 0, -14165, 2803, 8755, 0, 0, -12599, 1536, 1857, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4389, -11093, 3723, -6554}
+lambda=1: rank L 19, dim ker L 201, excess e = 1, coker dim 26; Hessian(tau,tau) mod im L zero: true (rank 0); cross(tau, TV) zero: true (rank 0); TVxTV sample zero: true
+lambda=3: rank L 19, dim ker L 201, excess e = 1, coker dim 26; Hessian(tau,tau) mod im L zero: false (rank 1); cross(tau, TV) zero: true (rank 0); TVxTV sample zero: true; Hessian values {-13580, -1598, 1669, 0, 0, -10514, 8409, -5716, 0, 0, -5816, 4608, 5571, 0, 0, 0, 0, 0, 0, 0, 0, 0, -13167, -1298, 11169, 12319}
+lambda=1/2: rank L 19, dim ker L 201, excess e = 1, coker dim 26; Hessian(tau,tau) mod im L zero: false (rank 1); cross(tau, TV) zero: true (rank 0); TVxTV sample zero: true; Hessian values {5896, 13392, 1263, 0, 0, -2227, -4348, -5092, 0, 0, -10418, -192, -12225, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3449, -2611, -4463, -7176}
+normalising coordinate of tau: monomial x_0^3
+rank of {tau(lambda)} over lambda in {-1,2,3,1/2} (TV-complement normalised): 2
+STEP0 DONE
+
+real	10m39.210s
+user	12m45.488s
+sys	0m1.755s
