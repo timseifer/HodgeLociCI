@@ -8,7 +8,7 @@
 
 Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --write-pages`. Do not edit this page by hand: edit the registry. Notation: [`NOTATION.md`](NOTATION.md). Status vocabulary: [`README.md`](README.md).
 
-## Entries on this page (30)
+## Entries on this page (31)
 
 | id | status | title |
 |---|---|---|
@@ -41,6 +41,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [C-TENFOLD-ORDER4-RANK2](#c-tenfold-order4-rank2) | `MOD_P` | Tenfold lead: 'rank 2 and 3 obstructed at order 4, so dim W <= dim Cone_T + 11' holds for generic nets only; special nets of rank 2 and 3 pass order 4 |
 | [D-CITATION-CHECK-MO3-KL1](#d-citation-check-mo3-kl1) | `COMPUTED_ONLY` | Citation check: the cited numbers of Movasati's Leaf schemes (Prop. 5.6, Conj. 5.1, sections 5.2, 5.7, 5.9) and Kloosterman (Thms 1.2, 1.3, Prop. 6.4, Cor. 6.2, 6.5) are consistent with the sources (machine-read) |
 | [D-SCOPE-HC-CUBIC8-LIT-CHECK](#d-scope-hc-cubic8-lit-check) | `COMPUTED_ONLY` | Literature check of the SCOPE paragraph: the ingredients for the Hodge conjecture on cubic eightfolds (middle degree) are confirmed and the argument closes, but no source states it as a theorem (machine-read) |
+| [C-X1-ORDER5-IS-FOR-ONE-T1](#c-x1-order5-is-for-one-t1) | `MOD_P` | X1: the order-5 law (lambda - 1)(lambda + 1)^2 / lambda^3 is for one fixed first-order tangent; with another T V part in T_1, arcs exist through order 5 for lambda = 2, 3 and -1, so the excess at X1 is not shown to be obstructed at order 5 |
 | [M-FERMAT-SERIES-KERNEL](#m-fermat-series-kernel) | `COMPUTED_ONLY` | Compiled kernel for the Fermat cubic tenfold period expansion (tooling/fermat_series), identical to the reference engines |
 
 ---
@@ -1302,6 +1303,68 @@ Read the sources listed in the notes:
 **Next step.** Read Laterveer 1998 and Vial 1203.2650 section 7.2.2; resolve the sixfold remark.
 
 **Session references (files not public).** Session of 28-29 Nov 2026 (Claude Opus 5.5, chat; a literature subagent); owner: 'spin up other agents'.
+
+---
+
+## C-X1-ORDER5-IS-FOR-ONE-T1
+
+**X1: the order-5 law (lambda - 1)(lambda + 1)^2 / lambda^3 is for one fixed first-order tangent; with another T V part in T_1, arcs exist through order 5 for lambda = 2, 3 and -1, so the excess at X1 is not shown to be obstructed at order 5**
+
+kind: `correction` | area: `second_order` | status: **`MOD_P`**
+
+**Statement.**
+
+At the pair X1 of D-X1-ORDER5-FORMULA, MOD p: for lambda = 2 (primes 31981 and 32029), 3 and -1 (31981) there is
+a first-order tangent T_1 with L_lambda T_1 = 0, T_1 not in T V (T V = deformations keeping both 4-planes), that
+extends to an arc on which every period function of [P1] + lambda [P2] vanishes at orders 1 to 5 (checked on
+the eightfold with ciPeriodSeries, 45 functions). T_1 differs from the registered tau_* + kappa only by a
+T V part; the arcs keep X of the form x6^3 + x7^3 + c(y) (cone type, consistent with D-LAMBDA2-CONE-TYPE).
+They need corrections that the earlier scheme (fixed T_1, linear variations of lower-order choices) does not
+make. Consequence: D-X1-ORDER5-FORMULA stays correct as a statement about its one fixed T_1, but it does not
+show that the excess direction at X1 is obstructed at order 5 for lambda != +-1, and the double zero at
+lambda = -1 is not, by itself, evidence that lambda = -1 is special at X1.
+
+**Conditions.**
+
+Orders 1 to 5 only; MOD p (two primes for lambda = 2, one for 3 and -1). The period formula is
+PAPER_ARGUMENT_AI (D-ALL-ORDER-PERIOD-FORMULA). Whether these arcs lie on an actual component is not checked here
+(for lambda = 2 that is D-LAMBDA2-CONE-TYPE).
+
+**Evidence.**
+
+Agent O5D: leads/order5_general/d0/x1_verify.m2, x1_verify_p31981_lam{2,3}.log, x1_arc_p31981_lam{2,3}.txt
+(with T_1 fixed the same solver reproduces the registered values LamC.K_5 = -2333 (lambda = 2), -8117 (3)).
+
+**Independent check.**
+
+Blind check BC2 (own solver via the sixfold cone section, own T_1 from the registry's support of tau_*, own
+T V test, eightfold check with ciPeriodSeries): AGREE for lambda = 2 at 31981 and 32029, lambda = 3 and -1 at
+31981; negative control (wrong lambda) gives 12 to 16 nonzero period coefficients per order. Shared: the
+engine leads/ci_periods/ciPeriods.m2 and the conventions for X1. Files leads/order5_general/bc2/.
+
+**Not established.**
+
+Higher orders; exact versions; whether the excess at X1 is unobstructed at all orders; what replaces the
+order-5 law as evidence about lambda = -1 at X1.
+
+**Known before.**
+
+D-X1-ORDER5-FORMULA (statements (b)-(d) were already labelled 'for the one fixed T_1'; its independent check
+listed 'arcs with any other T_1 exactly' as not covered), D-LAMBDA2-CONE-TYPE.
+
+**Reproduce.**
+
+```text
+From the repository root (minutes):
+    M2 --script leads/order5_general/d0/x1_verify.m2 31981 2 ci
+```
+
+**Next step.**
+
+Decide what, if anything, still distinguishes lambda = -1 at X1 (for example the dimension of the component
+through X1, D-PAIR-TYPE-TABLE) and update O-TENFOLD-CONE-LEAD's motivation accordingly.
+
+**Session references (files not public).** Session of 17 Dec 2026 (Claude Opus 5.5, chat; agents O5D and BC2); owner: 'continue making progress'.
 
 ---
 

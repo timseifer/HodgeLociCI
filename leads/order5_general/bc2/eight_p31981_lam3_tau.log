@@ -1,0 +1,9 @@
+arc read: 5 terms; T_1 = -5929*x0*x1*x8+4731*x0*x2*x8-12897*x0*x3*x8-4213*x1*x3*x8+12636*x0*x4*x8+x2*x4*x8
+dim T V mod J = 100;  T_1 in T V: false
+cpu 144.141
+order 1: nonzero period coefficients 0
+order 2: nonzero period coefficients 0
+order 3: nonzero period coefficients 0
+order 4: nonzero period coefficients 0
+order 5: nonzero period coefficients 0
+ALL 45 period functions vanish through order 5: true

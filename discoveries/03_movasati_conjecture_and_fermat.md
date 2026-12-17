@@ -520,6 +520,8 @@ and have rank C = 2.
 
 The Fermat engine (Griffiths-Dwork reduction, period polynomial of a linear subspace). Statements (b)-(d) are for
 the one fixed T_1.
+17 Dec 2026: with another T V part in T_1 there are arcs through order 5 for lambda = 2, 3, -1, so (b)-(d) do not
+show the excess at X1 is obstructed; see C-X1-ORDER5-IS-FOR-ONE-T1.
 
 **Evidence.** Team T3 (cert_x1.py, exact; lam_scan.py, lam_fit.py MOD p). The package re-verifies both files exactly (test 14).
 

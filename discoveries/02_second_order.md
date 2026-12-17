@@ -41,6 +41,7 @@ Generated from `discoveries/registry.yaml` by `discoveries/check_registry.py --w
 | [C-NIGHT-PROP-94PRIME-GAP](08_corrections_and_lessons.md#c-night-prop-94prime-gap) | correction | `PROVED_AI_UNREVIEWED` | 08 | Night run: the first proof of 'the formula for every r' had a gap; repaired with Cramer's rule and the pointwise formula |
 | [C-NIGHT-VACUOUS-CHECKS](08_corrections_and_lessons.md#c-night-vacuous-checks) | correction | `PROVED_AI_UNREVIEWED` | 08 | Night run: three numerical checks of the pointwise formula tested less than claimed |
 | [N-SPECIAL-REGIONS-TARGET-FAMILIES](06_ruled_out_and_dead_ends.md#n-special-regions-target-families) | negative | `RULED_OUT` | 06 | Excess for lambda outside {0, lambda_0} in quartic sixfolds, cubic tenfolds, sextic fourfolds: none at general points; all die on the jump divisor J; leads only on deeper strata |
+| [C-X1-ORDER5-IS-FOR-ONE-T1](08_corrections_and_lessons.md#c-x1-order5-is-for-one-t1) | correction | `MOD_P` | 08 | X1: the order-5 law (lambda - 1)(lambda + 1)^2 / lambda^3 is for one fixed first-order tangent; with another T V part in T_1, arcs exist through order 5 for lambda = 2, 3 and -1, so the excess at X1 is not shown to be obstructed at order 5 |
 
 ---
 

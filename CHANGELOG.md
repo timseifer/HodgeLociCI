@@ -4,7 +4,7 @@ All notable changes to this package are recorded here. Format: Keep a Changelog;
 
 ## [Unreleased]
 
-### Discoveries registry (142 -> 199 entries)
+### Discoveries registry (142 -> 200 entries)
 - D-TENFOLD-EXACT-MEMBERS-K3-AND-TWO-DET (EXACT at one member, parts MOD p): K3 side 56/55 over QQ; two-determinant
   member T5 in X, at most 71 over QQ. `leads/tenfold_exact_members/`.
 - D-SECOND-MATRIX-FOUND-NUMERICAL (numerical): at eps = 1/800 the sixfold arc point is det A + det B to 30 digits; the

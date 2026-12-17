@@ -1,0 +1,14 @@
+rank L = 7
+dim T V_Z (mod J) = 48, dim ker L = 49, TV in ker L: true
+ker L on the tau support has dim 1
+tau in T V_Z: false
+T_1 = -5933*y0*y1*y8-5932*y0*y2*y8-6708*y0*y3*y8+12635*y1*y3*y8+12636*y0*y4*y8+y2*y4*y8
+plain arc obstructions psi.r_m (m = 2..N): {0, 0, -15744, 0}
+psi.B(T_1, ker L) = 0: true
+leads/order5_general/bc2/six_solve2.m2:71:5:(3):[6]: warning: local declaration of g shields variable with same name
+try 1: psi.r_4(s) = -15744 + 6185 s + 0 s^2
+order 4 repaired with k2 = s0 d, s0 = -11704
+psi.r_5 with k3 = 0: -4644
+order 5 repaired with k3 along ker basis vector 14
+final obstructions psi.r_m (m = 2..N): {0, 0, 0, 0}
+sixfold check: all 8 period coefficients of orders 1..5 vanish: true
