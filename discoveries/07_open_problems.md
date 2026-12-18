@@ -639,6 +639,9 @@ for the second-order statements since version 20 of note 3); strong Lefschetz fo
 cubic sixfolds and eightfolds and quartic fourfolds (attributions not verified); Cattani-Deligne-Kaplan. All
 published papers in tests/SOURCES.md were read through a web-fetch tool, not as raw text. Versions 15 to 21 of
 note 3 were not re-read end to end (a last cold read was stopped unfinished when the notes were frozen).
+18 Dec 2026: Villaflor Loyola's period formula (arXiv:1812.03964v5, Theorem 2) was opened (through a web-fetch
+tool) and matches (PF) in every point used; a cold read of note 3, sections 1-8 (Theorems 1-3, Corollary 4,
+Lemma PF, the formula for A), found no error (one AI reader): leads/COLD_READ_PAPER3_2026-12-18.md.
 
 **Conditions.** n/a
 
