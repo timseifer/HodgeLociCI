@@ -42,11 +42,25 @@ unproved (unused there).
 - Theorem FA (lines 824-879): part (1) by differentiating (eq:first) along V_Z; part (2) redone: with
   G_1 = det M + lambda_0 G_2 one gets (k+1) A_0 = kappa (rho(theta) - D(det M)) = kappa D_vdot.
 
+- Theorem FA2 (lines 952-1042): the polarised expansion into A_0 + B_0/lambda; Steps B, C of the formula redone.
+- Corollary surf, Corollary six (lines 1044-1113): for s = (y1^2, y2^2), m = alpha y1^2 + beta y1 y2 + gamma y2^2,
+  N = a y1 + b y2 the two residues are a(a beta + 2 b alpha) and b(2 a gamma + b beta) (socle monomials y1^3 y2,
+  y1 y2^3); common zero iff beta = 0 or beta^2 = 4 alpha gamma. Confirmed.
+- Theorem FA3 and Proposition 'all r' (lines 1165-1279): the cokernel count in (0) redone
+  (dim(I_1 + I_2) - rank(u_1 + lambda u_2) = dim A_d - rank(. det M)); the decomposition N det M = H_1 + H_2 in (1).
+- Proposition k5 (lines 1349-1361): the incidence matrix of points and triples of {1,2,3,4} is J - I, det -3.
+- Theorem lin, the complete list (lines 1414-1495): the case split (tau >= 0 only for c = 1; c = 2, d <= 4; c = 3,
+  d = 3), the Hilbert functions and inequalities for c = 1, and the kernels E' of the five hand instances of Remark
+  (xi) recomputed: (4,2,1) <y1^2, y2^2>; (5,2,1) <y1 y2>; (3,3,1) {a3 n12 + a2 n13 + a1 n23 = 0}; (3,4,1) the
+  2-dimensional space stated; (3,4,2) {n1 = n2 + n3}. The resulting e agree with Table tab:lin and with rStation
+  #222 Table 5.1 (see leads/RSTATION_SCAN_2026-12-17.md).
+
 ## Not read in this pass
 
 Corollary Anz (read, not re-derived in full: the enumeration claims for k = 2, 3, 4 are taken as stated);
-Proposition W (a sketch in the note itself); sections 9 onward (several excess directions, outside the range, the
-linear list Theorem 9.7, computations). The other cited inputs (Griffiths' expansion (G), Fulton's (A) and (SI),
+Proposition W (a sketch in the note itself); Corollary eight (rests on exact computations, not redone); the
+strong Lefschetz property for monomial complete intersections (Stanley, Watanabe; cited, not opened); section 10
+(computations) and the remarks after it. The other cited inputs (Griffiths' expansion (G), Fulton's (A) and (SI),
 Northcott, Wiebe, Peskine-Szpiro) remain unopened: they are not freely available online; Lemma NW has its own proof
 in the note, which reads correctly at the level of a standard Koszul/Ext argument.
 
